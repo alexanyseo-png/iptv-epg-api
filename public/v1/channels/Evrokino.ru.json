@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-11-27T21:21:45.141032+00:00",
+  "generatedAt": "2026-11-28T20:10:09.647246+00:00",
   "available": true,
-  "programmeCount": 32,
+  "programmeCount": 40,
   "days": [
     {
       "date": "2026-11-28",
@@ -239,8 +239,69 @@
         },
         {
           "start": "2026-11-29T22:40:00+03:00",
-          "stop": "2026-11-29T23:40:00+03:00",
+          "stop": "2026-11-30T00:30:00+03:00",
           "title": "х/ф Миссия НЛО",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "programs": [
+        {
+          "start": "2026-11-30T00:30:00+03:00",
+          "stop": "2026-11-30T01:50:00+03:00",
+          "title": "х/ф Идеальные друзья",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T01:50:00+03:00",
+          "stop": "2026-11-30T02:55:00+03:00",
+          "title": "х/ф В поисках Рождества",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T02:55:00+03:00",
+          "stop": "2026-11-30T04:30:00+03:00",
+          "title": "х/ф Фанфан-Тюльпан",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T04:30:00+03:00",
+          "stop": "2026-11-30T07:05:00+03:00",
+          "title": "х/ф История моей жены",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T07:05:00+03:00",
+          "stop": "2026-11-30T08:35:00+03:00",
+          "title": "х/ф Нянька на Рождество",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T08:35:00+03:00",
+          "stop": "2026-11-30T10:05:00+03:00",
+          "title": "х/ф Осенняя соната",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T10:05:00+03:00",
+          "stop": "2026-11-30T11:50:00+03:00",
+          "title": "х/ф Империя",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T11:50:00+03:00",
+          "stop": "2026-11-30T13:25:00+03:00",
+          "title": "х/ф Влюбленный Ван Гог",
           "description": "L",
           "category": null
         }

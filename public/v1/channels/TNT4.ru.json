@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-11-27T21:21:45.141032+00:00",
+  "generatedAt": "2026-11-28T20:10:09.647246+00:00",
   "available": true,
-  "programmeCount": 84,
+  "programmeCount": 117,
   "days": [
     {
       "date": "2026-11-28",
@@ -603,8 +603,244 @@
         },
         {
           "start": "2026-11-29T21:00:00+03:00",
-          "stop": "2026-11-29T22:00:00+03:00",
+          "stop": "2026-11-29T22:45:00+03:00",
           "title": "х/ф Бронкская история",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-29T22:45:00+03:00",
+          "stop": "2026-11-29T23:00:00+03:00",
+          "title": "Наша Russia (Дайджест)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-29T23:00:00+03:00",
+          "stop": "2026-11-29T23:30:00+03:00",
+          "title": "Наша Russia (Дайджест)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-29T23:30:00+03:00",
+          "stop": "2026-11-29T23:45:00+03:00",
+          "title": "Наша Russia ┊ 9",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-29T23:45:00+03:00",
+          "stop": "2026-11-30T00:00:00+03:00",
+          "title": "Наша Russia ┊ 15",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "programs": [
+        {
+          "start": "2026-11-30T00:00:00+03:00",
+          "stop": "2026-11-30T00:30:00+03:00",
+          "title": "Наша Russia ┊ 17",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T00:30:00+03:00",
+          "stop": "2026-11-30T00:45:00+03:00",
+          "title": "Наша Russia (Дайджест)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T00:45:00+03:00",
+          "stop": "2026-11-30T01:00:00+03:00",
+          "title": "Наша Russia ┊ 20",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T01:00:00+03:00",
+          "stop": "2026-11-30T01:30:00+03:00",
+          "title": "Наша Russia ┊ 25",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T01:30:00+03:00",
+          "stop": "2026-11-30T01:45:00+03:00",
+          "title": "Наша Russia (Дайджест)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T01:45:00+03:00",
+          "stop": "2026-11-30T02:00:00+03:00",
+          "title": "Наша Russia (Дайджест)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T02:00:00+03:00",
+          "stop": "2026-11-30T02:30:00+03:00",
+          "title": "Наша Russia (Дайджест)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T02:30:00+03:00",
+          "stop": "2026-11-30T02:45:00+03:00",
+          "title": "Наша Russia ┊ 27",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T02:45:00+03:00",
+          "stop": "2026-11-30T03:00:00+03:00",
+          "title": "Наша Russia ┊ 26",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T03:00:00+03:00",
+          "stop": "2026-11-30T03:10:00+03:00",
+          "title": "Comedy Классика ┊ 185",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T03:10:00+03:00",
+          "stop": "2026-11-30T03:40:00+03:00",
+          "title": "Утро. ТНТ ┊ 225",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T03:40:00+03:00",
+          "stop": "2026-11-30T03:50:00+03:00",
+          "title": "Утро. ТНТ ┊ 107",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T03:50:00+03:00",
+          "stop": "2026-11-30T04:00:00+03:00",
+          "title": "Утро. ТНТ ┊ 107",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T04:00:00+03:00",
+          "stop": "2026-11-30T05:00:00+03:00",
+          "title": "Камеди Клаб ┊ 22",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T05:00:00+03:00",
+          "stop": "2026-11-30T05:30:00+03:00",
+          "title": "Шортс ┊ 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T05:30:00+03:00",
+          "stop": "2026-11-30T05:45:00+03:00",
+          "title": "Шортс ┊ 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T05:45:00+03:00",
+          "stop": "2026-11-30T06:00:00+03:00",
+          "title": "Шортс ┊ 4",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T06:00:00+03:00",
+          "stop": "2026-11-30T06:30:00+03:00",
+          "title": "т/с Универ. Новая общага ┊ 160",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T06:30:00+03:00",
+          "stop": "2026-11-30T07:00:00+03:00",
+          "title": "т/с Универ. Новая общага ┊ 161",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T07:00:00+03:00",
+          "stop": "2026-11-30T07:30:00+03:00",
+          "title": "т/с Универ. Новая общага ┊ 162",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T07:30:00+03:00",
+          "stop": "2026-11-30T08:00:00+03:00",
+          "title": "т/с Универ. Новая общага ┊ 163",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T08:00:00+03:00",
+          "stop": "2026-11-30T08:30:00+03:00",
+          "title": "т/с Универ. Новая общага ┊ 164",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T08:30:00+03:00",
+          "stop": "2026-11-30T09:00:00+03:00",
+          "title": "т/с Универ. Новая общага ┊ 165",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T09:00:00+03:00",
+          "stop": "2026-11-30T09:30:00+03:00",
+          "title": "т/с Реальные пацаны (Бони и Клайд)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T09:30:00+03:00",
+          "stop": "2026-11-30T10:00:00+03:00",
+          "title": "т/с Реальные пацаны (Один дома)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T10:00:00+03:00",
+          "stop": "2026-11-30T10:30:00+03:00",
+          "title": "т/с Реальные пацаны (Семейный ужин)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T10:30:00+03:00",
+          "stop": "2026-11-30T11:00:00+03:00",
+          "title": "т/с Реальные пацаны (Дружба за деньги)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T11:00:00+03:00",
+          "stop": "2026-11-30T11:30:00+03:00",
+          "title": "т/с Реальные пацаны ┊ 34",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T11:30:00+03:00",
+          "stop": "2026-11-30T12:00:00+03:00",
+          "title": "т/с Реальные пацаны ┊ 35",
           "description": "L",
           "category": null
         }

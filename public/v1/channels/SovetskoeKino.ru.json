@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-11-27T21:21:45.141032+00:00",
+  "generatedAt": "2026-11-28T20:10:09.647246+00:00",
   "available": true,
-  "programmeCount": 34,
+  "programmeCount": 42,
   "days": [
     {
       "date": "2026-11-28",
@@ -253,8 +253,69 @@
         },
         {
           "start": "2026-11-29T23:40:00+03:00",
-          "stop": "2026-11-30T00:40:00+03:00",
+          "stop": "2026-11-30T01:04:00+03:00",
           "title": "х/ф Золотое озеро",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "programs": [
+        {
+          "start": "2026-11-30T01:04:00+03:00",
+          "stop": "2026-11-30T02:20:00+03:00",
+          "title": "х/ф Контрольная по специальности",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T02:20:00+03:00",
+          "stop": "2026-11-30T03:32:00+03:00",
+          "title": "х/ф Новые похождения Швейка",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T03:32:00+03:00",
+          "stop": "2026-11-30T05:07:00+03:00",
+          "title": "х/ф Сердца четырех",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T05:07:00+03:00",
+          "stop": "2026-11-30T06:32:00+03:00",
+          "title": "х/ф Золушка",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T06:32:00+03:00",
+          "stop": "2026-11-30T08:05:00+03:00",
+          "title": "х/ф Таинственный остров",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T08:05:00+03:00",
+          "stop": "2026-11-30T09:26:00+03:00",
+          "title": "х/ф Наши соседи",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T09:26:00+03:00",
+          "stop": "2026-11-30T10:44:00+03:00",
+          "title": "х/ф Гаврош",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T10:44:00+03:00",
+          "stop": "2026-11-30T14:29:00+03:00",
+          "title": "х/ф Петр Первый",
           "description": "L",
           "category": null
         }

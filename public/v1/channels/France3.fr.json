@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-11-27T21:21:45.141032+00:00",
+  "generatedAt": "2026-11-28T20:10:09.647246+00:00",
   "available": true,
-  "programmeCount": 158,
+  "programmeCount": 172,
   "days": [
     {
       "date": "2026-11-28",
@@ -291,7 +291,7 @@
         {
           "start": "2026-11-28T12:38:00+03:00",
           "stop": "2026-11-28T12:40:00+03:00",
-          "title": "Un jour, une question.",
+          "title": "1 jour, 1 question.",
           "description": "L",
           "category": null
         },
@@ -326,7 +326,7 @@
         {
           "start": "2026-11-28T13:50:00+03:00",
           "stop": "2026-11-28T14:00:00+03:00",
-          "title": "▶️ Outremer.l'info.",
+          "title": "Outremer.l'info.",
           "description": "L",
           "category": null
         },
@@ -722,13 +722,34 @@
         },
         {
           "start": "2026-11-29T11:49:00+03:00",
-          "stop": "2026-11-29T12:00:00+03:00",
+          "stop": "2026-11-29T11:51:00+03:00",
           "title": "Mr Magoo. S: 2 / Ep: 10.",
           "description": "L",
           "category": null
         },
         {
+          "start": "2026-11-29T11:51:00+03:00",
+          "stop": "2026-11-29T12:00:00+03:00",
+          "title": "Mr Magoo. S: 2 / Ep: 14.",
+          "description": "L",
+          "category": null
+        },
+        {
           "start": "2026-11-29T12:00:00+03:00",
+          "stop": "2026-11-29T12:02:00+03:00",
+          "title": "1 jour, 1 question.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-29T12:02:00+03:00",
+          "stop": "2026-11-29T12:05:00+03:00",
+          "title": "Marcus Level. S: 2 / Ep: 5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-29T12:05:00+03:00",
           "stop": "2026-11-29T12:35:00+03:00",
           "title": "Outremer.story.",
           "description": "L",
@@ -758,7 +779,7 @@
         {
           "start": "2026-11-29T13:15:00+03:00",
           "stop": "2026-11-29T13:25:00+03:00",
-          "title": "Outremer.l'info.",
+          "title": "▶️ Outremer.l'info.",
           "description": "L",
           "category": null
         },
@@ -778,6 +799,13 @@
         },
         {
           "start": "2026-11-29T14:30:00+03:00",
+          "stop": "2026-11-29T14:40:00+03:00",
+          "title": "Dans le rétro.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-29T14:40:00+03:00",
           "stop": "2026-11-29T14:55:00+03:00",
           "title": "ICI 12/13 édition toutes régions.",
           "description": "L",
@@ -848,6 +876,27 @@
         },
         {
           "start": "2026-11-29T21:00:00+03:00",
+          "stop": "2026-11-29T21:08:00+03:00",
+          "title": "La p'tite librairie.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-29T21:08:00+03:00",
+          "stop": "2026-11-29T21:09:00+03:00",
+          "title": "Ensemble construisons demain.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-29T21:09:00+03:00",
+          "stop": "2026-11-29T21:15:00+03:00",
+          "title": "Le pitch cinéma.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-29T21:15:00+03:00",
           "stop": "2026-11-29T21:45:00+03:00",
           "title": "ICI 19/20.",
           "description": "L",
@@ -863,14 +912,21 @@
         {
           "start": "2026-11-29T21:55:00+03:00",
           "stop": "2026-11-29T22:00:00+03:00",
-          "title": "C bon à savoir.",
+          "title": "C'est bon à savoir.",
           "description": "L",
           "category": null
         },
         {
           "start": "2026-11-29T22:00:00+03:00",
-          "stop": "2026-11-29T22:05:00+03:00",
+          "stop": "2026-11-29T22:02:00+03:00",
           "title": "Météo régionale.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-29T22:02:00+03:00",
+          "stop": "2026-11-29T22:05:00+03:00",
+          "title": "Dans le rétro.",
           "description": "L",
           "category": null
         },
@@ -930,15 +986,8 @@
         },
         {
           "start": "2026-11-30T05:15:00+03:00",
-          "stop": "2026-11-30T06:45:00+03:00",
-          "title": "L'Harmonie de Noël.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-30T06:45:00+03:00",
           "stop": "2026-11-30T07:05:00+03:00",
-          "title": "Enquêtes de région le mag.",
+          "title": "L'Harmonie de Noël.",
           "description": "L",
           "category": null
         },
@@ -951,8 +1000,15 @@
         },
         {
           "start": "2026-11-30T07:15:00+03:00",
-          "stop": "2026-11-30T08:01:00+03:00",
+          "stop": "2026-11-30T07:55:00+03:00",
           "title": "Questions pour un champion.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T07:55:00+03:00",
+          "stop": "2026-11-30T08:01:00+03:00",
+          "title": "Paroles de campagne.",
           "description": "L",
           "category": null
         },
@@ -1015,14 +1071,28 @@
         {
           "start": "2026-11-30T14:05:00+03:00",
           "stop": "2026-11-30T14:15:00+03:00",
-          "title": "Outremer.l'info.",
+          "title": "▶️ Outremer.l'info.",
           "description": "L",
           "category": null
         },
         {
           "start": "2026-11-30T14:15:00+03:00",
+          "stop": "2026-11-30T14:25:00+03:00",
+          "title": "La p'tite librairie.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T14:25:00+03:00",
+          "stop": "2026-11-30T14:26:00+03:00",
+          "title": "Dans le rétro.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T14:26:00+03:00",
           "stop": "2026-11-30T14:55:00+03:00",
-          "title": "ICI 12/13 édition toutes régions.",
+          "title": "▶️ ICI 12/13 édition toutes régions.",
           "description": "L",
           "category": null
         },
@@ -1084,8 +1154,29 @@
         },
         {
           "start": "2026-11-30T21:00:00+03:00",
+          "stop": "2026-11-30T21:10:00+03:00",
+          "title": "Dans le rétro.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T21:10:00+03:00",
+          "stop": "2026-11-30T21:15:00+03:00",
+          "title": "Keine Sendungsinformationen.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T21:15:00+03:00",
+          "stop": "2026-11-30T21:50:00+03:00",
+          "title": "▶️ ICI 19/20.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T21:50:00+03:00",
           "stop": "2026-11-30T22:00:00+03:00",
-          "title": "ICI 19/20.",
+          "title": "On vous emmène ici.",
           "description": "L",
           "category": null
         },
@@ -1105,8 +1196,15 @@
         },
         {
           "start": "2026-11-30T22:20:00+03:00",
-          "stop": "2026-11-30T22:25:00+03:00",
+          "stop": "2026-11-30T22:21:00+03:00",
           "title": "Météo régionale.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T22:21:00+03:00",
+          "stop": "2026-11-30T22:25:00+03:00",
+          "title": "Keine Sendungsinformationen.",
           "description": "L",
           "category": null
         },

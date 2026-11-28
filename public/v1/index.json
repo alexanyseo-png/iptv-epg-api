@@ -1,6 +1,6 @@
 {
   "apiVersion": "1",
-  "generatedAt": "2026-11-27T21:21:45.141032+00:00",
+  "generatedAt": "2026-11-28T20:10:09.647246+00:00",
   "channelCount": 574,
   "channels": [
     {
@@ -15,7 +15,7 @@
       "name": "1+1 Ukraina",
       "url": "/v1/channels/1Plus1Ukraina.ua.json",
       "available": true,
-      "programmeCount": 20
+      "programmeCount": 26
     },
     {
       "id": "24KZ.kz",
@@ -63,8 +63,8 @@
       "id": "4everDrama.ua",
       "name": "4ever Drama",
       "url": "/v1/channels/4everDrama.ua.json",
-      "available": false,
-      "programmeCount": 0
+      "available": true,
+      "programmeCount": 14
     },
     {
       "id": "4everMusic.ua",
@@ -77,8 +77,8 @@
       "id": "4everTheater.ua",
       "name": "4ever Theater",
       "url": "/v1/channels/4everTheater.ua.json",
-      "available": false,
-      "programmeCount": 0
+      "available": true,
+      "programmeCount": 14
     },
     {
       "id": "78.ru",
@@ -141,14 +141,14 @@
       "name": "Amedia Premium",
       "url": "/v1/channels/AmediaPremium.ru.json",
       "available": true,
-      "programmeCount": 60
+      "programmeCount": 59
     },
     {
       "id": "AnekdotTV.ru",
       "name": "Anekdot TV",
       "url": "/v1/channels/AnekdotTV.ru.json",
       "available": true,
-      "programmeCount": 234
+      "programmeCount": 297
     },
     {
       "id": "AnimeTV.br",
@@ -197,7 +197,7 @@
       "name": "A Spor",
       "url": "/v1/channels/ASpor.tr.json",
       "available": true,
-      "programmeCount": 27
+      "programmeCount": 31
     },
     {
       "id": "AstroFootball.my",
@@ -246,7 +246,7 @@
       "name": "Auto Plus",
       "url": "/v1/channels/AutoPlus.ru.json",
       "available": true,
-      "programmeCount": 211
+      "programmeCount": 209
     },
     {
       "id": "BabyTime.ru",
@@ -267,7 +267,7 @@
       "name": "Balet Opera",
       "url": "/v1/channels/BaletOpera.ru.json",
       "available": true,
-      "programmeCount": 22
+      "programmeCount": 28
     },
     {
       "id": "BalticumPlatinum.lt",
@@ -330,14 +330,14 @@
       "name": "Belarus-1",
       "url": "/v1/channels/Belarus1.by.json",
       "available": true,
-      "programmeCount": 50
+      "programmeCount": 52
     },
     {
       "id": "Belarus2.by",
       "name": "Belarus-2",
       "url": "/v1/channels/Belarus2.by.json",
       "available": true,
-      "programmeCount": 32
+      "programmeCount": 40
     },
     {
       "id": "Belarus24.by",
@@ -540,7 +540,7 @@
       "name": "Carousel",
       "url": "/v1/channels/Carousel.ru.json",
       "available": true,
-      "programmeCount": 58
+      "programmeCount": 75
     },
     {
       "id": "CartoonClassics.pl",
@@ -589,28 +589,28 @@
       "name": "Channel One",
       "url": "/v1/channels/ChannelOne.ru.json",
       "available": true,
-      "programmeCount": 37
+      "programmeCount": 45
     },
     {
       "id": "ChannelOneEurasia.kz",
       "name": "Channel One Eurasia",
       "url": "/v1/channels/ChannelOneEurasia.kz.json",
       "available": true,
-      "programmeCount": 25
+      "programmeCount": 5
     },
     {
       "id": "Che.ru",
       "name": "Che!",
       "url": "/v1/channels/Che.ru.json",
       "available": true,
-      "programmeCount": 78
+      "programmeCount": 106
     },
     {
       "id": "Chizhik.ru",
       "name": "Chizhik",
       "url": "/v1/channels/Chizhik.ru.json",
       "available": true,
-      "programmeCount": 82
+      "programmeCount": 81
     },
     {
       "id": "CinePlus.ua",
@@ -673,7 +673,7 @@
       "name": "CNN Turk",
       "url": "/v1/channels/CNNTurk.tr.json",
       "available": true,
-      "programmeCount": 2
+      "programmeCount": 32
     },
     {
       "id": "Crimea24.ru",
@@ -694,14 +694,14 @@
       "name": "DAZN 1",
       "url": "/v1/channels/DAZN1.uk.json",
       "available": true,
-      "programmeCount": 23
+      "programmeCount": 32
     },
     {
       "id": "DAZN2.uk",
       "name": "DAZN 2",
       "url": "/v1/channels/DAZN2.uk.json",
       "available": true,
-      "programmeCount": 26
+      "programmeCount": 29
     },
     {
       "id": "DelfiTV.lt",
@@ -750,7 +750,7 @@
       "name": "Diema Sport",
       "url": "/v1/channels/DiemaSport.bg.json",
       "available": true,
-      "programmeCount": 17
+      "programmeCount": 35
     },
     {
       "id": "DigiSport4.ro",
@@ -792,7 +792,7 @@
       "name": "DocuBox",
       "url": "/v1/channels/DocuBox.nl.json",
       "available": true,
-      "programmeCount": 88
+      "programmeCount": 109
     },
     {
       "id": "Dokusat.de",
@@ -820,7 +820,7 @@
       "name": "Dom kino",
       "url": "/v1/channels/Domkino.ru.json",
       "available": true,
-      "programmeCount": 26
+      "programmeCount": 33
     },
     {
       "id": "DomkinoPremium.ru",
@@ -890,7 +890,7 @@
       "name": "Enter-Film",
       "url": "/v1/channels/EnterFilm.ua.json",
       "available": true,
-      "programmeCount": 29
+      "programmeCount": 35
     },
     {
       "id": "EpicBharat.in",
@@ -981,14 +981,14 @@
       "name": "Evrokino",
       "url": "/v1/channels/Evrokino.ru.json",
       "available": true,
-      "programmeCount": 32
+      "programmeCount": 40
     },
     {
       "id": "EXTASYTV.cz",
       "name": "EXTASY TV",
       "url": "/v1/channels/EXTASYTV.cz.json",
       "available": true,
-      "programmeCount": 24
+      "programmeCount": 30
     },
     {
       "id": "Exxxotica.ru",
@@ -1009,7 +1009,7 @@
       "name": "FashionBox",
       "url": "/v1/channels/FashionBox.nl.json",
       "available": true,
-      "programmeCount": 60
+      "programmeCount": 72
     },
     {
       "id": "FashionStyle4K.ru",
@@ -1058,21 +1058,21 @@
       "name": "Fon Music",
       "url": "/v1/channels/FonMusic.ru.json",
       "available": true,
-      "programmeCount": 60
+      "programmeCount": 67
     },
     {
       "id": "France2.fr",
       "name": "France 2",
       "url": "/v1/channels/France2.fr.json",
       "available": true,
-      "programmeCount": 109
+      "programmeCount": 110
     },
     {
       "id": "France3.fr",
       "name": "France 3",
       "url": "/v1/channels/France3.fr.json",
       "available": true,
-      "programmeCount": 158
+      "programmeCount": 172
     },
     {
       "id": "France4.fr",
@@ -1100,7 +1100,7 @@
       "name": "Friday!",
       "url": "/v1/channels/Friday.ru.json",
       "available": true,
-      "programmeCount": 49
+      "programmeCount": 62
     },
     {
       "id": "Gametoon.nl",
@@ -1135,14 +1135,14 @@
       "name": "Go3 Sport 2",
       "url": "/v1/channels/Go3Sport2.ee.json",
       "available": true,
-      "programmeCount": 33
+      "programmeCount": 38
     },
     {
       "id": "Go3Sport3.ee",
       "name": "Go3 Sport 3",
       "url": "/v1/channels/Go3Sport3.ee.json",
       "available": true,
-      "programmeCount": 21
+      "programmeCount": 22
     },
     {
       "id": "Go3Sport4.ee",
@@ -1233,7 +1233,7 @@
       "name": "Hope Channel Russia",
       "url": "/v1/channels/HopeChannelRussia.ru.json",
       "available": true,
-      "programmeCount": 108
+      "programmeCount": 132
     },
     {
       "id": "HSEExtra.de",
@@ -1331,7 +1331,7 @@
       "name": "kabel eins Doku",
       "url": "/v1/channels/kabeleinsDoku.de.json",
       "available": true,
-      "programmeCount": 92
+      "programmeCount": 93
     },
     {
       "id": "KaleidoscopeTV.ru",
@@ -1380,7 +1380,7 @@
       "name": "Khabar",
       "url": "/v1/channels/Khabar.kz.json",
       "available": true,
-      "programmeCount": 30
+      "programmeCount": 43
     },
     {
       "id": "KHL.ru",
@@ -1401,14 +1401,14 @@
       "name": "KidZone Max",
       "url": "/v1/channels/KidZoneMax.ee.json",
       "available": true,
-      "programmeCount": 97
+      "programmeCount": 112
     },
     {
       "id": "KidZoneMini.ee",
       "name": "KidZone Mini",
       "url": "/v1/channels/KidZoneMini.ee.json",
       "available": true,
-      "programmeCount": 154
+      "programmeCount": 180
     },
     {
       "id": "KiKA.de",
@@ -1429,21 +1429,21 @@
       "name": "Kino 18+",
       "url": "/v1/channels/Kino18Plus.ru.json",
       "available": true,
-      "programmeCount": 35
+      "programmeCount": 45
     },
     {
       "id": "Kino18PlusInternational.ru",
       "name": "Kino 18+ International",
       "url": "/v1/channels/Kino18PlusInternational.ru.json",
       "available": true,
-      "programmeCount": 15
+      "programmeCount": 21
     },
     {
       "id": "Kino1International.ru",
       "name": "Kino 1 International",
       "url": "/v1/channels/Kino1International.ru.json",
       "available": true,
-      "programmeCount": 31
+      "programmeCount": 39
     },
     {
       "id": "Kino24.ru",
@@ -1464,14 +1464,14 @@
       "name": "KinoJam 1",
       "url": "/v1/channels/KinoJam1.ru.json",
       "available": true,
-      "programmeCount": 41
+      "programmeCount": 51
     },
     {
       "id": "KinoJam2.ru",
       "name": "KinoJam 2",
       "url": "/v1/channels/KinoJam2.ru.json",
       "available": true,
-      "programmeCount": 36
+      "programmeCount": 46
     },
     {
       "id": "Kinokomedija.ru",
@@ -1541,14 +1541,14 @@
       "name": "KION HIT",
       "url": "/v1/channels/KIONHIT.ru.json",
       "available": true,
-      "programmeCount": 50
+      "programmeCount": 62
     },
     {
       "id": "Kluch.ru",
       "name": "Kluch",
       "url": "/v1/channels/Kluch.ru.json",
       "available": true,
-      "programmeCount": 49
+      "programmeCount": 70
     },
     {
       "id": "Komedia.ru",
@@ -1583,7 +1583,7 @@
       "name": "KTK",
       "url": "/v1/channels/KTK.kz.json",
       "available": true,
-      "programmeCount": 27
+      "programmeCount": 37
     },
     {
       "id": "Ktoestkto.ru",
@@ -1639,14 +1639,14 @@
       "name": "LNK",
       "url": "/v1/channels/LNK.lt.json",
       "available": true,
-      "programmeCount": 36
+      "programmeCount": 45
     },
     {
       "id": "LoveNature.ca",
       "name": "Love Nature",
       "url": "/v1/channels/LoveNature.ca.json",
       "available": true,
-      "programmeCount": 54
+      "programmeCount": 27
     },
     {
       "id": "LRTLituanica.lt",
@@ -1660,21 +1660,21 @@
       "name": "LRT TV",
       "url": "/v1/channels/LRTTV.lt.json",
       "available": true,
-      "programmeCount": 58
+      "programmeCount": 76
     },
     {
       "id": "LTV1.lv",
       "name": "LTV1",
       "url": "/v1/channels/LTV1.lv.json",
       "available": true,
-      "programmeCount": 94
+      "programmeCount": 105
     },
     {
       "id": "LTV7.lv",
       "name": "LTV7",
       "url": "/v1/channels/LTV7.lv.json",
       "available": true,
-      "programmeCount": 55
+      "programmeCount": 69
     },
     {
       "id": "Luxury.ru",
@@ -1730,7 +1730,7 @@
       "name": "Match! Boets",
       "url": "/v1/channels/MatchBoets.ru.json",
       "available": true,
-      "programmeCount": 37
+      "programmeCount": 36
     },
     {
       "id": "MatchFutbol1.ru",
@@ -1765,7 +1765,7 @@
       "name": "Match! Planeta",
       "url": "/v1/channels/MatchPlaneta.ru.json",
       "available": true,
-      "programmeCount": 29
+      "programmeCount": 36
     },
     {
       "id": "MatchPremier.ru",
@@ -1786,28 +1786,28 @@
       "name": "Max Sport 1",
       "url": "/v1/channels/MaxSport1.bg.json",
       "available": true,
-      "programmeCount": 13
+      "programmeCount": 19
     },
     {
       "id": "MaxSport2.bg",
       "name": "Max Sport 2",
       "url": "/v1/channels/MaxSport2.bg.json",
       "available": true,
-      "programmeCount": 13
+      "programmeCount": 27
     },
     {
       "id": "MaxSport3.bg",
       "name": "Max Sport 3",
       "url": "/v1/channels/MaxSport3.bg.json",
       "available": true,
-      "programmeCount": 16
+      "programmeCount": 26
     },
     {
       "id": "MaxSport4.bg",
       "name": "Max Sport 4",
       "url": "/v1/channels/MaxSport4.bg.json",
       "available": true,
-      "programmeCount": 17
+      "programmeCount": 29
     },
     {
       "id": "MedeniyyetTV.az",
@@ -1835,14 +1835,14 @@
       "name": "Mezzo Live",
       "url": "/v1/channels/MezzoLive.fr.json",
       "available": true,
-      "programmeCount": 41
+      "programmeCount": 44
     },
     {
       "id": "Ministerstvoidey.ru",
       "name": "Ministerstvo idey",
       "url": "/v1/channels/Ministerstvoidey.ru.json",
       "available": true,
-      "programmeCount": 217
+      "programmeCount": 283
     },
     {
       "id": "Mir24.ru",
@@ -1912,7 +1912,7 @@
       "name": "Moskva 24",
       "url": "/v1/channels/Moskva24.ru.json",
       "available": true,
-      "programmeCount": 106
+      "programmeCount": 110
     },
     {
       "id": "MoskvaDoveriye.ru",
@@ -1940,7 +1940,7 @@
       "name": "Moya Planeta",
       "url": "/v1/channels/MoyaPlaneta.ru.json",
       "available": true,
-      "programmeCount": 79
+      "programmeCount": 78
     },
     {
       "id": "Moyastikhiya.ru",
@@ -1954,7 +1954,7 @@
       "name": "MTV",
       "url": "/v1/channels/MTV.de.json",
       "available": true,
-      "programmeCount": 48
+      "programmeCount": 50
     },
     {
       "id": "MTV80s.uk",
@@ -1989,7 +1989,7 @@
       "name": "Multilandia",
       "url": "/v1/channels/Multilandia.ru.json",
       "available": true,
-      "programmeCount": 22
+      "programmeCount": 21
     },
     {
       "id": "Multimuzyka.ru",
@@ -2045,7 +2045,7 @@
       "name": "MuzzOne",
       "url": "/v1/channels/MuzzOne.kz.json",
       "available": true,
-      "programmeCount": 45
+      "programmeCount": 22
     },
     {
       "id": "N24Doku.de",
@@ -2108,14 +2108,14 @@
       "name": "Neizvestnaya planeta",
       "url": "/v1/channels/Neizvestnayaplaneta.ru.json",
       "available": true,
-      "programmeCount": 80
+      "programmeCount": 102
     },
     {
       "id": "NFLNetwork.us",
       "name": "NFL Network",
       "url": "/v1/channels/NFLNetwork.us.json",
       "available": true,
-      "programmeCount": 20
+      "programmeCount": 27
     },
     {
       "id": "Nitro.de",
@@ -2143,35 +2143,35 @@
       "name": "Nova Sport 1",
       "url": "/v1/channels/NovaSport1.cz.json",
       "available": true,
-      "programmeCount": 36
+      "programmeCount": 45
     },
     {
       "id": "NovaSport2.cz",
       "name": "Nova Sport 2",
       "url": "/v1/channels/NovaSport2.cz.json",
       "available": true,
-      "programmeCount": 24
+      "programmeCount": 28
     },
     {
       "id": "NovaSport3.cz",
       "name": "Nova Sport 3",
       "url": "/v1/channels/NovaSport3.cz.json",
       "available": true,
-      "programmeCount": 26
+      "programmeCount": 31
     },
     {
       "id": "NovaSport4.cz",
       "name": "Nova Sport 4",
       "url": "/v1/channels/NovaSport4.cz.json",
       "available": true,
-      "programmeCount": 20
+      "programmeCount": 25
     },
     {
       "id": "NOWRock.uk",
       "name": "NOW Rock",
       "url": "/v1/channels/NOWRock.uk.json",
       "available": true,
-      "programmeCount": 25
+      "programmeCount": 27
     },
     {
       "id": "NTK.kz",
@@ -2234,7 +2234,7 @@
       "name": "O!",
       "url": "/v1/channels/O.ru.json",
       "available": true,
-      "programmeCount": 31
+      "programmeCount": 38
     },
     {
       "id": "ObozrevatelTV.ua",
@@ -2247,8 +2247,8 @@
       "id": "oe24TV.at",
       "name": "oe24.TV",
       "url": "/v1/channels/oe24TV.at.json",
-      "available": false,
-      "programmeCount": 0
+      "available": true,
+      "programmeCount": 55
     },
     {
       "id": "Ohotnikirybolov.ru",
@@ -2283,7 +2283,7 @@
       "name": "ORF 2",
       "url": "/v1/channels/ORF2.at.json",
       "available": true,
-      "programmeCount": 129
+      "programmeCount": 128
     },
     {
       "id": "Oruzhie.ru",
@@ -2304,21 +2304,21 @@
       "name": "Ostrosyuzhetnoye",
       "url": "/v1/channels/Ostrosyuzhetnoye.ru.json",
       "available": true,
-      "programmeCount": 45
+      "programmeCount": 56
     },
     {
       "id": "Otkritiymir.ru",
       "name": "Otkritiy mir",
       "url": "/v1/channels/Otkritiymir.ru.json",
       "available": true,
-      "programmeCount": 76
+      "programmeCount": 94
     },
     {
       "id": "OTR.ru",
       "name": "OTR",
       "url": "/v1/channels/OTR.ru.json",
       "available": true,
-      "programmeCount": 55
+      "programmeCount": 75
     },
     {
       "id": "OtyrarTV.kz",
@@ -2332,14 +2332,14 @@
       "name": "Patriot",
       "url": "/v1/channels/Patriot.ru.json",
       "available": true,
-      "programmeCount": 35
+      "programmeCount": 44
     },
     {
       "id": "PenthouseGold.us",
       "name": "Penthouse Gold",
       "url": "/v1/channels/PenthouseGold.us.json",
       "available": true,
-      "programmeCount": 24
+      "programmeCount": 30
     },
     {
       "id": "Pershyiavtomobilnyi.ua",
@@ -2353,7 +2353,7 @@
       "name": "Perviy Informationniy",
       "url": "/v1/channels/PerviyInformationniy.by.json",
       "available": true,
-      "programmeCount": 189
+      "programmeCount": 224
     },
     {
       "id": "PerviyKrymskiy.ru",
@@ -2423,14 +2423,14 @@
       "name": "Polonia 1",
       "url": "/v1/channels/Polonia1.pl.json",
       "available": true,
-      "programmeCount": 67
+      "programmeCount": 77
     },
     {
       "id": "Premialnoe.ru",
       "name": "Premialnoe",
       "url": "/v1/channels/Premialnoe.ru.json",
       "available": true,
-      "programmeCount": 55
+      "programmeCount": 64
     },
     {
       "id": "Priklyucheniya.ru",
@@ -2450,8 +2450,8 @@
       "id": "ProArena.ro",
       "name": "Pro Arena",
       "url": "/v1/channels/ProArena.ro.json",
-      "available": false,
-      "programmeCount": 0
+      "available": true,
+      "programmeCount": 34
     },
     {
       "id": "ProBusiness.ru",
@@ -2479,7 +2479,7 @@
       "name": "ProSieben",
       "url": "/v1/channels/ProSieben.de.json",
       "available": true,
-      "programmeCount": 67
+      "programmeCount": 70
     },
     {
       "id": "ProSiebenFun.de",
@@ -2514,7 +2514,7 @@
       "name": "QazSport",
       "url": "/v1/channels/QazSport.kz.json",
       "available": true,
-      "programmeCount": 37
+      "programmeCount": 38
     },
     {
       "id": "QLeague.kz",
@@ -2556,14 +2556,14 @@
       "name": "Real Madrid TV",
       "url": "/v1/channels/RealMadridTV.es.json",
       "available": true,
-      "programmeCount": 15
+      "programmeCount": 18
     },
     {
       "id": "RedlightHD.nl",
       "name": "Redlight HD",
       "url": "/v1/channels/RedlightHD.nl.json",
       "available": true,
-      "programmeCount": 34
+      "programmeCount": 41
     },
     {
       "id": "RedLine.ru",
@@ -2584,7 +2584,7 @@
       "name": "REN TV",
       "url": "/v1/channels/RENTV.ru.json",
       "available": true,
-      "programmeCount": 38
+      "programmeCount": 48
     },
     {
       "id": "RiC.de",
@@ -2605,7 +2605,7 @@
       "name": "Romance",
       "url": "/v1/channels/Romance.sa.json",
       "available": true,
-      "programmeCount": 40
+      "programmeCount": 42
     },
     {
       "id": "Romantichnoe.ru",
@@ -2773,7 +2773,7 @@
       "name": "RZD TV",
       "url": "/v1/channels/RZDTV.ru.json",
       "available": true,
-      "programmeCount": 60
+      "programmeCount": 74
     },
     {
       "id": "Salyam.ru",
@@ -2815,7 +2815,7 @@
       "name": "SAT.1 emotions",
       "url": "/v1/channels/SAT1emotions.de.json",
       "available": true,
-      "programmeCount": 54
+      "programmeCount": 69
     },
     {
       "id": "SAT1Gold.de",
@@ -2829,7 +2829,7 @@
       "name": "Serial UHD",
       "url": "/v1/channels/SerialUHD.ru.json",
       "available": true,
-      "programmeCount": 75
+      "programmeCount": 93
     },
     {
       "id": "ShantMusic.ru",
@@ -2906,7 +2906,7 @@
       "name": "Sila",
       "url": "/v1/channels/Sila.ru.json",
       "available": true,
-      "programmeCount": 34
+      "programmeCount": 38
     },
     {
       "id": "Silk.ru",
@@ -2927,7 +2927,7 @@
       "name": "Skazki zayki",
       "url": "/v1/channels/Skazkizayki.ru.json",
       "available": true,
-      "programmeCount": 35
+      "programmeCount": 44
     },
     {
       "id": "SkyCinemaSpecial.de",
@@ -2955,42 +2955,42 @@
       "name": "Sky Sport Bundesliga 1",
       "url": "/v1/channels/SkySportBundesliga1.de.json",
       "available": true,
-      "programmeCount": 13
+      "programmeCount": 14
     },
     {
       "id": "SkySportBundesliga2.de",
       "name": "Sky Sport Bundesliga 2",
       "url": "/v1/channels/SkySportBundesliga2.de.json",
       "available": true,
-      "programmeCount": 19
+      "programmeCount": 21
     },
     {
       "id": "SkySportBundesliga3.de",
       "name": "Sky Sport Bundesliga 3",
       "url": "/v1/channels/SkySportBundesliga3.de.json",
       "available": true,
-      "programmeCount": 12
+      "programmeCount": 13
     },
     {
       "id": "SkySportBundesliga4.de",
       "name": "Sky Sport Bundesliga 4",
       "url": "/v1/channels/SkySportBundesliga4.de.json",
       "available": true,
-      "programmeCount": 10
+      "programmeCount": 11
     },
     {
       "id": "SkySportBundesliga5.de",
       "name": "Sky Sport Bundesliga 5",
       "url": "/v1/channels/SkySportBundesliga5.de.json",
       "available": true,
-      "programmeCount": 9
+      "programmeCount": 10
     },
     {
       "id": "SkySportBundesliga6.de",
       "name": "Sky Sport Bundesliga 6",
       "url": "/v1/channels/SkySportBundesliga6.de.json",
       "available": true,
-      "programmeCount": 6
+      "programmeCount": 7
     },
     {
       "id": "SkySportTopEvent.de",
@@ -3018,42 +3018,42 @@
       "name": "Smotrim 100% Detskoe",
       "url": "/v1/channels/Smotrim100Detskoe.ru.json",
       "available": true,
-      "programmeCount": 33
+      "programmeCount": 39
     },
     {
       "id": "Smotrim100Fakty.ru",
       "name": "Smotrim 100% Fakty",
       "url": "/v1/channels/Smotrim100Fakty.ru.json",
       "available": true,
-      "programmeCount": 35
+      "programmeCount": 41
     },
     {
       "id": "Smotrim100Klassika.ru",
       "name": "Smotrim 100% Klassika",
       "url": "/v1/channels/Smotrim100Klassika.ru.json",
       "available": true,
-      "programmeCount": 22
+      "programmeCount": 25
     },
     {
       "id": "Smotrim100Lyubov.ru",
       "name": "Smotrim 100% Lyubov",
       "url": "/v1/channels/Smotrim100Lyubov.ru.json",
       "available": true,
-      "programmeCount": 45
+      "programmeCount": 50
     },
     {
       "id": "Smotrim100Muzhskoe.ru",
       "name": "Smotrim 100% Muzhskoe",
       "url": "/v1/channels/Smotrim100Muzhskoe.ru.json",
       "available": true,
-      "programmeCount": 46
+      "programmeCount": 52
     },
     {
       "id": "Smotrim100Prazdnik.ru",
       "name": "Smotrim 100% Prazdnik",
       "url": "/v1/channels/Smotrim100Prazdnik.ru.json",
       "available": true,
-      "programmeCount": 26
+      "programmeCount": 31
     },
     {
       "id": "SochiLive.ru",
@@ -3067,7 +3067,7 @@
       "name": "Solovyov Live",
       "url": "/v1/channels/SolovyovLive.ru.json",
       "available": true,
-      "programmeCount": 14
+      "programmeCount": 30
     },
     {
       "id": "SonnenklarTV.de",
@@ -3081,14 +3081,14 @@
       "name": "Sovetskie multfilmi",
       "url": "/v1/channels/Sovetskiemultfilmi.ru.json",
       "available": true,
-      "programmeCount": 180
+      "programmeCount": 222
     },
     {
       "id": "SovetskoeKino.ru",
       "name": "Sovetskoe Kino",
       "url": "/v1/channels/SovetskoeKino.ru.json",
       "available": true,
-      "programmeCount": 34
+      "programmeCount": 42
     },
     {
       "id": "Soyuz.ru",
@@ -3102,7 +3102,7 @@
       "name": "Spas",
       "url": "/v1/channels/Spas.ru.json",
       "available": true,
-      "programmeCount": 54
+      "programmeCount": 61
     },
     {
       "id": "SpiegelGeschichte.de",
@@ -3130,7 +3130,7 @@
       "name": "Sportdigital FUSSBALL",
       "url": "/v1/channels/SportdigitalFUSSBALL.de.json",
       "available": true,
-      "programmeCount": 41
+      "programmeCount": 42
     },
     {
       "id": "SportKlub3.nl",
@@ -3207,7 +3207,7 @@
       "name": "Strashnoe HD",
       "url": "/v1/channels/StrashnoeHD.ru.json",
       "available": true,
-      "programmeCount": 37
+      "programmeCount": 48
     },
     {
       "id": "STRK.ru",
@@ -3221,7 +3221,7 @@
       "name": "STS",
       "url": "/v1/channels/STS.ru.json",
       "available": true,
-      "programmeCount": 32
+      "programmeCount": 35
     },
     {
       "id": "STSInternational.ru",
@@ -3242,14 +3242,14 @@
       "name": "STS Love",
       "url": "/v1/channels/STSLove.ru.json",
       "available": true,
-      "programmeCount": 39
+      "programmeCount": 48
     },
     {
       "id": "Subbota.ru",
       "name": "Subbota!",
       "url": "/v1/channels/Subbota.ru.json",
       "available": true,
-      "programmeCount": 110
+      "programmeCount": 108
     },
     {
       "id": "SuspilneSport.ua",
@@ -3298,7 +3298,7 @@
       "name": "Tansuj!",
       "url": "/v1/channels/Tansuj.ru.json",
       "available": true,
-      "programmeCount": 7
+      "programmeCount": 21
     },
     {
       "id": "Tayna.ru",
@@ -3319,21 +3319,21 @@
       "name": "Teatr",
       "url": "/v1/channels/Teatr.ru.json",
       "available": true,
-      "programmeCount": 47
+      "programmeCount": 61
     },
     {
       "id": "TELE5.de",
       "name": "TELE 5",
       "url": "/v1/channels/TELE5.de.json",
       "available": true,
-      "programmeCount": 54
+      "programmeCount": 67
     },
     {
       "id": "Telecafe.ru",
       "name": "Telecafe",
       "url": "/v1/channels/Telecafe.ru.json",
       "available": true,
-      "programmeCount": 18
+      "programmeCount": 26
     },
     {
       "id": "Teleputeshestviya.ru",
@@ -3347,49 +3347,49 @@
       "name": "Terra Inkognita",
       "url": "/v1/channels/TerraInkognita.ru.json",
       "available": true,
-      "programmeCount": 73
+      "programmeCount": 92
     },
     {
       "id": "TipTop.ru",
       "name": "TipTop",
       "url": "/v1/channels/TipTop.ru.json",
       "available": true,
-      "programmeCount": 54
+      "programmeCount": 46
     },
     {
       "id": "TNT4.ru",
       "name": "TNT4",
       "url": "/v1/channels/TNT4.ru.json",
       "available": true,
-      "programmeCount": 84
+      "programmeCount": 117
     },
     {
       "id": "TNTSports1.uk",
       "name": "TNT Sports 1",
       "url": "/v1/channels/TNTSports1.uk.json",
       "available": true,
-      "programmeCount": 30
+      "programmeCount": 44
     },
     {
       "id": "TNTSports2.uk",
       "name": "TNT Sports 2",
       "url": "/v1/channels/TNTSports2.uk.json",
       "available": true,
-      "programmeCount": 49
+      "programmeCount": 61
     },
     {
       "id": "TNTSports3.uk",
       "name": "TNT Sports 3",
       "url": "/v1/channels/TNTSports3.uk.json",
       "available": true,
-      "programmeCount": 45
+      "programmeCount": 63
     },
     {
       "id": "TNTSports4.uk",
       "name": "TNT Sports 4",
       "url": "/v1/channels/TNTSports4.uk.json",
       "available": true,
-      "programmeCount": 57
+      "programmeCount": 74
     },
     {
       "id": "TNVPlanet.ru",
@@ -3494,14 +3494,14 @@
       "name": "TRT 2",
       "url": "/v1/channels/TRT2.tr.json",
       "available": true,
-      "programmeCount": 58
+      "programmeCount": 70
     },
     {
       "id": "TRTHaber.tr",
       "name": "TRT Haber",
       "url": "/v1/channels/TRTHaber.tr.json",
       "available": true,
-      "programmeCount": 42
+      "programmeCount": 37
     },
     {
       "id": "TV21.ru",
@@ -3515,14 +3515,14 @@
       "name": "TV3 Mini",
       "url": "/v1/channels/TV3Mini.lv.json",
       "available": true,
-      "programmeCount": 75
+      "programmeCount": 88
     },
     {
       "id": "TV5Monde.fr",
       "name": "TV5 Monde",
       "url": "/v1/channels/TV5Monde.fr.json",
       "available": true,
-      "programmeCount": 171
+      "programmeCount": 175
     },
     {
       "id": "TVBerlin.de",
@@ -3536,7 +3536,7 @@
       "name": "TV Centr",
       "url": "/v1/channels/TVCentr.ru.json",
       "available": true,
-      "programmeCount": 45
+      "programmeCount": 75
     },
     {
       "id": "TVCentrInternational.ru",
@@ -3585,7 +3585,7 @@
       "name": "Tvoe TV",
       "url": "/v1/channels/TvoeTV.ru.json",
       "available": true,
-      "programmeCount": 6
+      "programmeCount": 23
     },
     {
       "id": "TvoyeTVYumor.ru",
@@ -3655,7 +3655,7 @@
       "name": "VHS-ka",
       "url": "/v1/channels/VHSka.ru.json",
       "available": true,
-      "programmeCount": 28
+      "programmeCount": 34
     },
     {
       "id": "ViasatKino.ua",
@@ -3823,7 +3823,7 @@
       "name": "Vremya",
       "url": "/v1/channels/Vremya.ru.json",
       "available": true,
-      "programmeCount": 14
+      "programmeCount": 15
     },
     {
       "id": "VSportUltraHD.se",
@@ -3914,7 +3914,7 @@
       "name": "Z Channel",
       "url": "/v1/channels/ZChannel.tw.json",
       "available": true,
-      "programmeCount": 13
+      "programmeCount": 8
     },
     {
       "id": "ZDF.de",
@@ -3956,14 +3956,14 @@
       "name": "Zhar Ptitsa",
       "url": "/v1/channels/ZharPtitsa.ru.json",
       "available": true,
-      "programmeCount": 24
+      "programmeCount": 30
     },
     {
       "id": "ZhivayaPlaneta.ru",
       "name": "Zhivaya Planeta",
       "url": "/v1/channels/ZhivayaPlaneta.ru.json",
       "available": true,
-      "programmeCount": 87
+      "programmeCount": 129
     },
     {
       "id": "Zhivayapriroda.ru",
@@ -3984,7 +3984,7 @@
       "name": "Znanie.TV",
       "url": "/v1/channels/ZnanieTV.ru.json",
       "available": true,
-      "programmeCount": 53
+      "programmeCount": 121
     },
     {
       "id": "Zoopark.ru",
@@ -3998,21 +3998,21 @@
       "name": "Zoo TV",
       "url": "/v1/channels/ZooTV.ru.json",
       "available": true,
-      "programmeCount": 69
+      "programmeCount": 70
     },
     {
       "id": "Zvezda.ru",
       "name": "Zvezda",
       "url": "/v1/channels/Zvezda.ru.json",
       "available": true,
-      "programmeCount": 56
+      "programmeCount": 64
     },
     {
       "id": "ZvezdaPlus.ru",
       "name": "Zvezda Plus",
       "url": "/v1/channels/ZvezdaPlus.ru.json",
       "available": true,
-      "programmeCount": 65
+      "programmeCount": 69
     },
     {
       "id": "Zvyazda.by",

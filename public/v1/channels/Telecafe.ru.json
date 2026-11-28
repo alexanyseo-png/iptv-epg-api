@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-11-27T21:21:45.141032+00:00",
+  "generatedAt": "2026-11-28T20:10:09.647246+00:00",
   "available": true,
-  "programmeCount": 18,
+  "programmeCount": 26,
   "days": [
     {
       "date": "2026-11-28",
@@ -141,8 +141,69 @@
         },
         {
           "start": "2026-11-29T11:10:00+03:00",
-          "stop": "2026-11-29T12:10:00+03:00",
+          "stop": "2026-11-30T01:10:00+03:00",
           "title": "т/с Личная жизнь следователя Савельева",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "programs": [
+        {
+          "start": "2026-11-30T01:10:00+03:00",
+          "stop": "2026-11-30T01:50:00+03:00",
+          "title": "Коллекция рецептов",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T01:50:00+03:00",
+          "stop": "2026-11-30T02:35:00+03:00",
+          "title": "Ловкость рук",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T02:35:00+03:00",
+          "stop": "2026-11-30T03:00:00+03:00",
+          "title": "Блин.Ком",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T03:00:00+03:00",
+          "stop": "2026-11-30T04:30:00+03:00",
+          "title": "Еда народная",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T04:30:00+03:00",
+          "stop": "2026-11-30T05:25:00+03:00",
+          "title": "Своя кухня с Антоном Аренсом",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T05:25:00+03:00",
+          "stop": "2026-11-30T07:00:00+03:00",
+          "title": "Дачные феи. Кулинарные истории",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T07:00:00+03:00",
+          "stop": "2026-11-30T10:30:00+03:00",
+          "title": "х/ф Тамарка",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T10:30:00+03:00",
+          "stop": "2026-12-01T00:50:00+03:00",
+          "title": "т/с Две судьбы",
           "description": "L",
           "category": null
         }

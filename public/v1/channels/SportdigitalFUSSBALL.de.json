@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-11-27T21:21:45.141032+00:00",
+  "generatedAt": "2026-11-28T20:10:09.647246+00:00",
   "available": true,
-  "programmeCount": 41,
+  "programmeCount": 42,
   "days": [
     {
       "date": "2026-11-28",
@@ -128,7 +128,7 @@
         {
           "start": "2026-11-29T01:55:00+03:00",
           "stop": "2026-11-29T04:15:00+03:00",
-          "title": "▶️ Viertelfinale - Liga Profesional Clausura (Viertelfinale).",
+          "title": "▶️ CA Velez Sarsfield - CA Independiente - Liga Profesional Clausura (Viertelfinale).",
           "description": "L",
           "category": null
         },
@@ -170,7 +170,7 @@
         {
           "start": "2026-11-29T13:55:00+03:00",
           "stop": "2026-11-29T16:00:00+03:00",
-          "title": "Viertelfinale - Liga Profesional Clausura (Viertelfinale).",
+          "title": "CA Velez Sarsfield - CA Independiente - Liga Profesional Clausura (Viertelfinale).",
           "description": "L",
           "category": null
         },
@@ -204,7 +204,7 @@
         },
         {
           "start": "2026-11-29T23:00:00+03:00",
-          "stop": "2026-11-30T01:55:00+03:00",
+          "stop": "2026-11-30T01:40:00+03:00",
           "title": "▶️ Primeira Liga - FC Porto - Sporting Lissabon (12. Spieltag).",
           "description": "L",
           "category": null
@@ -215,51 +215,58 @@
       "date": "2026-11-30",
       "programs": [
         {
-          "start": "2026-11-30T01:55:00+03:00",
-          "stop": "2026-11-30T04:00:00+03:00",
-          "title": "▶️ Viertelfinale - Liga Profesional (Viertelfinale).",
+          "start": "2026-11-30T01:40:00+03:00",
+          "stop": "2026-11-30T02:10:00+03:00",
+          "title": "Football Nation - Portugal (5).",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-30T04:00:00+03:00",
-          "stop": "2026-11-30T06:00:00+03:00",
+          "start": "2026-11-30T02:10:00+03:00",
+          "stop": "2026-11-30T02:25:00+03:00",
+          "title": "Clubland - Boca Juniors.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T02:25:00+03:00",
+          "stop": "2026-11-30T04:45:00+03:00",
+          "title": "▶️ Boca Juniors - Gimnasia La Plata - Liga Profesional (Viertelfinale).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T04:45:00+03:00",
+          "stop": "2026-11-30T06:50:00+03:00",
           "title": "Eredivisie - Feyenoord Rotterdam - Ajax Amsterdam (14. Spieltag).",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-30T06:00:00+03:00",
-          "stop": "2026-11-30T08:00:00+03:00",
+          "start": "2026-11-30T06:50:00+03:00",
+          "stop": "2026-11-30T08:50:00+03:00",
           "title": "Scottish Premiership - Heart of Midlothian - Celtic Glasgow (15. Spieltag).",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-30T08:00:00+03:00",
-          "stop": "2026-11-30T10:00:00+03:00",
+          "start": "2026-11-30T08:50:00+03:00",
+          "stop": "2026-11-30T10:55:00+03:00",
           "title": "Primeira Liga - FC Porto - Sporting Lissabon (12. Spieltag).",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-30T10:00:00+03:00",
-          "stop": "2026-11-30T12:00:00+03:00",
-          "title": "Viertelfinale - Liga Profesional (Viertelfinale).",
+          "start": "2026-11-30T10:55:00+03:00",
+          "stop": "2026-11-30T12:55:00+03:00",
+          "title": "Boca Juniors - Gimnasia La Plata - Liga Profesional (Viertelfinale).",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-30T12:00:00+03:00",
-          "stop": "2026-11-30T14:00:00+03:00",
-          "title": "Eredivisie - Feyenoord Rotterdam - Ajax Amsterdam (14. Spieltag).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-30T14:00:00+03:00",
+          "start": "2026-11-30T12:55:00+03:00",
           "stop": "2026-11-30T15:00:00+03:00",
-          "title": "Scottish Premiership - Heart of Midlothian - Celtic Glasgow (15. Spieltag).",
+          "title": "Eredivisie - Feyenoord Rotterdam - Ajax Amsterdam (14. Spieltag).",
           "description": "L",
           "category": null
         },

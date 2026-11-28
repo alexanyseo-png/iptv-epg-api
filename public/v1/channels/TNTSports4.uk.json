@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-11-27T21:21:45.141032+00:00",
+  "generatedAt": "2026-11-28T20:10:09.647246+00:00",
   "available": true,
-  "programmeCount": 57,
+  "programmeCount": 74,
   "days": [
     {
       "date": "2026-11-28",
@@ -164,15 +164,22 @@
         },
         {
           "start": "2026-11-28T17:30:00+03:00",
-          "stop": "2026-11-28T18:30:00+03:00",
+          "stop": "2026-11-28T18:15:00+03:00",
           "title": "⋗ IBSF World Cup Bobsleigh",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-28T18:30:00+03:00",
-          "stop": "2026-11-28T19:00:00+03:00",
+          "start": "2026-11-28T18:15:00+03:00",
+          "stop": "2026-11-28T18:45:00+03:00",
           "title": "The Monuments",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-28T18:45:00+03:00",
+          "stop": "2026-11-28T19:00:00+03:00",
+          "title": "TNT Sports Reload 26 ┊ 47",
           "description": "L",
           "category": null
         },
@@ -185,15 +192,8 @@
         },
         {
           "start": "2026-11-28T20:00:00+03:00",
-          "stop": "2026-11-28T21:00:00+03:00",
-          "title": "⋗ IBSF World Cup Skeleton",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-28T21:00:00+03:00",
           "stop": "2026-11-28T21:30:00+03:00",
-          "title": "The Monuments",
+          "title": "⋗ IBSF World Cup Skeleton",
           "description": "L",
           "category": null
         },
@@ -206,8 +206,8 @@
         },
         {
           "start": "2026-11-28T23:45:00+03:00",
-          "stop": "2026-11-29T00:15:00+03:00",
-          "title": "TNT Sports Reload 26 ┊ 47",
+          "stop": "2026-11-29T00:45:00+03:00",
+          "title": "Test Cricket",
           "description": "L",
           "category": null
         }
@@ -217,9 +217,9 @@
       "date": "2026-11-29",
       "programs": [
         {
-          "start": "2026-11-29T00:15:00+03:00",
+          "start": "2026-11-29T00:45:00+03:00",
           "stop": "2026-11-29T01:30:00+03:00",
-          "title": "TNT Sports Films",
+          "title": "Sign Up: Into Football 26 ┊ 3",
           "description": "L",
           "category": null
         },
@@ -416,6 +416,130 @@
           "start": "2026-11-29T23:00:00+03:00",
           "stop": "2026-11-30T00:00:00+03:00",
           "title": "Test Cricket",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "programs": [
+        {
+          "start": "2026-11-30T00:00:00+03:00",
+          "stop": "2026-11-30T01:00:00+03:00",
+          "title": "MotoGP",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T01:00:00+03:00",
+          "stop": "2026-11-30T02:30:00+03:00",
+          "title": "British Superbikes Motorcycle Racing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T02:30:00+03:00",
+          "stop": "2026-11-30T03:30:00+03:00",
+          "title": "FIM Superbike World Championship Motorcycle Racing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T03:30:00+03:00",
+          "stop": "2026-11-30T05:00:00+03:00",
+          "title": "Ultimate Pool Mixed Pairs Cup",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T05:00:00+03:00",
+          "stop": "2026-11-30T06:00:00+03:00",
+          "title": "MotoGP",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T06:00:00+03:00",
+          "stop": "2026-11-30T06:30:00+03:00",
+          "title": "FIS World Cup Alpine Skiing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T06:30:00+03:00",
+          "stop": "2026-11-30T07:00:00+03:00",
+          "title": "FIS World Cup Alpine Skiing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T07:00:00+03:00",
+          "stop": "2026-11-30T07:30:00+03:00",
+          "title": "FIS World Cup Alpine Skiing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T07:30:00+03:00",
+          "stop": "2026-11-30T08:00:00+03:00",
+          "title": "FIS World Cup Alpine Skiing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T08:00:00+03:00",
+          "stop": "2026-11-30T08:30:00+03:00",
+          "title": "UCI Cyclo-Cross World Cup",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T08:30:00+03:00",
+          "stop": "2026-11-30T09:00:00+03:00",
+          "title": "UCI Cyclo-Cross World Cup",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T09:00:00+03:00",
+          "stop": "2026-11-30T09:30:00+03:00",
+          "title": "FIS World Cup Alpine Skiing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T09:30:00+03:00",
+          "stop": "2026-11-30T10:00:00+03:00",
+          "title": "FIS World Cup Alpine Skiing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T10:00:00+03:00",
+          "stop": "2026-11-30T10:30:00+03:00",
+          "title": "FIS World Cup Alpine Skiing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T10:30:00+03:00",
+          "stop": "2026-11-30T11:00:00+03:00",
+          "title": "FIS World Cup Alpine Skiing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T11:00:00+03:00",
+          "stop": "2026-11-30T11:30:00+03:00",
+          "title": "FIS World Cup Alpine Skiing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T11:30:00+03:00",
+          "stop": "2026-11-30T12:00:00+03:00",
+          "title": "FIS World Cup Alpine Skiing",
           "description": "L",
           "category": null
         }
