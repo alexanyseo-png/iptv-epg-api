@@ -8,50 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-11-28T20:10:09.647246+00:00",
+  "generatedAt": "2026-11-29T20:36:13.549120+00:00",
   "available": true,
-  "programmeCount": 10,
+  "programmeCount": 11,
   "days": [
-    {
-      "date": "2026-11-28",
-      "programs": [
-        {
-          "start": "2026-11-28T00:00:00+03:00",
-          "stop": "2026-11-28T10:00:00+03:00",
-          "title": "Горячие хиты!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-28T10:00:00+03:00",
-          "stop": "2026-11-28T10:30:00+03:00",
-          "title": "Лайм Тайм.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-28T10:30:00+03:00",
-          "stop": "2026-11-28T20:00:00+03:00",
-          "title": "Горячие хиты!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-28T20:00:00+03:00",
-          "stop": "2026-11-28T20:30:00+03:00",
-          "title": "Горячая десятка.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-28T20:30:00+03:00",
-          "stop": "2026-11-29T00:00:00+03:00",
-          "title": "Горячие хиты!",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-11-29",
       "programs": [
@@ -85,7 +45,59 @@
         },
         {
           "start": "2026-11-29T21:30:00+03:00",
-          "stop": "2026-11-29T22:30:00+03:00",
+          "stop": "2026-11-30T00:00:00+03:00",
+          "title": "Горячие хиты!",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "programs": [
+        {
+          "start": "2026-11-30T00:00:00+03:00",
+          "stop": "2026-11-30T10:00:00+03:00",
+          "title": "Горячие хиты!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T10:00:00+03:00",
+          "stop": "2026-11-30T10:30:00+03:00",
+          "title": "Лайм Тайм.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T10:30:00+03:00",
+          "stop": "2026-11-30T14:00:00+03:00",
+          "title": "Горячие хиты!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T14:00:00+03:00",
+          "stop": "2026-11-30T14:30:00+03:00",
+          "title": "Горячая десятка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-11-30T14:30:00+03:00",
+          "stop": "2026-12-01T00:00:00+03:00",
+          "title": "Горячие хиты!",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "programs": [
+        {
+          "start": "2026-12-01T00:00:00+03:00",
+          "stop": "2026-12-01T01:00:00+03:00",
           "title": "Горячие хиты!",
           "description": "L",
           "category": null
