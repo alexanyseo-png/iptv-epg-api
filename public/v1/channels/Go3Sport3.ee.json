@@ -8,72 +8,16 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-11-29T20:36:13.549120+00:00",
+  "generatedAt": "2026-12-01T02:16:57.659694+00:00",
   "available": true,
-  "programmeCount": 10,
+  "programmeCount": 3,
   "days": [
     {
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "programs": [
         {
-          "start": "2026-11-29T01:15:00+03:00",
-          "stop": "2026-11-29T14:00:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T14:00:00+03:00",
-          "stop": "2026-11-29T14:50:00+03:00",
-          "title": "Bosbsleigh IBSF. Altenberg Bobsleigh 2-Women Heat 1",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T14:50:00+03:00",
-          "stop": "2026-11-29T15:30:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T15:30:00+03:00",
-          "stop": "2026-11-29T16:20:00+03:00",
-          "title": "Bosbsleigh IBSF. Altenberg Bobsleigh 2-Women Heat 2",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T16:20:00+03:00",
-          "stop": "2026-11-29T17:30:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T17:30:00+03:00",
-          "stop": "2026-11-29T18:20:00+03:00",
-          "title": "Bosbsleigh IBSF. Altenberg Bobsleigh 4-Man Heat 1",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T18:20:00+03:00",
-          "stop": "2026-11-29T19:00:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T19:00:00+03:00",
-          "stop": "2026-11-29T19:50:00+03:00",
-          "title": "Bosbsleigh IBSF. Altenberg Bobsleigh 4-Man Heat 2",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T19:50:00+03:00",
-          "stop": "2026-11-30T00:00:00+03:00",
+          "start": "2026-12-01T00:00:00+03:00",
+          "stop": "2026-12-02T00:00:00+03:00",
           "title": "Перерыв в программе",
           "description": "L",
           "category": null
@@ -81,12 +25,19 @@
       ]
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "programs": [
         {
-          "start": "2026-11-30T00:00:00+03:00",
-          "stop": "2026-11-30T20:20:00+03:00",
+          "start": "2026-12-02T00:00:00+03:00",
+          "stop": "2026-12-02T22:35:00+03:00",
           "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T22:35:00+03:00",
+          "stop": "2026-12-03T00:45:00+03:00",
+          "title": "Futbols: DFB Pokal. Eintracht – Borussia",
           "description": "L",
           "category": null
         }

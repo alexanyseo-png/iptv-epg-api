@@ -8,134 +8,197 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-11-29T20:36:13.549120+00:00",
+  "generatedAt": "2026-12-01T02:16:57.659694+00:00",
   "available": true,
-  "programmeCount": 17,
+  "programmeCount": 26,
   "days": [
     {
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "programs": [
         {
-          "start": "2026-11-29T01:05:00+03:00",
-          "stop": "2026-11-29T01:30:00+03:00",
-          "title": "EFL Highlights (17)",
+          "start": "2026-12-01T00:30:00+03:00",
+          "stop": "2026-12-01T01:05:00+03:00",
+          "title": "Bundesliga speciál (8)",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-29T01:30:00+03:00",
-          "stop": "2026-11-29T03:20:00+03:00",
-          "title": "Arsenal FC – Borussia Dortmund",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T03:20:00+03:00",
-          "stop": "2026-11-29T09:00:00+03:00",
-          "title": "Hertha BSC – Karlsruher SC",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T09:00:00+03:00",
-          "stop": "2026-11-29T11:00:00+03:00",
-          "title": "PSG – FC Lorient",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T11:00:00+03:00",
-          "stop": "2026-11-29T13:00:00+03:00",
-          "title": "VfB Stuttgart – Eintracht Frankfurt",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T13:00:00+03:00",
-          "stop": "2026-11-29T14:50:00+03:00",
+          "start": "2026-12-01T01:05:00+03:00",
+          "stop": "2026-12-01T03:00:00+03:00",
           "title": "Hamburger SV – Bayern Mnichov",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-29T14:50:00+03:00",
-          "stop": "2026-11-29T15:25:00+03:00",
-          "title": "EFL Highlights (17)",
+          "start": "2026-12-01T03:00:00+03:00",
+          "stop": "2026-12-01T09:00:00+03:00",
+          "title": "1. FC Heidenheim – 1. FC Norimberk",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-29T15:25:00+03:00",
-          "stop": "2026-11-29T17:25:00+03:00",
-          "title": "1. FC Magdeburg – Energie Cottbus",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T17:25:00+03:00",
-          "stop": "2026-11-29T19:25:00+03:00",
+          "start": "2026-12-01T09:00:00+03:00",
+          "stop": "2026-12-01T10:50:00+03:00",
           "title": "SC Freiburg – RB Lipsko",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-29T19:25:00+03:00",
-          "stop": "2026-11-29T21:25:00+03:00",
+          "start": "2026-12-01T10:50:00+03:00",
+          "stop": "2026-12-01T11:30:00+03:00",
+          "title": "Magazín Ligy mistrů UEFA (13)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-01T11:30:00+03:00",
+          "stop": "2026-12-01T12:30:00+03:00",
+          "title": "Bundesliga Highlights (11)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-01T12:30:00+03:00",
+          "stop": "2026-12-01T13:00:00+03:00",
+          "title": "EFL Highlights (18)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-01T13:00:00+03:00",
+          "stop": "2026-12-01T15:00:00+03:00",
+          "title": "1. FC Magdeburg – Energie Cottbus",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-01T15:00:00+03:00",
+          "stop": "2026-12-01T17:00:00+03:00",
+          "title": "Real Betis – Rayo Vallecano",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-01T17:00:00+03:00",
+          "stop": "2026-12-01T19:00:00+03:00",
+          "title": "Málaga CF – Athletic Bilbao",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-01T19:00:00+03:00",
+          "stop": "2026-12-01T21:00:00+03:00",
+          "title": "PSG – FC Lorient",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-01T21:00:00+03:00",
+          "stop": "2026-12-01T23:00:00+03:00",
+          "title": "VfB Stuttgart – Eintracht Frankfurt",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-01T23:00:00+03:00",
+          "stop": "2026-12-02T01:00:00+03:00",
           "title": "TSG Hoffenheim – FC Augsburg",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T21:25:00+03:00",
-          "stop": "2026-11-29T23:30:00+03:00",
-          "title": "Borussia Dortmund – Bayer Leverkusen",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-11-29T23:30:00+03:00",
-          "stop": "2026-11-30T02:00:00+03:00",
-          "title": "Mosconi cup 2026",
           "description": "L",
           "category": null
         }
       ]
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "programs": [
         {
-          "start": "2026-11-30T02:00:00+03:00",
-          "stop": "2026-11-30T02:30:00+03:00",
-          "title": "EFL Highlights (17)",
+          "start": "2026-12-02T01:00:00+03:00",
+          "stop": "2026-12-02T01:30:00+03:00",
+          "title": "Bundesliga speciál (8)",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-30T02:30:00+03:00",
-          "stop": "2026-11-30T04:30:00+03:00",
-          "title": "1. FC Magdeburg – Energie Cottbus",
+          "start": "2026-12-02T01:30:00+03:00",
+          "stop": "2026-12-02T02:00:00+03:00",
+          "title": "EFL Highlights (18)",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-30T04:30:00+03:00",
-          "stop": "2026-11-30T09:00:00+03:00",
+          "start": "2026-12-02T02:00:00+03:00",
+          "stop": "2026-12-02T03:00:00+03:00",
+          "title": "Bundesliga Highlights (11)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T03:00:00+03:00",
+          "stop": "2026-12-02T09:00:00+03:00",
+          "title": "Hertha BSC – Karlsruher SC",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T09:00:00+03:00",
+          "stop": "2026-12-02T10:50:00+03:00",
+          "title": "Hamburger SV – Bayern Mnichov",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T10:50:00+03:00",
+          "stop": "2026-12-02T12:40:00+03:00",
+          "title": "VfB Stuttgart – Eintracht Frankfurt",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T12:40:00+03:00",
+          "stop": "2026-12-02T14:30:00+03:00",
+          "title": "SC Freiburg – RB Lipsko",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T14:30:00+03:00",
+          "stop": "2026-12-02T15:00:00+03:00",
           "title": "Magazín Ligy mistrů UEFA (13)",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-30T09:00:00+03:00",
-          "stop": "2026-11-30T11:00:00+03:00",
-          "title": "Borussia Dortmund – Bayer Leverkusen",
+          "start": "2026-12-02T15:00:00+03:00",
+          "stop": "2026-12-02T17:00:00+03:00",
+          "title": "Elche CF – Atlético Madrid",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-11-30T11:00:00+03:00",
-          "stop": "2026-11-30T13:00:00+03:00",
-          "title": "SC Freiburg – RB Lipsko",
+          "start": "2026-12-02T17:00:00+03:00",
+          "stop": "2026-12-02T19:00:00+03:00",
+          "title": "Real Madrid – Deportivo Alavés",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T19:00:00+03:00",
+          "stop": "2026-12-02T20:55:00+03:00",
+          "title": "TSG Hoffenheim – FC Augsburg",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T20:55:00+03:00",
+          "stop": "2026-12-02T23:05:00+03:00",
+          "title": "Real Sociedad – Real Madrid",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T23:05:00+03:00",
+          "stop": "2026-12-03T01:00:00+03:00",
+          "title": "PSG – FC Lorient",
           "description": "L",
           "category": null
         }
