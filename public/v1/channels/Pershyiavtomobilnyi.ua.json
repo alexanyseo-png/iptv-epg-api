@@ -8,85 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-01T02:16:57.659694+00:00",
+  "generatedAt": "2026-12-02T02:44:03.552493+00:00",
   "available": true,
   "programmeCount": 21,
   "days": [
-    {
-      "date": "2026-12-01",
-      "programs": [
-        {
-          "start": "2026-12-01T00:00:00+03:00",
-          "stop": "2026-12-01T09:30:00+03:00",
-          "title": "Мотоспорт. MotoGP. 2026 с-н",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T09:30:00+03:00",
-          "stop": "2026-12-01T10:00:00+03:00",
-          "title": "Автоподія",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T10:00:00+03:00",
-          "stop": "2026-12-01T12:00:00+03:00",
-          "title": "Сімейний тест-драйв",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T12:00:00+03:00",
-          "stop": "2026-12-01T13:00:00+03:00",
-          "title": "Електромобілі",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T13:00:00+03:00",
-          "stop": "2026-12-01T15:00:00+03:00",
-          "title": "ByCar батл",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T15:00:00+03:00",
-          "stop": "2026-12-01T18:00:00+03:00",
-          "title": "Як працюють машини",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T18:00:00+03:00",
-          "stop": "2026-12-01T19:00:00+03:00",
-          "title": "Електромобілі",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T19:00:00+03:00",
-          "stop": "2026-12-01T21:00:00+03:00",
-          "title": "Сімейний тест-драйв",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T21:00:00+03:00",
-          "stop": "2026-12-01T22:00:00+03:00",
-          "title": "ByCar драйв",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T22:00:00+03:00",
-          "stop": "2026-12-02T00:00:00+03:00",
-          "title": "Перший тест",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-02",
       "programs": [
@@ -164,6 +89,81 @@
           "start": "2026-12-02T22:00:00+03:00",
           "stop": "2026-12-03T00:00:00+03:00",
           "title": "Сімейний тест-драйв",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "programs": [
+        {
+          "start": "2026-12-03T00:00:00+03:00",
+          "stop": "2026-12-03T09:00:00+03:00",
+          "title": "Мотоспорт. MotoGP. 2026 с-н",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T09:00:00+03:00",
+          "stop": "2026-12-03T09:30:00+03:00",
+          "title": "Автоподія",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T09:30:00+03:00",
+          "stop": "2026-12-03T10:00:00+03:00",
+          "title": "Green Mobility News",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T10:00:00+03:00",
+          "stop": "2026-12-03T12:00:00+03:00",
+          "title": "Сімейний тест-драйв",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T12:00:00+03:00",
+          "stop": "2026-12-03T13:00:00+03:00",
+          "title": "Електромобілі",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T13:00:00+03:00",
+          "stop": "2026-12-03T15:00:00+03:00",
+          "title": "Адреналін Драйв",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T15:00:00+03:00",
+          "stop": "2026-12-03T18:00:00+03:00",
+          "title": "Бойові сили",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T18:00:00+03:00",
+          "stop": "2026-12-03T20:00:00+03:00",
+          "title": "ByCar драйв",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T20:00:00+03:00",
+          "stop": "2026-12-03T21:00:00+03:00",
+          "title": "Сімейний тест-драйв",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T21:00:00+03:00",
+          "stop": "2026-12-03T22:00:00+03:00",
+          "title": "Перший тест",
           "description": "L",
           "category": null
         }

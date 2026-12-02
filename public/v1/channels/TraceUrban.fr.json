@@ -8,85 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-01T02:16:57.659694+00:00",
+  "generatedAt": "2026-12-02T02:44:03.552493+00:00",
   "available": true,
-  "programmeCount": 22,
+  "programmeCount": 23,
   "days": [
-    {
-      "date": "2026-12-01",
-      "programs": [
-        {
-          "start": "2026-12-01T06:00:00+03:00",
-          "stop": "2026-12-01T12:00:00+03:00",
-          "title": "Urban Vibes.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T12:00:00+03:00",
-          "stop": "2026-12-01T18:00:00+03:00",
-          "title": "Hits Non Stop.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T18:00:00+03:00",
-          "stop": "2026-12-01T18:45:00+03:00",
-          "title": "Hit 10.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T18:45:00+03:00",
-          "stop": "2026-12-01T19:00:00+03:00",
-          "title": "Hits Non Stop.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T19:00:00+03:00",
-          "stop": "2026-12-01T20:00:00+03:00",
-          "title": "Focus.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T20:00:00+03:00",
-          "stop": "2026-12-01T20:45:00+03:00",
-          "title": "Top 10 Caliente.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T20:45:00+03:00",
-          "stop": "2026-12-01T21:00:00+03:00",
-          "title": "Hits Non Stop.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T21:00:00+03:00",
-          "stop": "2026-12-01T22:00:00+03:00",
-          "title": "Hits Non Stop.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T22:00:00+03:00",
-          "stop": "2026-12-01T23:00:00+03:00",
-          "title": "Stream It.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-01T23:00:00+03:00",
-          "stop": "2026-12-02T00:00:00+03:00",
-          "title": "Новые.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-02",
       "programs": [
@@ -174,7 +99,89 @@
       "programs": [
         {
           "start": "2026-12-03T00:00:00+03:00",
-          "stop": "2026-12-03T01:00:00+03:00",
+          "stop": "2026-12-03T06:00:00+03:00",
+          "title": "Sounds Of Trace.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T06:00:00+03:00",
+          "stop": "2026-12-03T12:00:00+03:00",
+          "title": "Urban Vibes.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T12:00:00+03:00",
+          "stop": "2026-12-03T18:00:00+03:00",
+          "title": "Hits Non Stop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T18:00:00+03:00",
+          "stop": "2026-12-03T18:45:00+03:00",
+          "title": "Hit 10.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T18:45:00+03:00",
+          "stop": "2026-12-03T19:00:00+03:00",
+          "title": "Hits Non Stop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T19:00:00+03:00",
+          "stop": "2026-12-03T20:00:00+03:00",
+          "title": "Focus.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T20:00:00+03:00",
+          "stop": "2026-12-03T20:45:00+03:00",
+          "title": "Top 10 Pop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T20:45:00+03:00",
+          "stop": "2026-12-03T21:00:00+03:00",
+          "title": "Hits Non Stop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T21:00:00+03:00",
+          "stop": "2026-12-03T22:00:00+03:00",
+          "title": "Hits Non Stop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T22:00:00+03:00",
+          "stop": "2026-12-03T23:00:00+03:00",
+          "title": "Stream It.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T23:00:00+03:00",
+          "stop": "2026-12-04T00:00:00+03:00",
+          "title": "Новые.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "programs": [
+        {
+          "start": "2026-12-04T00:00:00+03:00",
+          "stop": "2026-12-04T01:00:00+03:00",
           "title": "Sounds Of Trace.",
           "description": "L",
           "category": null

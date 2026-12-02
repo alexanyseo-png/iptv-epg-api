@@ -8,8 +8,21 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-01T02:16:57.659694+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-02T02:44:03.552493+00:00",
+  "available": true,
+  "programmeCount": 1,
+  "days": [
+    {
+      "date": "2026-12-03",
+      "programs": [
+        {
+          "start": "2026-12-03T21:45:00+03:00",
+          "stop": "2026-12-05T00:55:00+03:00",
+          "title": "Euroleague. Fc Bayern Munich – Paris Basketball",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

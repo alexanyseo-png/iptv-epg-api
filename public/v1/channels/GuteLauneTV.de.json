@@ -8,8 +8,42 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-01T02:16:57.659694+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-02T02:44:03.552493+00:00",
+  "available": true,
+  "programmeCount": 4,
+  "days": [
+    {
+      "date": "2026-12-02",
+      "programs": [
+        {
+          "start": "2026-12-02T00:00:00+03:00",
+          "stop": "2026-12-02T01:00:00+03:00",
+          "title": "Zwischentöne.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T01:00:00+03:00",
+          "stop": "2026-12-02T03:00:00+03:00",
+          "title": "Schlager fürs Herz.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T03:00:00+03:00",
+          "stop": "2026-12-02T06:00:00+03:00",
+          "title": "Melodien für Sie.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-02T06:00:00+03:00",
+          "stop": "2026-12-02T07:00:00+03:00",
+          "title": "Schlager-Express.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }
