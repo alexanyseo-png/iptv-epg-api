@@ -8,29 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-02T02:44:03.552493+00:00",
+  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
   "available": true,
-  "programmeCount": 4,
+  "programmeCount": 13,
   "days": [
-    {
-      "date": "2026-12-02",
-      "programs": [
-        {
-          "start": "2026-12-02T00:00:00+03:00",
-          "stop": "2026-12-02T22:35:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T22:35:00+03:00",
-          "stop": "2026-12-03T00:45:00+03:00",
-          "title": "Futbols: DFB Pokal. Eintracht – Borussia",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-03",
       "programs": [
@@ -45,6 +26,88 @@
           "start": "2026-12-03T21:40:00+03:00",
           "stop": "2026-12-04T00:15:00+03:00",
           "title": "Hokejs: Šveices Nacionālā līga. Zug – Ajoie",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "programs": [
+        {
+          "start": "2026-12-04T00:15:00+03:00",
+          "stop": "2026-12-04T11:00:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T11:00:00+03:00",
+          "stop": "2026-12-04T12:10:00+03:00",
+          "title": "Bobslejs un Skeletons. Insbruka. Skeletons. 1. brauciens (V)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T12:10:00+03:00",
+          "stop": "2026-12-04T12:45:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T12:45:00+03:00",
+          "stop": "2026-12-04T13:35:00+03:00",
+          "title": "Bobslejs un Skeletons. Insbruka. Skeletons. 2. brauciens (V)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T13:35:00+03:00",
+          "stop": "2026-12-04T15:00:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T15:00:00+03:00",
+          "stop": "2026-12-04T16:10:00+03:00",
+          "title": "Bobslejs un Skeletons. Insbruka. Skeletons. 1. brauciens (S)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T16:10:00+03:00",
+          "stop": "2026-12-04T16:45:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T16:45:00+03:00",
+          "stop": "2026-12-04T17:35:00+03:00",
+          "title": "Bobslejs un Skeletons. Insbruka. Skeletons. 2. brauciens (S)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T17:35:00+03:00",
+          "stop": "2026-12-04T19:00:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T19:00:00+03:00",
+          "stop": "2026-12-04T20:15:00+03:00",
+          "title": "Bobslejs un Skeletons. Insbruka. Skeletons. Komandu sacīkstes",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T20:15:00+03:00",
+          "stop": "2026-12-04T22:00:00+03:00",
+          "title": "Перерыв в программе",
           "description": "L",
           "category": null
         }

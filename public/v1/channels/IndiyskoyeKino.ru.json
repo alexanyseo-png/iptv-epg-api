@@ -8,71 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-02T02:44:03.552493+00:00",
+  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
   "available": true,
-  "programmeCount": 16,
+  "programmeCount": 15,
   "days": [
-    {
-      "date": "2026-12-02",
-      "programs": [
-        {
-          "start": "2026-12-02T02:15:00+03:00",
-          "stop": "2026-12-02T05:00:00+03:00",
-          "title": "Мишень.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T05:00:00+03:00",
-          "stop": "2026-12-02T07:55:00+03:00",
-          "title": "Виражи судьбы.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T07:55:00+03:00",
-          "stop": "2026-12-02T10:30:00+03:00",
-          "title": "Незаконнорожденная.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T10:30:00+03:00",
-          "stop": "2026-12-02T13:20:00+03:00",
-          "title": "Несравненный.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T13:20:00+03:00",
-          "stop": "2026-12-02T16:35:00+03:00",
-          "title": "Родной ребёнок.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T16:35:00+03:00",
-          "stop": "2026-12-02T20:00:00+03:00",
-          "title": "Воспоминания.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T20:00:00+03:00",
-          "stop": "2026-12-02T23:20:00+03:00",
-          "title": "Каран и Арджун.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T23:20:00+03:00",
-          "stop": "2026-12-03T02:20:00+03:00",
-          "title": "Защитник бедных.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-03",
       "programs": [
@@ -127,8 +66,62 @@
         },
         {
           "start": "2026-12-03T22:45:00+03:00",
-          "stop": "2026-12-03T23:45:00+03:00",
+          "stop": "2026-12-04T02:45:00+03:00",
           "title": "И в печали, и в радости...",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "programs": [
+        {
+          "start": "2026-12-04T02:45:00+03:00",
+          "stop": "2026-12-04T06:25:00+03:00",
+          "title": "Беглецы.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T06:25:00+03:00",
+          "stop": "2026-12-04T09:50:00+03:00",
+          "title": "Воспоминания.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T09:50:00+03:00",
+          "stop": "2026-12-04T13:00:00+03:00",
+          "title": "Родной ребёнок.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T13:00:00+03:00",
+          "stop": "2026-12-04T16:25:00+03:00",
+          "title": "Каран и Арджун.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T16:25:00+03:00",
+          "stop": "2026-12-04T20:00:00+03:00",
+          "title": "Рам и Лакхан.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T20:00:00+03:00",
+          "stop": "2026-12-04T23:30:00+03:00",
+          "title": "Месть и закон.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T23:30:00+03:00",
+          "stop": "2026-12-05T00:30:00+03:00",
+          "title": "Пой, Радха, пой.",
           "description": "L",
           "category": null
         }

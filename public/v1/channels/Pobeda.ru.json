@@ -8,71 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-02T02:44:03.552493+00:00",
+  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
   "available": true,
-  "programmeCount": 14,
+  "programmeCount": 13,
   "days": [
-    {
-      "date": "2026-12-02",
-      "programs": [
-        {
-          "start": "2026-12-02T01:40:00+03:00",
-          "stop": "2026-12-02T03:20:00+03:00",
-          "title": "х/ф Уик-Энд",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T03:20:00+03:00",
-          "stop": "2026-12-02T04:50:00+03:00",
-          "title": "х/ф Небо измеряется милями",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T04:50:00+03:00",
-          "stop": "2026-12-02T05:50:00+03:00",
-          "title": "Путь к Победе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T05:50:00+03:00",
-          "stop": "2026-12-02T07:10:00+03:00",
-          "title": "х/ф Брат во всем",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T07:10:00+03:00",
-          "stop": "2026-12-02T11:00:00+03:00",
-          "title": "т/с Балабол",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T11:00:00+03:00",
-          "stop": "2026-12-02T14:40:00+03:00",
-          "title": "х/ф Старое ружье",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T14:40:00+03:00",
-          "stop": "2026-12-02T18:30:00+03:00",
-          "title": "х/ф Черные бушлаты",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T18:30:00+03:00",
-          "stop": "2026-12-03T01:40:00+03:00",
-          "title": "т/с Фронт",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-03",
       "programs": [
@@ -114,6 +53,60 @@
         {
           "start": "2026-12-03T11:00:00+03:00",
           "stop": "2026-12-03T22:30:00+03:00",
+          "title": "т/с Русские горки",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T22:30:00+03:00",
+          "stop": "2026-12-04T00:30:00+03:00",
+          "title": "т/с Черный пес. Имплант",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "programs": [
+        {
+          "start": "2026-12-04T00:30:00+03:00",
+          "stop": "2026-12-04T02:20:00+03:00",
+          "title": "х/ф Черный пес",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T02:20:00+03:00",
+          "stop": "2026-12-04T04:10:00+03:00",
+          "title": "х/ф Классик",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T04:10:00+03:00",
+          "stop": "2026-12-04T05:10:00+03:00",
+          "title": "Путь к Победе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T05:10:00+03:00",
+          "stop": "2026-12-04T07:10:00+03:00",
+          "title": "х/ф Северный полюс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T07:10:00+03:00",
+          "stop": "2026-12-04T11:00:00+03:00",
+          "title": "т/с Балабол",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T11:00:00+03:00",
+          "stop": "2026-12-04T22:30:00+03:00",
           "title": "т/с Русские горки",
           "description": "L",
           "category": null

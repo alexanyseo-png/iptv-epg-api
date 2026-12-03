@@ -8,22 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-02T02:44:03.552493+00:00",
+  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
   "available": true,
-  "programmeCount": 2,
+  "programmeCount": 4,
   "days": [
-    {
-      "date": "2026-12-02",
-      "programs": [
-        {
-          "start": "2026-12-02T08:00:00+03:00",
-          "stop": "2026-12-03T08:00:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-03",
       "programs": [
@@ -31,6 +19,32 @@
           "start": "2026-12-03T08:00:00+03:00",
           "stop": "2026-12-04T08:00:00+03:00",
           "title": "Sendepause",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "programs": [
+        {
+          "start": "2026-12-04T08:00:00+03:00",
+          "stop": "2026-12-04T21:10:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T21:10:00+03:00",
+          "stop": "2026-12-04T21:30:00+03:00",
+          "title": "BL: Es folgt",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T21:30:00+03:00",
+          "stop": "2026-12-05T01:15:00+03:00",
+          "title": "⋗ BL: FC Bayern München – SC Paderborn 07, Flutlicht-Freitag, 12. Spieltag",
           "description": "L",
           "category": null
         }

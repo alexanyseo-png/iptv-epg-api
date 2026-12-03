@@ -8,73 +8,482 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-02T02:44:03.552493+00:00",
+  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
   "available": true,
-  "programmeCount": 9,
+  "programmeCount": 66,
   "days": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "programs": [
         {
-          "start": "2026-12-02T00:00:00+03:00",
-          "stop": "2026-12-02T00:45:00+03:00",
-          "title": "New: QI XL. \"X-Factor\".",
+          "start": "2026-12-03T01:00:00+03:00",
+          "stop": "2026-12-03T01:30:00+03:00",
+          "title": "QI. \"X-Factor\".",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-02T00:45:00+03:00",
-          "stop": "2026-12-02T01:30:00+03:00",
-          "title": "Pointless Celebrities. \"Radio Special\".",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T01:30:00+03:00",
-          "stop": "2026-12-02T02:00:00+03:00",
+          "start": "2026-12-03T01:30:00+03:00",
+          "stop": "2026-12-03T02:00:00+03:00",
           "title": "Newsnight.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-02T02:00:00+03:00",
-          "stop": "2026-12-02T02:30:00+03:00",
-          "title": "A Course Called Ireland.",
+          "start": "2026-12-03T02:00:00+03:00",
+          "stop": "2026-12-03T03:00:00+03:00",
+          "title": "Highland Cops.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-02T02:30:00+03:00",
-          "stop": "2026-12-02T02:55:00+03:00",
-          "title": "The Future with Hannah Fry – The Next Billion.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T02:55:00+03:00",
-          "stop": "2026-12-02T04:55:00+03:00",
+          "start": "2026-12-03T03:00:00+03:00",
+          "stop": "2026-12-03T05:00:00+03:00",
           "title": "Snooker: UK Championship Extra 2026.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-02T04:55:00+03:00",
-          "stop": "2026-12-02T05:55:00+03:00",
+          "start": "2026-12-03T05:00:00+03:00",
+          "stop": "2026-12-03T06:00:00+03:00",
+          "title": "The Witch Farm.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T06:00:00+03:00",
+          "stop": "2026-12-03T07:00:00+03:00",
+          "title": "The Witch Farm.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T07:00:00+03:00",
+          "stop": "2026-12-03T07:25:00+03:00",
+          "title": "Cunk on Cinema.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T07:25:00+03:00",
+          "stop": "2026-12-03T09:30:00+03:00",
+          "title": "This is BBC Two.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T09:30:00+03:00",
+          "stop": "2026-12-03T10:00:00+03:00",
+          "title": "House of Games. \"Week 10: Wednesday\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T10:00:00+03:00",
+          "stop": "2026-12-03T11:00:00+03:00",
+          "title": "Homes Under the Hammer.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T11:00:00+03:00",
+          "stop": "2026-12-03T12:00:00+03:00",
+          "title": "Gardeners' World Winter Specials.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T12:00:00+03:00",
+          "stop": "2026-12-03T15:15:00+03:00",
+          "title": "BBC News.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T15:15:00+03:00",
+          "stop": "2026-12-03T16:00:00+03:00",
+          "title": "▶️ Politics Live.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T16:00:00+03:00",
+          "stop": "2026-12-03T20:15:00+03:00",
+          "title": "▶️ Snooker: UK Championship.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T20:15:00+03:00",
+          "stop": "2026-12-03T21:00:00+03:00",
+          "title": "Flog It! \"Bristol Cathedral 24\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T21:00:00+03:00",
+          "stop": "2026-12-03T21:30:00+03:00",
+          "title": "New: House of Games. \"Week 10: Thursday\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T21:30:00+03:00",
+          "stop": "2026-12-03T22:00:00+03:00",
+          "title": "Strictly It Takes Two.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-03T22:00:00+03:00",
+          "stop": "2026-12-04T01:00:00+03:00",
+          "title": "▶️ Snooker: UK Championship.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "programs": [
+        {
+          "start": "2026-12-04T01:00:00+03:00",
+          "stop": "2026-12-04T01:30:00+03:00",
+          "title": "Mortimer and Whitehouse: Gone Fishing. \"Beaulieu River, Hampshire – Mullet\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T01:30:00+03:00",
+          "stop": "2026-12-04T02:00:00+03:00",
+          "title": "Newsnight.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T02:00:00+03:00",
+          "stop": "2026-12-04T03:35:00+03:00",
+          "title": "Film: Belfast.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T03:35:00+03:00",
+          "stop": "2026-12-04T05:35:00+03:00",
+          "title": "Snooker: UK Championship Extra 2026.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T05:35:00+03:00",
+          "stop": "2026-12-04T06:35:00+03:00",
           "title": "MasterChef: The Professionals.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-02T05:55:00+03:00",
-          "stop": "2026-12-02T06:55:00+03:00",
-          "title": "Escaping Idi Amin.",
+          "start": "2026-12-04T06:35:00+03:00",
+          "stop": "2026-12-04T07:35:00+03:00",
+          "title": "Celebrity Race Across the World. \"The Final\".",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-02T06:55:00+03:00",
-          "stop": "2026-12-02T07:55:00+03:00",
-          "title": "Mums v Big Pharma.",
+          "start": "2026-12-04T07:35:00+03:00",
+          "stop": "2026-12-04T09:45:00+03:00",
+          "title": "This is BBC Two.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T09:45:00+03:00",
+          "stop": "2026-12-04T10:15:00+03:00",
+          "title": "House of Games. \"Week 10: Thursday\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T10:15:00+03:00",
+          "stop": "2026-12-04T11:00:00+03:00",
+          "title": "Bargain Hunt. \"Ardingly 05\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T11:00:00+03:00",
+          "stop": "2026-12-04T11:35:00+03:00",
+          "title": "Mortimer & Whitehouse: Gone Fishing. \"Beaulieu River, Hampshire – Mullet\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T11:35:00+03:00",
+          "stop": "2026-12-04T12:00:00+03:00",
+          "title": "The Future with Hannah Fry.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T12:00:00+03:00",
+          "stop": "2026-12-04T15:30:00+03:00",
+          "title": "BBC News.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T15:30:00+03:00",
+          "stop": "2026-12-04T16:00:00+03:00",
+          "title": "Political Thinking with Nick Robinson.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T16:00:00+03:00",
+          "stop": "2026-12-04T20:15:00+03:00",
+          "title": "▶️ Snooker: UK Championship 2026.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T20:15:00+03:00",
+          "stop": "2026-12-04T21:00:00+03:00",
+          "title": "Flog It! \"Huddersfield 32\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T21:00:00+03:00",
+          "stop": "2026-12-04T21:30:00+03:00",
+          "title": "New: House of Games. \"Week 10: Friday\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T21:30:00+03:00",
+          "stop": "2026-12-04T22:00:00+03:00",
+          "title": "Strictly It Takes Two.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T22:00:00+03:00",
+          "stop": "2026-12-04T22:30:00+03:00",
+          "title": "Newsnight.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T22:30:00+03:00",
+          "stop": "2026-12-04T23:00:00+03:00",
+          "title": "Naturewatch.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T23:00:00+03:00",
+          "stop": "2026-12-05T01:00:00+03:00",
+          "title": "▶️ Snooker: UK Championship 2026.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "programs": [
+        {
+          "start": "2026-12-05T01:00:00+03:00",
+          "stop": "2026-12-05T02:55:00+03:00",
+          "title": "Film: The Krays.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T02:55:00+03:00",
+          "stop": "2026-12-05T04:45:00+03:00",
+          "title": "Film: The History Boys.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T04:45:00+03:00",
+          "stop": "2026-12-05T05:15:00+03:00",
+          "title": "A Course Called Ireland. Ep.4 \"Into the Fourth Quarter\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T05:15:00+03:00",
+          "stop": "2026-12-05T06:05:00+03:00",
+          "title": "The Great House Revival.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T06:05:00+03:00",
+          "stop": "2026-12-05T06:45:00+03:00",
+          "title": "Eva Longoria: Searching for France.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T06:45:00+03:00",
+          "stop": "2026-12-05T09:35:00+03:00",
+          "title": "This is BBC Two.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T09:35:00+03:00",
+          "stop": "2026-12-05T09:45:00+03:00",
+          "title": "Piripenguins. \"When You Wish Upon a Whale\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T09:45:00+03:00",
+          "stop": "2026-12-05T09:55:00+03:00",
+          "title": "Big Lizard. \"How to Speak Lizard\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T09:55:00+03:00",
+          "stop": "2026-12-05T10:00:00+03:00",
+          "title": "The Weasy Family. \"Mission Keepsakes\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T10:00:00+03:00",
+          "stop": "2026-12-05T10:15:00+03:00",
+          "title": "Super Happy Magic Forest. \"Herbert's Compost\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T10:15:00+03:00",
+          "stop": "2026-12-05T10:20:00+03:00",
+          "title": "Grizzy and the Lemmings: World Tour. \"Drawer Puzzles\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T10:20:00+03:00",
+          "stop": "2026-12-05T10:30:00+03:00",
+          "title": "Duck and Frog. \"Window Dresser\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T10:30:00+03:00",
+          "stop": "2026-12-05T10:55:00+03:00",
+          "title": "Pokémon Horizons. \"The Catcher in the Sky\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T10:55:00+03:00",
+          "stop": "2026-12-05T11:15:00+03:00",
+          "title": "Winx Club – The Magic Is Back. \"Trix in Trouble\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T11:15:00+03:00",
+          "stop": "2026-12-05T11:45:00+03:00",
+          "title": "The Next Step: Cheer. \"Rest and Relaxation\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T11:45:00+03:00",
+          "stop": "2026-12-05T11:50:00+03:00",
+          "title": "Newsround.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T11:50:00+03:00",
+          "stop": "2026-12-05T12:15:00+03:00",
+          "title": "Blue Peter: Emma Willis Strictly and Christmas Card. \"Strictly Star Emma Willis and Christmas Steam Train Challenge\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T12:15:00+03:00",
+          "stop": "2026-12-05T13:35:00+03:00",
+          "title": "Film: Marcel the Shell with Shoes On.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T13:35:00+03:00",
+          "stop": "2026-12-05T14:35:00+03:00",
+          "title": "Around the World in 80 Gardens.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T14:35:00+03:00",
+          "stop": "2026-12-05T15:05:00+03:00",
+          "title": "Naturewatch.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T15:05:00+03:00",
+          "stop": "2026-12-05T15:35:00+03:00",
+          "title": "Marcus Wareing's Tales from a Kitchen Garden.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T15:35:00+03:00",
+          "stop": "2026-12-05T16:20:00+03:00",
+          "title": "Homes Under the Hammer.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T16:20:00+03:00",
+          "stop": "2026-12-05T17:45:00+03:00",
+          "title": "Film: The Titfield Thunderbolt.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T17:45:00+03:00",
+          "stop": "2026-12-05T18:45:00+03:00",
+          "title": "Celebrity Race Across the World: The Final.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T18:45:00+03:00",
+          "stop": "2026-12-05T19:30:00+03:00",
+          "title": "Final Score.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T19:30:00+03:00",
+          "stop": "2026-12-05T20:00:00+03:00",
+          "title": "Flog It! \"Stockport\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T20:00:00+03:00",
+          "stop": "2026-12-05T22:30:00+03:00",
+          "title": "▶️ MOTD Live: Dover Athletic v Leicester City.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T22:30:00+03:00",
+          "stop": "2026-12-06T01:00:00+03:00",
+          "title": "▶️ Snooker: UK Championship.",
           "description": "L",
           "category": null
         }

@@ -8,106 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-02T02:44:03.552493+00:00",
+  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
   "available": true,
-  "programmeCount": 28,
+  "programmeCount": 29,
   "days": [
-    {
-      "date": "2026-12-02",
-      "programs": [
-        {
-          "start": "2026-12-02T01:10:00+03:00",
-          "stop": "2026-12-02T03:50:00+03:00",
-          "title": "1993.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T03:50:00+03:00",
-          "stop": "2026-12-02T05:25:00+03:00",
-          "title": "За Палыча!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T05:25:00+03:00",
-          "stop": "2026-12-02T07:10:00+03:00",
-          "title": "Срочно выйду замуж.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T07:10:00+03:00",
-          "stop": "2026-12-02T08:40:00+03:00",
-          "title": "Лена и справедливость.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T08:40:00+03:00",
-          "stop": "2026-12-02T10:20:00+03:00",
-          "title": "30 свиданий.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T10:20:00+03:00",
-          "stop": "2026-12-02T12:05:00+03:00",
-          "title": "Один вдох.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T12:05:00+03:00",
-          "stop": "2026-12-02T14:05:00+03:00",
-          "title": "Голова-жестянка.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T14:05:00+03:00",
-          "stop": "2026-12-02T16:15:00+03:00",
-          "title": "Соврёшь — умрёшь.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T16:15:00+03:00",
-          "stop": "2026-12-02T18:15:00+03:00",
-          "title": "Между нами лето.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T18:15:00+03:00",
-          "stop": "2026-12-02T20:00:00+03:00",
-          "title": "Грешник.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T20:00:00+03:00",
-          "stop": "2026-12-02T21:35:00+03:00",
-          "title": "Аквариум.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T21:35:00+03:00",
-          "stop": "2026-12-02T23:15:00+03:00",
-          "title": "В стиле jazz.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T23:15:00+03:00",
-          "stop": "2026-12-03T00:15:00+03:00",
-          "title": "Счастливый билетик.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-03",
       "programs": [
@@ -216,8 +120,111 @@
       "programs": [
         {
           "start": "2026-12-04T00:55:00+03:00",
-          "stop": "2026-12-04T01:55:00+03:00",
+          "stop": "2026-12-04T02:35:00+03:00",
           "title": "30 свиданий.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T02:35:00+03:00",
+          "stop": "2026-12-04T04:15:00+03:00",
+          "title": "Один вдох.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T04:15:00+03:00",
+          "stop": "2026-12-04T06:20:00+03:00",
+          "title": "Смотри на меня!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T06:20:00+03:00",
+          "stop": "2026-12-04T07:15:00+03:00",
+          "title": "Счастливый билетик.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T07:15:00+03:00",
+          "stop": "2026-12-04T09:25:00+03:00",
+          "title": "Соврёшь — умрёшь.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T09:25:00+03:00",
+          "stop": "2026-12-04T11:25:00+03:00",
+          "title": "Между нами лето.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T11:25:00+03:00",
+          "stop": "2026-12-04T13:05:00+03:00",
+          "title": "Грешник.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T13:05:00+03:00",
+          "stop": "2026-12-04T14:45:00+03:00",
+          "title": "Аквариум.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T14:45:00+03:00",
+          "stop": "2026-12-04T16:25:00+03:00",
+          "title": "В стиле jazz.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T16:25:00+03:00",
+          "stop": "2026-12-04T17:50:00+03:00",
+          "title": "Однажды со мной.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T17:50:00+03:00",
+          "stop": "2026-12-04T20:00:00+03:00",
+          "title": "Петрополис.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T20:00:00+03:00",
+          "stop": "2026-12-04T21:55:00+03:00",
+          "title": "Норвег.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T21:55:00+03:00",
+          "stop": "2026-12-04T23:35:00+03:00",
+          "title": "В небо за мечтой.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T23:35:00+03:00",
+          "stop": "2026-12-05T01:55:00+03:00",
+          "title": "Дом.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "programs": [
+        {
+          "start": "2026-12-05T01:55:00+03:00",
+          "stop": "2026-12-05T02:55:00+03:00",
+          "title": "Голова-жестянка.",
           "description": "L",
           "category": null
         }

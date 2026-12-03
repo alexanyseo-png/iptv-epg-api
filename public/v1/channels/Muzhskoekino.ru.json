@@ -8,99 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-02T02:44:03.552493+00:00",
+  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
   "available": true,
-  "programmeCount": 24,
+  "programmeCount": 25,
   "days": [
-    {
-      "date": "2026-12-02",
-      "programs": [
-        {
-          "start": "2026-12-02T01:30:00+03:00",
-          "stop": "2026-12-02T04:45:00+03:00",
-          "title": "Секретный агент.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T04:45:00+03:00",
-          "stop": "2026-12-02T06:20:00+03:00",
-          "title": "Неудержимый.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T06:20:00+03:00",
-          "stop": "2026-12-02T08:05:00+03:00",
-          "title": "Чёрная метка.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T08:05:00+03:00",
-          "stop": "2026-12-02T09:40:00+03:00",
-          "title": "Неубиваемый.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T09:40:00+03:00",
-          "stop": "2026-12-02T11:30:00+03:00",
-          "title": "Коммерсант.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T11:30:00+03:00",
-          "stop": "2026-12-02T13:15:00+03:00",
-          "title": "Напролом.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T13:15:00+03:00",
-          "stop": "2026-12-02T16:05:00+03:00",
-          "title": "Балканский рубеж.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T16:05:00+03:00",
-          "stop": "2026-12-02T18:15:00+03:00",
-          "title": "Безмолвное братство.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T18:15:00+03:00",
-          "stop": "2026-12-02T20:00:00+03:00",
-          "title": "Резидент.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T20:00:00+03:00",
-          "stop": "2026-12-02T21:40:00+03:00",
-          "title": "Последний рубеж.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T21:40:00+03:00",
-          "stop": "2026-12-02T23:50:00+03:00",
-          "title": "Вспомнить всё.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-02T23:50:00+03:00",
-          "stop": "2026-12-03T01:40:00+03:00",
-          "title": "Поцелуй дракона.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-03",
       "programs": [
@@ -188,8 +99,104 @@
       "programs": [
         {
           "start": "2026-12-04T00:30:00+03:00",
-          "stop": "2026-12-04T01:30:00+03:00",
+          "stop": "2026-12-04T02:10:00+03:00",
           "title": "Неубиваемый.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T02:10:00+03:00",
+          "stop": "2026-12-04T04:05:00+03:00",
+          "title": "Завербованный.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T04:05:00+03:00",
+          "stop": "2026-12-04T06:15:00+03:00",
+          "title": "Боги Египта.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T06:15:00+03:00",
+          "stop": "2026-12-04T08:25:00+03:00",
+          "title": "Вспомнить всё.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T08:25:00+03:00",
+          "stop": "2026-12-04T10:10:00+03:00",
+          "title": "Напролом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T10:10:00+03:00",
+          "stop": "2026-12-04T12:00:00+03:00",
+          "title": "Резидент.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T12:00:00+03:00",
+          "stop": "2026-12-04T13:55:00+03:00",
+          "title": "Игра киллера.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T13:55:00+03:00",
+          "stop": "2026-12-04T16:30:00+03:00",
+          "title": "Мидуэй.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T16:30:00+03:00",
+          "stop": "2026-12-04T17:55:00+03:00",
+          "title": "Рэкетир.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T17:55:00+03:00",
+          "stop": "2026-12-04T20:00:00+03:00",
+          "title": "Рэкетир-2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T20:00:00+03:00",
+          "stop": "2026-12-04T21:50:00+03:00",
+          "title": "Рэкетир. Новые времена.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T21:50:00+03:00",
+          "stop": "2026-12-04T23:30:00+03:00",
+          "title": "Охранник.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T23:30:00+03:00",
+          "stop": "2026-12-05T01:10:00+03:00",
+          "title": "Уцелевшая.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "programs": [
+        {
+          "start": "2026-12-05T01:10:00+03:00",
+          "stop": "2026-12-05T02:10:00+03:00",
+          "title": "Закон доблести.",
           "description": "L",
           "category": null
         }
