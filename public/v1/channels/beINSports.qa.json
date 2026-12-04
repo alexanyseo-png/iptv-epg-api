@@ -8,99 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
+  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
   "available": true,
-  "programmeCount": 23,
+  "programmeCount": 13,
   "days": [
-    {
-      "date": "2026-12-03",
-      "programs": [
-        {
-          "start": "2026-12-03T01:00:00+03:00",
-          "stop": "2026-12-03T03:00:00+03:00",
-          "title": "F1 Qatar Grand Prix – 2026",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T03:00:00+03:00",
-          "stop": "2026-12-03T05:00:00+03:00",
-          "title": "Nottingham Forest v Chelsea – English Premier League 2026/2027",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T05:00:00+03:00",
-          "stop": "2026-12-03T07:00:00+03:00",
-          "title": "Everton v Liverpool – English Premier League 2026/2027",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T07:00:00+03:00",
-          "stop": "2026-12-03T09:00:00+03:00",
-          "title": "Arsenal v Manchester City – English Premier League 2026/2027",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T09:00:00+03:00",
-          "stop": "2026-12-03T11:00:00+03:00",
-          "title": "Nottingham Forest v Chelsea – English Premier League 2026/2027",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T11:00:00+03:00",
-          "stop": "2026-12-03T13:00:00+03:00",
-          "title": "Everton v Liverpool – English Premier League 2026/2027",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T13:00:00+03:00",
-          "stop": "2026-12-03T15:00:00+03:00",
-          "title": "F1 Qatar Grand Prix – 2026",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T15:00:00+03:00",
-          "stop": "2026-12-03T17:00:00+03:00",
-          "title": "Arsenal v Manchester City – English Premier League 2026/2027",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T17:00:00+03:00",
-          "stop": "2026-12-03T18:40:00+03:00",
-          "title": "Nottingham Forest v Chelsea – English Premier League 2026/2027",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T18:40:00+03:00",
-          "stop": "2026-12-03T20:35:00+03:00",
-          "title": "Brentford – Arsenal – English Premier League 2026/2027",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T20:35:00+03:00",
-          "stop": "2026-12-03T22:30:00+03:00",
-          "title": "F1 Qatar Grand Prix – 2026",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T22:30:00+03:00",
-          "stop": "2026-12-04T01:30:00+03:00",
-          "title": "⋗ Tottenham Hotspur – Fulham – English Premier League 2026/2027",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-04",
       "programs": [
@@ -178,6 +89,25 @@
           "start": "2026-12-04T21:00:00+03:00",
           "stop": "2026-12-04T22:45:00+03:00",
           "title": "Arsenal v Manchester City – English Premier League 2026/2027",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T22:45:00+03:00",
+          "stop": "2026-12-05T15:00:00+03:00",
+          "title": "F1 Qatar Grand Prix – 2026",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "programs": [
+        {
+          "start": "2026-12-05T15:00:00+03:00",
+          "stop": "2026-12-06T15:30:00+03:00",
+          "title": "⋗ Chelsea – Liverpool – English Premier League 2026/2027",
           "description": "L",
           "category": null
         }

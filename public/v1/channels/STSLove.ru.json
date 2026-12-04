@@ -8,71 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
+  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
   "available": true,
-  "programmeCount": 19,
+  "programmeCount": 14,
   "days": [
-    {
-      "date": "2026-12-03",
-      "programs": [
-        {
-          "start": "2026-12-03T00:30:00+03:00",
-          "stop": "2026-12-03T02:20:00+03:00",
-          "title": "т/с Метод Лавровой.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T02:20:00+03:00",
-          "stop": "2026-12-03T06:00:00+03:00",
-          "title": "Даешь молодежь!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T06:00:00+03:00",
-          "stop": "2026-12-03T07:00:00+03:00",
-          "title": "Даешь молодежь!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T07:00:00+03:00",
-          "stop": "2026-12-03T09:50:00+03:00",
-          "title": "м/ф Три кота.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T09:50:00+03:00",
-          "stop": "2026-12-03T14:05:00+03:00",
-          "title": "т/с Отель Элеон.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T14:05:00+03:00",
-          "stop": "2026-12-03T20:25:00+03:00",
-          "title": "т/с Ранетки.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T20:25:00+03:00",
-          "stop": "2026-12-03T21:25:00+03:00",
-          "title": "т/с Метод Лавровой.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T21:25:00+03:00",
-          "stop": "2026-12-04T02:20:00+03:00",
-          "title": "т/с Метод Лавровой.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-04",
       "programs": [
@@ -155,6 +94,32 @@
           "start": "2026-12-05T20:30:00+03:00",
           "stop": "2026-12-06T00:40:00+03:00",
           "title": "т/с Молодежка. Новая смена.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "programs": [
+        {
+          "start": "2026-12-06T00:40:00+03:00",
+          "stop": "2026-12-06T02:25:00+03:00",
+          "title": "т/с Молодежка. Новая смена.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T02:25:00+03:00",
+          "stop": "2026-12-06T04:45:00+03:00",
+          "title": "т/с Я лечу.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T04:45:00+03:00",
+          "stop": "2026-12-06T05:45:00+03:00",
+          "title": "Даешь молодежь!",
           "description": "L",
           "category": null
         }

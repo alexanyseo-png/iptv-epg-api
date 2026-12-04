@@ -8,92 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
+  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
   "available": true,
   "programmeCount": 23,
   "days": [
-    {
-      "date": "2026-12-03",
-      "programs": [
-        {
-          "start": "2026-12-03T01:00:00+03:00",
-          "stop": "2026-12-03T03:00:00+03:00",
-          "title": "MotoGP: Състезание за Голямата награда на Валенсия",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T03:00:00+03:00",
-          "stop": "2026-12-03T04:15:00+03:00",
-          "title": "Moto2: Състезание за Голямата награда на Валенсия",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T04:15:00+03:00",
-          "stop": "2026-12-03T05:30:00+03:00",
-          "title": "Moto3: Състезание за Голямата награда на Валенсия",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T05:30:00+03:00",
-          "stop": "2026-12-03T09:00:00+03:00",
-          "title": "Голф: ISPS Handa Australian Open: 1 кръг",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T09:00:00+03:00",
-          "stop": "2026-12-03T11:00:00+03:00",
-          "title": "Волейбол – Шампионска лига, жени: Мюлуз – Вакъфбанк",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T11:00:00+03:00",
-          "stop": "2026-12-03T12:00:00+03:00",
-          "title": "Зона волей",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T12:00:00+03:00",
-          "stop": "2026-12-03T17:30:00+03:00",
-          "title": "Голф: Nedbank Golf Challenge: 1 кръг",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T17:30:00+03:00",
-          "stop": "2026-12-03T19:45:00+03:00",
-          "title": "Волейбол – Шампионска лига, жени: Дрезднер – Конелиано",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T19:45:00+03:00",
-          "stop": "2026-12-03T20:45:00+03:00",
-          "title": "Спорна топка",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T20:45:00+03:00",
-          "stop": "2026-12-03T22:45:00+03:00",
-          "title": "Баскетбол: Евролига: 15 кръг: Фенербахче – Цървена Звезда",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T22:45:00+03:00",
-          "stop": "2026-12-04T00:45:00+03:00",
-          "title": "Баскетбол: Евролига: 15 кръг: Анадолу Ефес – Валенсия",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-04",
       "programs": [
@@ -178,6 +96,88 @@
           "start": "2026-12-04T21:30:00+03:00",
           "stop": "2026-12-04T23:30:00+03:00",
           "title": "Волейбол – Таурон лига: Олщин – Шлепск",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T23:30:00+03:00",
+          "stop": "2026-12-05T00:45:00+03:00",
+          "title": "Суперкар. 2026 с-н",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "programs": [
+        {
+          "start": "2026-12-05T03:00:00+03:00",
+          "stop": "2026-12-05T05:30:00+03:00",
+          "title": "Суперкар. 2026 с-н",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T05:30:00+03:00",
+          "stop": "2026-12-05T08:30:00+03:00",
+          "title": "⋗ Голф: Australian Open",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T08:30:00+03:00",
+          "stop": "2026-12-05T09:00:00+03:00",
+          "title": "⋗ Голф: Australian Open",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T09:00:00+03:00",
+          "stop": "2026-12-05T11:00:00+03:00",
+          "title": "Евролига: Бешикташ – Панатинайкос",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T11:00:00+03:00",
+          "stop": "2026-12-05T12:00:00+03:00",
+          "title": "MotoGP: Обзор на състезанието за Голямата награда на Валенсия",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T12:00:00+03:00",
+          "stop": "2026-12-05T15:00:00+03:00",
+          "title": "⋗ Голф: Nedbank Golf Challenge",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T15:00:00+03:00",
+          "stop": "2026-12-05T17:30:00+03:00",
+          "title": "⋗ Голф: Nedbank Golf Challenge",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T17:30:00+03:00",
+          "stop": "2026-12-05T19:30:00+03:00",
+          "title": "Евролига: Олимпиакос – АСВЕЛ",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T19:30:00+03:00",
+          "stop": "2026-12-05T20:00:00+03:00",
+          "title": "NFL: Обзор 12 кръг",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T20:00:00+03:00",
+          "stop": "2026-12-05T23:00:00+03:00",
+          "title": "⋗ Сенши – Бойна Галавечер от Варна",
           "description": "L",
           "category": null
         }

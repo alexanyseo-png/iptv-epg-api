@@ -8,22 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
+  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
   "available": true,
-  "programmeCount": 4,
+  "programmeCount": 10,
   "days": [
-    {
-      "date": "2026-12-03",
-      "programs": [
-        {
-          "start": "2026-12-03T08:00:00+03:00",
-          "stop": "2026-12-04T08:00:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-04",
       "programs": [
@@ -45,6 +33,60 @@
           "start": "2026-12-04T20:00:00+03:00",
           "stop": "2026-12-04T22:30:00+03:00",
           "title": "⋗ 2. BL: Energie Cottbus – VfL Osnabrück, 14. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T22:30:00+03:00",
+          "stop": "2026-12-05T08:00:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "programs": [
+        {
+          "start": "2026-12-05T08:00:00+03:00",
+          "stop": "2026-12-05T14:10:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T14:10:00+03:00",
+          "stop": "2026-12-05T14:30:00+03:00",
+          "title": "⋗ 2. Bundesliga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T14:30:00+03:00",
+          "stop": "2026-12-05T17:00:00+03:00",
+          "title": "⋗ 2. BL: 1. FC Kaiserslautern – SpVgg Greuther Fürth, 14. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T17:00:00+03:00",
+          "stop": "2026-12-05T17:15:00+03:00",
+          "title": "⋗ BL: FCA – KOE: NEO.bet Countdown, 12. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T17:15:00+03:00",
+          "stop": "2026-12-05T19:45:00+03:00",
+          "title": "⋗ BL: FC Augsburg – 1. FC Köln, 12. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T19:45:00+03:00",
+          "stop": "2026-12-06T08:00:00+03:00",
+          "title": "Sendepause",
           "description": "L",
           "category": null
         }

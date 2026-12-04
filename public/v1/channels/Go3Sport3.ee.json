@@ -8,29 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
+  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
   "available": true,
-  "programmeCount": 13,
+  "programmeCount": 22,
   "days": [
-    {
-      "date": "2026-12-03",
-      "programs": [
-        {
-          "start": "2026-12-03T00:45:00+03:00",
-          "stop": "2026-12-03T21:40:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T21:40:00+03:00",
-          "stop": "2026-12-04T00:15:00+03:00",
-          "title": "Hokejs: Šveices Nacionālā līga. Zug – Ajoie",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-04",
       "programs": [
@@ -43,13 +24,13 @@
         },
         {
           "start": "2026-12-04T11:00:00+03:00",
-          "stop": "2026-12-04T12:10:00+03:00",
-          "title": "Bobslejs un Skeletons. Insbruka. Skeletons. 1. brauciens (V)",
+          "stop": "2026-12-04T12:15:00+03:00",
+          "title": "Skeleton IBSF. Innsbruck 1 Skeleton M Heat 1",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-04T12:10:00+03:00",
+          "start": "2026-12-04T12:15:00+03:00",
           "stop": "2026-12-04T12:45:00+03:00",
           "title": "Перерыв в программе",
           "description": "L",
@@ -58,7 +39,7 @@
         {
           "start": "2026-12-04T12:45:00+03:00",
           "stop": "2026-12-04T13:35:00+03:00",
-          "title": "Bobslejs un Skeletons. Insbruka. Skeletons. 2. brauciens (V)",
+          "title": "Skeleton IBSF. Innsbruck 1 Skeleton M Heat 2",
           "description": "L",
           "category": null
         },
@@ -72,7 +53,7 @@
         {
           "start": "2026-12-04T15:00:00+03:00",
           "stop": "2026-12-04T16:10:00+03:00",
-          "title": "Bobslejs un Skeletons. Insbruka. Skeletons. 1. brauciens (S)",
+          "title": "Skeleton IBSF. Innsbruck 1 Skeleton W Heat 1",
           "description": "L",
           "category": null
         },
@@ -86,7 +67,7 @@
         {
           "start": "2026-12-04T16:45:00+03:00",
           "stop": "2026-12-04T17:35:00+03:00",
-          "title": "Bobslejs un Skeletons. Insbruka. Skeletons. 2. brauciens (S)",
+          "title": "Skeleton IBSF. Innsbruck 1 Skeleton W Heat 2",
           "description": "L",
           "category": null
         },
@@ -100,7 +81,7 @@
         {
           "start": "2026-12-04T19:00:00+03:00",
           "stop": "2026-12-04T20:15:00+03:00",
-          "title": "Bobslejs un Skeletons. Insbruka. Skeletons. Komandu sacīkstes",
+          "title": "Skeleton IBSF. Innsbruck 1 Skeleton team event",
           "description": "L",
           "category": null
         },
@@ -108,6 +89,88 @@
           "start": "2026-12-04T20:15:00+03:00",
           "stop": "2026-12-04T22:00:00+03:00",
           "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-04T22:00:00+03:00",
+          "stop": "2026-12-05T00:30:00+03:00",
+          "title": "EuroLeague. Olympiacos – ASVEL",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "programs": [
+        {
+          "start": "2026-12-05T00:30:00+03:00",
+          "stop": "2026-12-05T11:30:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T11:30:00+03:00",
+          "stop": "2026-12-05T12:20:00+03:00",
+          "title": "Bosbsleigh. Innsbruck 1 Bobsleigh 2-Men Heat 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T12:20:00+03:00",
+          "stop": "2026-12-05T13:00:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T13:00:00+03:00",
+          "stop": "2026-12-05T13:50:00+03:00",
+          "title": "Bosbsleigh IBSF. Innsbruck 1 Bobsleigh 2-Men Heat 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T13:50:00+03:00",
+          "stop": "2026-12-05T15:30:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T15:30:00+03:00",
+          "stop": "2026-12-05T16:20:00+03:00",
+          "title": "Bosbsleigh IBSF. Innsbruck 1 Monobob W Heat 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T16:20:00+03:00",
+          "stop": "2026-12-05T17:00:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T17:00:00+03:00",
+          "stop": "2026-12-05T17:50:00+03:00",
+          "title": "Bosbsleigh IBSF. Innsbruck 1 Monobob W Heat 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T17:50:00+03:00",
+          "stop": "2026-12-05T21:40:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T21:40:00+03:00",
+          "stop": "2026-12-06T00:15:00+03:00",
+          "title": "Switzerland National League. ZSC Lions – SCL Tigers",
           "description": "L",
           "category": null
         }

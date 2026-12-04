@@ -8,50 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-03T07:31:58.872506+00:00",
+  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
   "available": true,
-  "programmeCount": 8,
+  "programmeCount": 7,
   "days": [
-    {
-      "date": "2026-12-03",
-      "programs": [
-        {
-          "start": "2026-12-03T01:00:00+03:00",
-          "stop": "2026-12-03T06:20:00+03:00",
-          "title": "т/с Последний мент",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T06:20:00+03:00",
-          "stop": "2026-12-03T10:40:00+03:00",
-          "title": "т/с Агент национальной безопасности",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T10:40:00+03:00",
-          "stop": "2026-12-03T15:00:00+03:00",
-          "title": "т/с Улицы разбитых фонарей",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T15:00:00+03:00",
-          "stop": "2026-12-03T22:30:00+03:00",
-          "title": "т/с Знахарь. Одержимость",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-03T22:30:00+03:00",
-          "stop": "2026-12-04T01:00:00+03:00",
-          "title": "т/с Второе зрение",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-04",
       "programs": [
@@ -73,6 +33,39 @@
           "start": "2026-12-04T12:00:00+03:00",
           "stop": "2026-12-05T00:15:00+03:00",
           "title": "т/с Ментовские войны",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "programs": [
+        {
+          "start": "2026-12-05T00:15:00+03:00",
+          "stop": "2026-12-05T08:20:00+03:00",
+          "title": "т/с Анна-детективъ",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T08:20:00+03:00",
+          "stop": "2026-12-05T10:00:00+03:00",
+          "title": "х/ф Папа",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T10:00:00+03:00",
+          "stop": "2026-12-05T17:40:00+03:00",
+          "title": "т/с Отчий берег",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T17:40:00+03:00",
+          "stop": "2026-12-05T23:20:00+03:00",
+          "title": "т/с Участок",
           "description": "L",
           "category": null
         }
