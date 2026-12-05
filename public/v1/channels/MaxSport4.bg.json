@@ -8,120 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
+  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
   "available": true,
-  "programmeCount": 30,
+  "programmeCount": 16,
   "days": [
-    {
-      "date": "2026-12-04",
-      "programs": [
-        {
-          "start": "2026-12-04T00:00:00+03:00",
-          "stop": "2026-12-04T02:00:00+03:00",
-          "title": "Футбол: Испанска Ла Лига: 14 кръг: Реал Мадрид – Алавес",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T02:00:00+03:00",
-          "stop": "2026-12-04T04:00:00+03:00",
-          "title": "Ла Лига: Реал Сосиедад – Севиля",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T04:00:00+03:00",
-          "stop": "2026-12-04T05:00:00+03:00",
-          "title": "LaLiga дневник",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T05:00:00+03:00",
-          "stop": "2026-12-04T08:00:00+03:00",
-          "title": "Голф: Nedbank Golf Challenge: 1 кръг",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T08:00:00+03:00",
-          "stop": "2026-12-04T09:00:00+03:00",
-          "title": "Голф: Nedbank Golf Challenge",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T09:00:00+03:00",
-          "stop": "2026-12-04T11:00:00+03:00",
-          "title": "Купа на Краля: Нумансия – Атлетик Билбао",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T11:00:00+03:00",
-          "stop": "2026-12-04T13:00:00+03:00",
-          "title": "Ла Лига: Валенсия – Осасуна",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T13:00:00+03:00",
-          "stop": "2026-12-04T15:00:00+03:00",
-          "title": "Ла Лига: Елче – Атлетико Мадрид",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T15:00:00+03:00",
-          "stop": "2026-12-04T17:00:00+03:00",
-          "title": "Купа на Краля: Хаен – Валенсия",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T17:00:00+03:00",
-          "stop": "2026-12-04T19:00:00+03:00",
-          "title": "Ла Лига: Реал Сосиедад – Реал Мадрид",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T19:00:00+03:00",
-          "stop": "2026-12-04T21:00:00+03:00",
-          "title": "Ла Лига: Барселона – Атлетико Мадрид",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T21:00:00+03:00",
-          "stop": "2026-12-04T22:00:00+03:00",
-          "title": "Пред Стадиона",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T22:00:00+03:00",
-          "stop": "2026-12-04T22:30:00+03:00",
-          "title": "Пред Стадиона",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T22:30:00+03:00",
-          "stop": "2026-12-04T23:00:00+03:00",
-          "title": "Преди кръга",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T23:00:00+03:00",
-          "stop": "2026-12-05T01:00:00+03:00",
-          "title": "⋗ Ла Лига: Алавес – Еспаньол",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "programs": [
@@ -227,6 +117,13 @@
           "start": "2026-12-05T20:30:00+03:00",
           "stop": "2026-12-05T22:30:00+03:00",
           "title": "⋗ Ла Лига: Виляреал – Реал Сосиедад",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T22:30:00+03:00",
+          "stop": "2026-12-05T23:00:00+03:00",
+          "title": "Футбол",
           "description": "L",
           "category": null
         }

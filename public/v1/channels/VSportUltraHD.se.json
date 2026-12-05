@@ -8,36 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
+  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
   "available": true,
-  "programmeCount": 6,
+  "programmeCount": 4,
   "days": [
-    {
-      "date": "2026-12-04",
-      "programs": [
-        {
-          "start": "2026-12-04T12:00:00+03:00",
-          "stop": "2026-12-04T20:30:00+03:00",
-          "title": "RedBull TV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T20:30:00+03:00",
-          "stop": "2026-12-04T23:00:00+03:00",
-          "title": "Valioliiga: Tottenham – Fulham",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T23:00:00+03:00",
-          "stop": "2026-12-05T02:00:00+03:00",
-          "title": "Formula 1: Qatarin GP – Osakilpailu",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "programs": [
@@ -59,6 +33,13 @@
           "start": "2026-12-05T20:00:00+03:00",
           "stop": "2026-12-05T22:55:00+03:00",
           "title": "Formula 1: Qatarin GP – Osakilpailu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T22:55:00+03:00",
+          "stop": "2026-12-06T02:00:00+03:00",
+          "title": "Valioliiga: Brentford – Manchester City",
           "description": "L",
           "category": null
         }

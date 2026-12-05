@@ -8,43 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
+  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
   "available": true,
-  "programmeCount": 11,
+  "programmeCount": 12,
   "days": [
-    {
-      "date": "2026-12-04",
-      "programs": [
-        {
-          "start": "2026-12-04T08:00:00+03:00",
-          "stop": "2026-12-04T19:40:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T19:40:00+03:00",
-          "stop": "2026-12-04T20:00:00+03:00",
-          "title": "⋗ 2. Bundesliga",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T20:00:00+03:00",
-          "stop": "2026-12-04T22:30:00+03:00",
-          "title": "⋗ 2. BL: Arminia Bielefeld – Dynamo Dresden, 14. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T22:30:00+03:00",
-          "stop": "2026-12-05T00:30:00+03:00",
-          "title": "⋗ BL: Sky Sport Fantasy: FCB – SCP, 12. Spieltag",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "programs": [
@@ -94,6 +61,46 @@
           "start": "2026-12-05T19:45:00+03:00",
           "stop": "2026-12-05T23:15:00+03:00",
           "title": "⋗ BL: Tactical Feed: SGE – SVW, 12. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T23:15:00+03:00",
+          "stop": "2026-12-06T08:00:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "programs": [
+        {
+          "start": "2026-12-06T08:00:00+03:00",
+          "stop": "2026-12-06T14:40:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T14:40:00+03:00",
+          "stop": "2026-12-06T15:00:00+03:00",
+          "title": "2. Bundesliga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T15:00:00+03:00",
+          "stop": "2026-12-06T17:30:00+03:00",
+          "title": "⋗ 2. BL: FC St. Pauli – 1. FC Heidenheim, 14. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T17:30:00+03:00",
+          "stop": "2026-12-07T08:00:00+03:00",
+          "title": "Sendepause",
           "description": "L",
           "category": null
         }

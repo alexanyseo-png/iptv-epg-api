@@ -8,113 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
+  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
   "available": true,
-  "programmeCount": 28,
+  "programmeCount": 26,
   "days": [
-    {
-      "date": "2026-12-04",
-      "programs": [
-        {
-          "start": "2026-12-04T00:55:00+03:00",
-          "stop": "2026-12-04T02:35:00+03:00",
-          "title": "30 свиданий.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T02:35:00+03:00",
-          "stop": "2026-12-04T04:15:00+03:00",
-          "title": "Один вдох.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T04:15:00+03:00",
-          "stop": "2026-12-04T06:20:00+03:00",
-          "title": "Смотри на меня!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T06:20:00+03:00",
-          "stop": "2026-12-04T07:15:00+03:00",
-          "title": "Счастливый билетик.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T07:15:00+03:00",
-          "stop": "2026-12-04T09:25:00+03:00",
-          "title": "Соврёшь — умрёшь.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T09:25:00+03:00",
-          "stop": "2026-12-04T11:25:00+03:00",
-          "title": "Между нами лето.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T11:25:00+03:00",
-          "stop": "2026-12-04T13:05:00+03:00",
-          "title": "Грешник.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T13:05:00+03:00",
-          "stop": "2026-12-04T14:45:00+03:00",
-          "title": "Аквариум.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T14:45:00+03:00",
-          "stop": "2026-12-04T16:25:00+03:00",
-          "title": "В стиле jazz.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T16:25:00+03:00",
-          "stop": "2026-12-04T17:50:00+03:00",
-          "title": "Однажды со мной.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T17:50:00+03:00",
-          "stop": "2026-12-04T20:00:00+03:00",
-          "title": "Петрополис.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T20:00:00+03:00",
-          "stop": "2026-12-04T21:55:00+03:00",
-          "title": "Норвег.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T21:55:00+03:00",
-          "stop": "2026-12-04T23:35:00+03:00",
-          "title": "В небо за мечтой.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T23:35:00+03:00",
-          "stop": "2026-12-05T01:55:00+03:00",
-          "title": "Дом.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "programs": [
@@ -216,8 +113,92 @@
       "programs": [
         {
           "start": "2026-12-06T01:15:00+03:00",
-          "stop": "2026-12-06T02:15:00+03:00",
+          "stop": "2026-12-06T03:20:00+03:00",
           "title": "Соврёшь — умрёшь.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T03:20:00+03:00",
+          "stop": "2026-12-06T04:50:00+03:00",
+          "title": "Любит не любит.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T04:50:00+03:00",
+          "stop": "2026-12-06T06:15:00+03:00",
+          "title": "МиниМакс.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T06:15:00+03:00",
+          "stop": "2026-12-06T07:50:00+03:00",
+          "title": "Аквариум.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T07:50:00+03:00",
+          "stop": "2026-12-06T09:30:00+03:00",
+          "title": "В стиле jazz.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T09:30:00+03:00",
+          "stop": "2026-12-06T11:00:00+03:00",
+          "title": "Однажды со мной.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T11:00:00+03:00",
+          "stop": "2026-12-06T13:00:00+03:00",
+          "title": "Петрополис.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T13:00:00+03:00",
+          "stop": "2026-12-06T15:00:00+03:00",
+          "title": "Норвег.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T15:00:00+03:00",
+          "stop": "2026-12-06T16:40:00+03:00",
+          "title": "В небо за мечтой.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T16:40:00+03:00",
+          "stop": "2026-12-06T18:15:00+03:00",
+          "title": "Мужская женская игра.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T18:15:00+03:00",
+          "stop": "2026-12-06T20:00:00+03:00",
+          "title": "Уик-Энд.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T20:00:00+03:00",
+          "stop": "2026-12-06T22:40:00+03:00",
+          "title": "Территория.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T22:40:00+03:00",
+          "stop": "2026-12-06T23:40:00+03:00",
+          "title": "Землетрясение.",
           "description": "L",
           "category": null
         }

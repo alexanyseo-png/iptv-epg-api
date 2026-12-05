@@ -8,36 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
+  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
   "available": true,
-  "programmeCount": 10,
+  "programmeCount": 13,
   "days": [
-    {
-      "date": "2026-12-04",
-      "programs": [
-        {
-          "start": "2026-12-04T08:00:00+03:00",
-          "stop": "2026-12-04T21:10:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T21:10:00+03:00",
-          "stop": "2026-12-04T21:30:00+03:00",
-          "title": "BL: Es folgt",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T21:30:00+03:00",
-          "stop": "2026-12-05T01:15:00+03:00",
-          "title": "⋗ BL: FC Bayern München – SC Paderborn 07, Flutlicht-Freitag, 12. Spieltag",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "programs": [
@@ -87,6 +61,53 @@
           "start": "2026-12-05T19:45:00+03:00",
           "stop": "2026-12-05T23:15:00+03:00",
           "title": "⋗ BL: Eintracht Frankfurt – Werder Bremen, tipico Topspiel der Woche, 12. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T23:15:00+03:00",
+          "stop": "2026-12-06T08:00:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "programs": [
+        {
+          "start": "2026-12-06T08:00:00+03:00",
+          "stop": "2026-12-06T14:40:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T14:40:00+03:00",
+          "stop": "2026-12-06T15:00:00+03:00",
+          "title": "2. Bundesliga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T15:00:00+03:00",
+          "stop": "2026-12-06T17:30:00+03:00",
+          "title": "⋗ 2. BL: Sonntags-Konferenz, 14. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T17:30:00+03:00",
+          "stop": "2026-12-06T18:45:00+03:00",
+          "title": "⋗ 2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show, 14. Spieltag, Sonntag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T18:45:00+03:00",
+          "stop": "2026-12-07T08:00:00+03:00",
+          "title": "Sendepause",
           "description": "L",
           "category": null
         }

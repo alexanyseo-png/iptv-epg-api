@@ -8,106 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
+  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
   "available": true,
-  "programmeCount": 27,
+  "programmeCount": 25,
   "days": [
-    {
-      "date": "2026-12-04",
-      "programs": [
-        {
-          "start": "2026-12-04T00:30:00+03:00",
-          "stop": "2026-12-04T02:10:00+03:00",
-          "title": "Неубиваемый.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T02:10:00+03:00",
-          "stop": "2026-12-04T04:05:00+03:00",
-          "title": "Завербованный.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T04:05:00+03:00",
-          "stop": "2026-12-04T06:15:00+03:00",
-          "title": "Боги Египта.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T06:15:00+03:00",
-          "stop": "2026-12-04T08:25:00+03:00",
-          "title": "Вспомнить всё.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T08:25:00+03:00",
-          "stop": "2026-12-04T10:10:00+03:00",
-          "title": "Напролом.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T10:10:00+03:00",
-          "stop": "2026-12-04T12:00:00+03:00",
-          "title": "Резидент.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T12:00:00+03:00",
-          "stop": "2026-12-04T13:55:00+03:00",
-          "title": "Игра киллера.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T13:55:00+03:00",
-          "stop": "2026-12-04T16:30:00+03:00",
-          "title": "Мидуэй.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T16:30:00+03:00",
-          "stop": "2026-12-04T17:55:00+03:00",
-          "title": "Рэкетир.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T17:55:00+03:00",
-          "stop": "2026-12-04T20:00:00+03:00",
-          "title": "Рэкетир-2.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T20:00:00+03:00",
-          "stop": "2026-12-04T21:50:00+03:00",
-          "title": "Рэкетир. Новые времена.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T21:50:00+03:00",
-          "stop": "2026-12-04T23:30:00+03:00",
-          "title": "Охранник.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T23:30:00+03:00",
-          "stop": "2026-12-05T01:10:00+03:00",
-          "title": "Уцелевшая.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "programs": [
@@ -209,8 +113,85 @@
       "programs": [
         {
           "start": "2026-12-06T01:15:00+03:00",
-          "stop": "2026-12-06T02:15:00+03:00",
+          "stop": "2026-12-06T03:35:00+03:00",
           "title": "Охота на воров 2: Пантера.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T03:35:00+03:00",
+          "stop": "2026-12-06T05:15:00+03:00",
+          "title": "Реальные парни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T05:15:00+03:00",
+          "stop": "2026-12-06T07:30:00+03:00",
+          "title": "Боги Египта.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T07:30:00+03:00",
+          "stop": "2026-12-06T09:15:00+03:00",
+          "title": "Охранник.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T09:15:00+03:00",
+          "stop": "2026-12-06T12:05:00+03:00",
+          "title": "Балканский рубеж.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T12:05:00+03:00",
+          "stop": "2026-12-06T13:35:00+03:00",
+          "title": "Рэкетир.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T13:35:00+03:00",
+          "stop": "2026-12-06T15:40:00+03:00",
+          "title": "Рэкетир-2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T15:40:00+03:00",
+          "stop": "2026-12-06T17:30:00+03:00",
+          "title": "Рэкетир. Новые времена.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T17:30:00+03:00",
+          "stop": "2026-12-06T20:00:00+03:00",
+          "title": "Мидуэй.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T20:00:00+03:00",
+          "stop": "2026-12-06T21:40:00+03:00",
+          "title": "Напролом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T21:40:00+03:00",
+          "stop": "2026-12-06T23:30:00+03:00",
+          "title": "Игра киллера.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T23:30:00+03:00",
+          "stop": "2026-12-07T00:30:00+03:00",
+          "title": "Резидент.",
           "description": "L",
           "category": null
         }

@@ -8,351 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
+  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
   "available": true,
-  "programmeCount": 73,
+  "programmeCount": 56,
   "days": [
-    {
-      "date": "2026-12-04",
-      "programs": [
-        {
-          "start": "2026-12-04T00:40:00+03:00",
-          "stop": "2026-12-04T01:45:00+03:00",
-          "title": "Narcos. Narkotikų prekeiviai. Meksika",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T01:45:00+03:00",
-          "stop": "2026-12-04T02:10:00+03:00",
-          "title": "Gamtininko užrašai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T02:10:00+03:00",
-          "stop": "2026-12-04T02:40:00+03:00",
-          "title": "35 metai tylos. Kaip saugojome laisvę (subtitruota)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T02:40:00+03:00",
-          "stop": "2026-12-04T03:05:00+03:00",
-          "title": "Aštuonkojis",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T03:05:00+03:00",
-          "stop": "2026-12-04T04:05:00+03:00",
-          "title": "Stonkus tiesiogiai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T04:05:00+03:00",
-          "stop": "2026-12-04T04:30:00+03:00",
-          "title": "Gyvūnų jaunikliai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T04:30:00+03:00",
-          "stop": "2026-12-04T05:00:00+03:00",
-          "title": "Menora (subtitruota)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T05:00:00+03:00",
-          "stop": "2026-12-04T05:05:00+03:00",
-          "title": "LRT RADIJO žinios",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T05:05:00+03:00",
-          "stop": "2026-12-04T06:00:00+03:00",
-          "title": "Stilius (subtitruota)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T06:00:00+03:00",
-          "stop": "2026-12-04T06:05:00+03:00",
-          "title": "LRT RADIJO žinios",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T06:05:00+03:00",
-          "stop": "2026-12-04T07:00:00+03:00",
-          "title": "Gyvenimas laukinėje gamtoje su Benu Fogliu",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T07:00:00+03:00",
-          "stop": "2026-12-04T07:02:00+03:00",
-          "title": "Lietuvos Respublikos himnas",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T07:02:00+03:00",
-          "stop": "2026-12-04T07:30:00+03:00",
-          "title": "Labas rytas, Lietuva",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T07:30:00+03:00",
-          "stop": "2026-12-04T07:40:00+03:00",
-          "title": "Žinios. Sportas. Orai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T07:40:00+03:00",
-          "stop": "2026-12-04T08:00:00+03:00",
-          "title": "Labas rytas, Lietuva",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T08:00:00+03:00",
-          "stop": "2026-12-04T08:07:00+03:00",
-          "title": "Žinios. Orai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T08:07:00+03:00",
-          "stop": "2026-12-04T08:30:00+03:00",
-          "title": "Labas rytas, Lietuva",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T08:30:00+03:00",
-          "stop": "2026-12-04T08:37:00+03:00",
-          "title": "Žinios. Orai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T08:37:00+03:00",
-          "stop": "2026-12-04T09:00:00+03:00",
-          "title": "Labas rytas, Lietuva",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T09:00:00+03:00",
-          "stop": "2026-12-04T09:07:00+03:00",
-          "title": "Žinios. Orai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T09:07:00+03:00",
-          "stop": "2026-12-04T09:30:00+03:00",
-          "title": "Labas rytas, Lietuva",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T09:30:00+03:00",
-          "stop": "2026-12-04T09:40:00+03:00",
-          "title": "Žinios. Sportas. Orai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T09:40:00+03:00",
-          "stop": "2026-12-04T09:50:00+03:00",
-          "title": "Labas rytas, Lietuva",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T09:50:00+03:00",
-          "stop": "2026-12-04T10:00:00+03:00",
-          "title": "Maltiečių sriuba 2026. Siužetai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T10:00:00+03:00",
-          "stop": "2026-12-04T10:45:00+03:00",
-          "title": "Kelno kriminalinė policija",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T10:45:00+03:00",
-          "stop": "2026-12-04T11:00:00+03:00",
-          "title": "Euromaxx",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T11:00:00+03:00",
-          "stop": "2026-12-04T12:00:00+03:00",
-          "title": "Nacionaliniai Maldos pusryčiai «Žmogaus orumas dirbtinio intelekto amžiuje»",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T12:00:00+03:00",
-          "stop": "2026-12-04T12:30:00+03:00",
-          "title": "Šventadienio mintys",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T12:30:00+03:00",
-          "stop": "2026-12-04T13:20:00+03:00",
-          "title": "Tandemas",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T13:20:00+03:00",
-          "stop": "2026-12-04T13:45:00+03:00",
-          "title": "Spėk ir atspėk",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T13:45:00+03:00",
-          "stop": "2026-12-04T14:15:00+03:00",
-          "title": "Kas ir kodėl?",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T14:15:00+03:00",
-          "stop": "2026-12-04T15:00:00+03:00",
-          "title": "Gyvenimas laukinėje gamtoje su Benu Fogliu",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T15:00:00+03:00",
-          "stop": "2026-12-04T15:20:00+03:00",
-          "title": "Žinios. Orai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T15:20:00+03:00",
-          "stop": "2026-12-04T16:00:00+03:00",
-          "title": "Laba diena, Lietuva",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T16:00:00+03:00",
-          "stop": "2026-12-04T16:15:00+03:00",
-          "title": "Žinios. Orai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T16:15:00+03:00",
-          "stop": "2026-12-04T17:00:00+03:00",
-          "title": "Laba diena, Lietuva",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T17:00:00+03:00",
-          "stop": "2026-12-04T17:30:00+03:00",
-          "title": "Žinios. Orai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T17:30:00+03:00",
-          "stop": "2026-12-04T18:30:00+03:00",
-          "title": "Pažadas",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T18:30:00+03:00",
-          "stop": "2026-12-04T19:00:00+03:00",
-          "title": "Spėk ir atspėk",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T19:00:00+03:00",
-          "stop": "2026-12-04T19:30:00+03:00",
-          "title": "Kas ir kodėl?",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T19:30:00+03:00",
-          "stop": "2026-12-04T20:25:00+03:00",
-          "title": "Svarbi valanda",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T20:25:00+03:00",
-          "stop": "2026-12-04T20:30:00+03:00",
-          "title": "Maltiečių sriuba 2026. Siužetai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T20:30:00+03:00",
-          "stop": "2026-12-04T21:30:00+03:00",
-          "title": "1 000 pasaulio stebuklų (subtitruota)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T21:30:00+03:00",
-          "stop": "2026-12-04T22:00:00+03:00",
-          "title": "Panorama",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T22:00:00+03:00",
-          "stop": "2026-12-04T22:20:00+03:00",
-          "title": "Dienos tema",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T22:20:00+03:00",
-          "stop": "2026-12-04T22:30:00+03:00",
-          "title": "Sportas. Orai",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T22:30:00+03:00",
-          "stop": "2026-12-04T23:45:00+03:00",
-          "title": "Auksinis protas",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T23:45:00+03:00",
-          "stop": "2026-12-05T01:20:00+03:00",
-          "title": "Bridžitos Džouns dienoraštis",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "programs": [
@@ -527,6 +186,228 @@
         {
           "start": "2026-12-05T21:30:00+03:00",
           "stop": "2026-12-05T21:52:00+03:00",
+          "title": "Panorama",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T21:52:00+03:00",
+          "stop": "2026-12-05T22:00:00+03:00",
+          "title": "Sportas. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T22:00:00+03:00",
+          "stop": "2026-12-05T23:40:00+03:00",
+          "title": "Myliu Lietuvą",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T23:40:00+03:00",
+          "stop": "2026-12-06T01:05:00+03:00",
+          "title": "Zombių žemė",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "programs": [
+        {
+          "start": "2026-12-06T01:05:00+03:00",
+          "stop": "2026-12-06T02:45:00+03:00",
+          "title": "Svajonių mergina",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T02:45:00+03:00",
+          "stop": "2026-12-06T04:20:00+03:00",
+          "title": "Bridžitos Džouns dienoraštis",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T04:20:00+03:00",
+          "stop": "2026-12-06T05:15:00+03:00",
+          "title": "Istorijos detektyvai (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T05:15:00+03:00",
+          "stop": "2026-12-06T05:45:00+03:00",
+          "title": "Baseino gylyje. Danas Rapšys",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T05:45:00+03:00",
+          "stop": "2026-12-06T06:10:00+03:00",
+          "title": "Kosmosas, Žemė, žmogus",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T06:10:00+03:00",
+          "stop": "2026-12-06T07:00:00+03:00",
+          "title": "Gyvenimas laukinėje gamtoje su Benu Fogliu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T07:00:00+03:00",
+          "stop": "2026-12-06T07:02:00+03:00",
+          "title": "Lietuvos Respublikos himnas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T07:02:00+03:00",
+          "stop": "2026-12-06T08:00:00+03:00",
+          "title": "Širdyje lietuvis (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T08:00:00+03:00",
+          "stop": "2026-12-06T08:30:00+03:00",
+          "title": "Čia – kinas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T08:30:00+03:00",
+          "stop": "2026-12-06T09:00:00+03:00",
+          "title": "Kultūros diena",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T09:00:00+03:00",
+          "stop": "2026-12-06T09:30:00+03:00",
+          "title": "Šventadienio mintys",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T09:30:00+03:00",
+          "stop": "2026-12-06T10:00:00+03:00",
+          "title": "Gyventi kaime gera",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T10:00:00+03:00",
+          "stop": "2026-12-06T10:30:00+03:00",
+          "title": "Sodininko kalendorius",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T10:30:00+03:00",
+          "stop": "2026-12-06T11:00:00+03:00",
+          "title": "Gamtininko užrašai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T11:00:00+03:00",
+          "stop": "2026-12-06T11:30:00+03:00",
+          "title": "Gustavo enciklopedija (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T11:30:00+03:00",
+          "stop": "2026-12-06T12:30:00+03:00",
+          "title": "Lietuvos tūkstantmečio vaikai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T12:30:00+03:00",
+          "stop": "2026-12-06T13:00:00+03:00",
+          "title": "Gyvūnų jaunikliai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T13:00:00+03:00",
+          "stop": "2026-12-06T15:00:00+03:00",
+          "title": "Pasaulio plaukimo čempionatas trumpajame 25 m baseine",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T15:00:00+03:00",
+          "stop": "2026-12-06T15:50:00+03:00",
+          "title": "Puaro",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T15:50:00+03:00",
+          "stop": "2026-12-06T16:45:00+03:00",
+          "title": "Puaro",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T16:45:00+03:00",
+          "stop": "2026-12-06T17:00:00+03:00",
+          "title": "Žinios. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T17:00:00+03:00",
+          "stop": "2026-12-06T18:00:00+03:00",
+          "title": "Istorijos detektyvai (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T18:00:00+03:00",
+          "stop": "2026-12-06T19:00:00+03:00",
+          "title": "Vakare su Audrium Giržadu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T19:00:00+03:00",
+          "stop": "2026-12-06T19:30:00+03:00",
+          "title": "Dviračio savaitė",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T19:30:00+03:00",
+          "stop": "2026-12-06T20:00:00+03:00",
+          "title": "Žinios. Sportas. Orai (su vertimu į gestų k.)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T20:00:00+03:00",
+          "stop": "2026-12-06T20:30:00+03:00",
+          "title": "Langas į valdžią",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T20:30:00+03:00",
+          "stop": "2026-12-06T21:30:00+03:00",
+          "title": "Savaitė",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T21:30:00+03:00",
+          "stop": "2026-12-06T21:52:00+03:00",
           "title": "Panorama",
           "description": "L",
           "category": null

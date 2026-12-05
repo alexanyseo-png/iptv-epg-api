@@ -8,71 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
+  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
   "available": true,
-  "programmeCount": 13,
+  "programmeCount": 11,
   "days": [
-    {
-      "date": "2026-12-04",
-      "programs": [
-        {
-          "start": "2026-12-04T01:35:00+03:00",
-          "stop": "2026-12-04T03:40:00+03:00",
-          "title": "Los señores de la guerra",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T03:40:00+03:00",
-          "stop": "2026-12-04T06:30:00+03:00",
-          "title": "Historia que tú hiciste: Champions League 13/14: La Décima: Real Madrid-Atlético de Madrid",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T06:30:00+03:00",
-          "stop": "2026-12-04T08:05:00+03:00",
-          "title": "Historia que tú hiciste: La Quinta. R. Madrid-Eintracht Frankfurt",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T08:05:00+03:00",
-          "stop": "2026-12-04T10:00:00+03:00",
-          "title": "LaLiga (T26/27): FC Barcelona – Real Madrid",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T10:00:00+03:00",
-          "stop": "2026-12-04T14:00:00+03:00",
-          "title": "Real Madrid TV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T14:00:00+03:00",
-          "stop": "2026-12-04T18:00:00+03:00",
-          "title": "Real Madrid TV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T18:00:00+03:00",
-          "stop": "2026-12-04T22:00:00+03:00",
-          "title": "Real Madrid TV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T22:00:00+03:00",
-          "stop": "2026-12-05T02:00:00+03:00",
-          "title": "Real Madrid TV",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "programs": [
@@ -107,6 +46,53 @@
         {
           "start": "2026-12-05T18:00:00+03:00",
           "stop": "2026-12-05T22:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-05T22:00:00+03:00",
+          "stop": "2026-12-06T02:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "programs": [
+        {
+          "start": "2026-12-06T02:00:00+03:00",
+          "stop": "2026-12-06T06:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T06:00:00+03:00",
+          "stop": "2026-12-06T10:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T10:00:00+03:00",
+          "stop": "2026-12-06T14:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T14:00:00+03:00",
+          "stop": "2026-12-06T18:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T18:00:00+03:00",
+          "stop": "2026-12-06T22:00:00+03:00",
           "title": "Real Madrid TV",
           "description": "L",
           "category": null

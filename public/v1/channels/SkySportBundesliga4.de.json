@@ -8,43 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-04T07:58:23.816212+00:00",
+  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
   "available": true,
   "programmeCount": 10,
   "days": [
-    {
-      "date": "2026-12-04",
-      "programs": [
-        {
-          "start": "2026-12-04T08:00:00+03:00",
-          "stop": "2026-12-04T19:40:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T19:40:00+03:00",
-          "stop": "2026-12-04T20:00:00+03:00",
-          "title": "⋗ 2. Bundesliga",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T20:00:00+03:00",
-          "stop": "2026-12-04T22:30:00+03:00",
-          "title": "⋗ 2. BL: Energie Cottbus – VfL Osnabrück, 14. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-04T22:30:00+03:00",
-          "stop": "2026-12-05T08:00:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "programs": [
@@ -86,6 +53,39 @@
         {
           "start": "2026-12-05T19:45:00+03:00",
           "stop": "2026-12-06T08:00:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "programs": [
+        {
+          "start": "2026-12-06T08:00:00+03:00",
+          "stop": "2026-12-06T14:40:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T14:40:00+03:00",
+          "stop": "2026-12-06T15:00:00+03:00",
+          "title": "2. Bundesliga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T15:00:00+03:00",
+          "stop": "2026-12-06T17:30:00+03:00",
+          "title": "⋗ 2. BL: SV Darmstadt 98 – Eintracht Braunschweig, 14. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T17:30:00+03:00",
+          "stop": "2026-12-07T08:00:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null
