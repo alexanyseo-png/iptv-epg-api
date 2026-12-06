@@ -8,127 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
+  "generatedAt": "2026-12-06T07:40:09.634508+00:00",
   "available": true,
-  "programmeCount": 32,
+  "programmeCount": 18,
   "days": [
-    {
-      "date": "2026-12-05",
-      "programs": [
-        {
-          "start": "2026-12-05T01:00:00+03:00",
-          "stop": "2026-12-05T03:00:00+03:00",
-          "title": "Serie A: Milan vs Bologna",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T03:00:00+03:00",
-          "stop": "2026-12-05T05:00:00+03:00",
-          "title": "Serie A: Parma vs Udinese",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T05:00:00+03:00",
-          "stop": "2026-12-05T07:00:00+03:00",
-          "title": "Serie A: Venezia vs Inter",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T07:00:00+03:00",
-          "stop": "2026-12-05T09:00:00+03:00",
-          "title": "Serie A: Bologna vs Roma",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T09:00:00+03:00",
-          "stop": "2026-12-05T11:00:00+03:00",
-          "title": "Serie A: Sassuolo vs Lazio",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T11:00:00+03:00",
-          "stop": "2026-12-05T13:00:00+03:00",
-          "title": "(D) FA Cup: Wimborne vs Bradford",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T13:00:00+03:00",
-          "stop": "2026-12-05T14:00:00+03:00",
-          "title": "Dutch League 2026/27: Highlights Rd14",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T14:00:00+03:00",
-          "stop": "2026-12-05T15:50:00+03:00",
-          "title": "Dutch: Excelsior vs PSV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T15:50:00+03:00",
-          "stop": "2026-12-05T16:20:00+03:00",
-          "title": "Serie A 2026/27: Full Impact Rd13",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T16:20:00+03:00",
-          "stop": "2026-12-05T16:50:00+03:00",
-          "title": "Inside Serie A",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T16:50:00+03:00",
-          "stop": "2026-12-05T19:00:00+03:00",
-          "title": "⋗ Serie A: Monza vs Como",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T19:00:00+03:00",
-          "stop": "2026-12-05T19:30:00+03:00",
-          "title": "Inside Serie A",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T19:30:00+03:00",
-          "stop": "2026-12-05T19:50:00+03:00",
-          "title": "This Is Our Time. 2 с.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T19:50:00+03:00",
-          "stop": "2026-12-05T22:00:00+03:00",
-          "title": "⋗ Serie A: Frosinone vs Inter",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T22:00:00+03:00",
-          "stop": "2026-12-05T22:35:00+03:00",
-          "title": "Inside Serie A",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T22:35:00+03:00",
-          "stop": "2026-12-06T01:00:00+03:00",
-          "title": "⋗ Serie A: Napoli vs Lecce",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-06",
       "programs": [
@@ -241,6 +124,20 @@
           "start": "2026-12-06T19:50:00+03:00",
           "stop": "2026-12-06T22:00:00+03:00",
           "title": "⋗ Serie A: Juventus vs Udinese",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T22:00:00+03:00",
+          "stop": "2026-12-06T22:35:00+03:00",
+          "title": "Inside Serie A",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T22:35:00+03:00",
+          "stop": "2026-12-07T01:00:00+03:00",
+          "title": "⋗ Serie A: Milan vs Parma",
           "description": "L",
           "category": null
         }

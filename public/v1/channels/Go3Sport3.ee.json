@@ -8,85 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
+  "generatedAt": "2026-12-06T07:40:09.634508+00:00",
   "available": true,
-  "programmeCount": 20,
+  "programmeCount": 12,
   "days": [
-    {
-      "date": "2026-12-05",
-      "programs": [
-        {
-          "start": "2026-12-05T00:30:00+03:00",
-          "stop": "2026-12-05T11:30:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T11:30:00+03:00",
-          "stop": "2026-12-05T12:20:00+03:00",
-          "title": "Bosbsleigh. Innsbruck 1 Bobsleigh 2-Men Heat 1",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T12:20:00+03:00",
-          "stop": "2026-12-05T13:00:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T13:00:00+03:00",
-          "stop": "2026-12-05T13:50:00+03:00",
-          "title": "Bosbsleigh IBSF. Innsbruck 1 Bobsleigh 2-Men Heat 2",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T13:50:00+03:00",
-          "stop": "2026-12-05T15:30:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T15:30:00+03:00",
-          "stop": "2026-12-05T16:20:00+03:00",
-          "title": "Bosbsleigh IBSF. Innsbruck 1 Monobob W Heat 1",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T16:20:00+03:00",
-          "stop": "2026-12-05T17:00:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T17:00:00+03:00",
-          "stop": "2026-12-05T17:50:00+03:00",
-          "title": "Bosbsleigh IBSF. Innsbruck 1 Monobob W Heat 2",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T17:50:00+03:00",
-          "stop": "2026-12-05T21:40:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T21:40:00+03:00",
-          "stop": "2026-12-06T00:15:00+03:00",
-          "title": "Switzerland National League. ZSC Lions – SCL Tigers",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-06",
       "programs": [
@@ -157,6 +82,20 @@
           "start": "2026-12-06T19:55:00+03:00",
           "stop": "2026-12-06T22:00:00+03:00",
           "title": "ACB league. Baskonia – Murcia",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T22:00:00+03:00",
+          "stop": "2026-12-06T23:30:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T23:30:00+03:00",
+          "stop": "2026-12-07T02:00:00+03:00",
+          "title": "NBA. Phoenix Suns – Houston Rockets",
           "description": "L",
           "category": null
         }

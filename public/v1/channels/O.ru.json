@@ -8,148 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
+  "generatedAt": "2026-12-06T07:40:09.634508+00:00",
   "available": true,
-  "programmeCount": 33,
+  "programmeCount": 16,
   "days": [
-    {
-      "date": "2026-12-05",
-      "programs": [
-        {
-          "start": "2026-12-05T01:00:00+03:00",
-          "stop": "2026-12-05T03:00:00+03:00",
-          "title": "м/ф Барбоскины",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T03:00:00+03:00",
-          "stop": "2026-12-05T03:05:00+03:00",
-          "title": "Жужжалка",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T03:05:00+03:00",
-          "stop": "2026-12-05T05:00:00+03:00",
-          "title": "м/ф Три кота",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T05:00:00+03:00",
-          "stop": "2026-12-05T06:00:00+03:00",
-          "title": "м/ф Совенок ХопХоп",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T06:00:00+03:00",
-          "stop": "2026-12-05T09:00:00+03:00",
-          "title": "м/ф Три кота",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T09:00:00+03:00",
-          "stop": "2026-12-05T09:15:00+03:00",
-          "title": "Вкусные рисунки. Создай и съешь",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T09:15:00+03:00",
-          "stop": "2026-12-05T11:00:00+03:00",
-          "title": "м/ф Ум и Хрум",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T11:00:00+03:00",
-          "stop": "2026-12-05T11:15:00+03:00",
-          "title": "О!ткрытия",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T11:15:00+03:00",
-          "stop": "2026-12-05T12:15:00+03:00",
-          "title": "м/ф Барбоскины",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T12:15:00+03:00",
-          "stop": "2026-12-05T12:45:00+03:00",
-          "title": "м/ф Karlchen",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T12:45:00+03:00",
-          "stop": "2026-12-05T13:05:00+03:00",
-          "title": "м/ф Трое из Простоквашино",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T13:05:00+03:00",
-          "stop": "2026-12-05T16:00:00+03:00",
-          "title": "м/ф Три кота",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T16:00:00+03:00",
-          "stop": "2026-12-05T17:25:00+03:00",
-          "title": "м/ф Стань легендой! Бигфут Младший",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T17:25:00+03:00",
-          "stop": "2026-12-05T18:20:00+03:00",
-          "title": "м/ф Смешарики снимают кино",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T18:20:00+03:00",
-          "stop": "2026-12-05T19:25:00+03:00",
-          "title": "м/ф Смешарики",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T19:25:00+03:00",
-          "stop": "2026-12-05T20:30:00+03:00",
-          "title": "м/ф Пин-Код 2.0",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T20:30:00+03:00",
-          "stop": "2026-12-05T22:00:00+03:00",
-          "title": "м/ф Гроша и мистер Ви",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T22:00:00+03:00",
-          "stop": "2026-12-05T23:00:00+03:00",
-          "title": "м/ф Мой брат – монстр",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T23:00:00+03:00",
-          "stop": "2026-12-06T00:00:00+03:00",
-          "title": "м/ф Технолайк",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-06",
       "programs": [
@@ -248,6 +110,20 @@
           "start": "2026-12-06T20:30:00+03:00",
           "stop": "2026-12-06T22:00:00+03:00",
           "title": "м/ф Гроша и мистер Ви",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T22:00:00+03:00",
+          "stop": "2026-12-06T23:00:00+03:00",
+          "title": "м/ф Технолайк",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T23:00:00+03:00",
+          "stop": "2026-12-07T00:00:00+03:00",
+          "title": "м/ф Соня и Леня",
           "description": "L",
           "category": null
         }

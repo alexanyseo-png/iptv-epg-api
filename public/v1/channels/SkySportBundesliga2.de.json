@@ -8,78 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-05T07:54:12.667521+00:00",
+  "generatedAt": "2026-12-06T07:40:09.634508+00:00",
   "available": true,
-  "programmeCount": 17,
+  "programmeCount": 9,
   "days": [
-    {
-      "date": "2026-12-05",
-      "programs": [
-        {
-          "start": "2026-12-05T08:00:00+03:00",
-          "stop": "2026-12-05T14:10:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T14:10:00+03:00",
-          "stop": "2026-12-05T14:30:00+03:00",
-          "title": "⋗ 2. Bundesliga",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T14:30:00+03:00",
-          "stop": "2026-12-05T17:00:00+03:00",
-          "title": "⋗ 2. BL: Samstags-Konferenz, 14. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T17:00:00+03:00",
-          "stop": "2026-12-05T17:15:00+03:00",
-          "title": "⋗ BL: FCU – HSV: NEO.bet Countdown, 12. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T17:15:00+03:00",
-          "stop": "2026-12-05T19:30:00+03:00",
-          "title": "⋗ BL: 1. FC Union Berlin – Hamburger SV, 12. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T19:30:00+03:00",
-          "stop": "2026-12-05T20:45:00+03:00",
-          "title": "⋗ BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show, 12. Spieltag, Samstag ┊ 62",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T20:45:00+03:00",
-          "stop": "2026-12-05T21:00:00+03:00",
-          "title": "BL: Highlights XXL: FCB – SCP, 12. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T21:00:00+03:00",
-          "stop": "2026-12-05T22:00:00+03:00",
-          "title": "2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show, 14. Spieltag, Samstag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-05T22:00:00+03:00",
-          "stop": "2026-12-06T01:00:00+03:00",
-          "title": "⋗ 2. BL: Hannover 96 – Hertha BSC, tipico Topspiel der Woche, 14. Spieltag",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-06",
       "programs": [
@@ -136,6 +68,13 @@
           "start": "2026-12-06T21:30:00+03:00",
           "stop": "2026-12-06T23:30:00+03:00",
           "title": "BL: SV Elversberg – VfB Stuttgart, 12. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-06T23:30:00+03:00",
+          "stop": "2026-12-07T08:00:00+03:00",
+          "title": "Sendepause",
           "description": "L",
           "category": null
         }
