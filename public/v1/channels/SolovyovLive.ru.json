@@ -8,8 +8,157 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-07T08:21:04.870699+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-08T18:36:02.078245+00:00",
+  "available": true,
+  "programmeCount": 19,
+  "days": [
+    {
+      "date": "2026-12-08",
+      "programs": [
+        {
+          "start": "2026-12-08T07:00:00+03:00",
+          "stop": "2026-12-08T11:00:00+03:00",
+          "title": "Полный контакт",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T11:00:00+03:00",
+          "stop": "2026-12-08T14:00:00+03:00",
+          "title": "Гаспарян",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T14:00:00+03:00",
+          "stop": "2026-12-08T16:00:00+03:00",
+          "title": "Подробнее с Александром Топориным",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T16:00:00+03:00",
+          "stop": "2026-12-08T19:00:00+03:00",
+          "title": "Лабиринт Карнаухова",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T19:00:00+03:00",
+          "stop": "2026-12-08T21:00:00+03:00",
+          "title": "Михеев Говорит",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T21:00:00+03:00",
+          "stop": "2026-12-09T00:00:00+03:00",
+          "title": "Это – Гудошников",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "programs": [
+        {
+          "start": "2026-12-09T00:00:00+03:00",
+          "stop": "2026-12-09T00:15:00+03:00",
+          "title": "Разборы Рыбаря",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T00:15:00+03:00",
+          "stop": "2026-12-09T00:45:00+03:00",
+          "title": "Опасный бизнес",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T00:45:00+03:00",
+          "stop": "2026-12-09T05:00:00+03:00",
+          "title": "Ночь Live",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T05:00:00+03:00",
+          "stop": "2026-12-09T07:00:00+03:00",
+          "title": "На заре",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T07:00:00+03:00",
+          "stop": "2026-12-09T11:00:00+03:00",
+          "title": "Полный контакт",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T11:00:00+03:00",
+          "stop": "2026-12-09T14:00:00+03:00",
+          "title": "Гаспарян",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T14:00:00+03:00",
+          "stop": "2026-12-09T15:00:00+03:00",
+          "title": "Тема с Алексеем Бобровским",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T15:00:00+03:00",
+          "stop": "2026-12-09T16:00:00+03:00",
+          "title": "Адвокат с Павлом Астаховым",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T16:00:00+03:00",
+          "stop": "2026-12-09T18:00:00+03:00",
+          "title": "Лабиринт Карнаухова",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T18:00:00+03:00",
+          "stop": "2026-12-09T21:00:00+03:00",
+          "title": "Поле Куликова",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T21:00:00+03:00",
+          "stop": "2026-12-10T00:15:00+03:00",
+          "title": "Это – Гудошников",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "programs": [
+        {
+          "start": "2026-12-10T00:15:00+03:00",
+          "stop": "2026-12-10T05:00:00+03:00",
+          "title": "Ночь Live",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T05:00:00+03:00",
+          "stop": "2026-12-10T07:00:00+03:00",
+          "title": "На заре",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

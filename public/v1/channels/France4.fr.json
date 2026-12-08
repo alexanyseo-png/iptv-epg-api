@@ -8,64 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-07T08:21:04.870699+00:00",
+  "generatedAt": "2026-12-08T18:36:02.078245+00:00",
   "available": true,
-  "programmeCount": 162,
+  "programmeCount": 159,
   "days": [
-    {
-      "date": "2026-12-07",
-      "programs": [
-        {
-          "start": "2026-12-07T00:20:00+03:00",
-          "stop": "2026-12-07T01:45:00+03:00",
-          "title": "Chers parents.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T01:45:00+03:00",
-          "stop": "2026-12-07T01:55:00+03:00",
-          "title": "Basique, l'hebdo.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T01:55:00+03:00",
-          "stop": "2026-12-07T03:05:00+03:00",
-          "title": "Stories.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T03:05:00+03:00",
-          "stop": "2026-12-07T04:20:00+03:00",
-          "title": "Music-Hall Colette.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T04:20:00+03:00",
-          "stop": "2026-12-07T06:30:00+03:00",
-          "title": "Vincent Niclo et le Choeur symphonique : Bel Canto Tour.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T06:30:00+03:00",
-          "stop": "2026-12-07T06:50:00+03:00",
-          "title": "Moonwalk.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T06:50:00+03:00",
-          "stop": "2026-12-08T07:05:00+03:00",
-          "title": "Les matinales.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-08",
       "programs": [
@@ -1156,6 +1102,39 @@
           "start": "2026-12-09T23:00:00+03:00",
           "stop": "2026-12-10T01:00:00+03:00",
           "title": "Mika \"Spinning Out Tour\" au Forest National de Bruxelles.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "programs": [
+        {
+          "start": "2026-12-10T01:00:00+03:00",
+          "stop": "2026-12-10T03:20:00+03:00",
+          "title": "Soprano à l'Accor Arena.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T03:20:00+03:00",
+          "stop": "2026-12-10T03:45:00+03:00",
+          "title": "Basique, les sessions.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T03:45:00+03:00",
+          "stop": "2026-12-10T06:50:00+03:00",
+          "title": "Johnny Hallyday au Parc des Princes.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T06:50:00+03:00",
+          "stop": "2026-12-11T07:05:00+03:00",
+          "title": "Les matinales.",
           "description": "L",
           "category": null
         }

@@ -8,8 +8,33 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-07T08:21:04.870699+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-08T18:36:02.078245+00:00",
+  "available": true,
+  "programmeCount": 2,
+  "days": [
+    {
+      "date": "2026-12-08",
+      "programs": [
+        {
+          "start": "2026-12-08T08:00:00+03:00",
+          "stop": "2026-12-09T08:00:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "programs": [
+        {
+          "start": "2026-12-09T08:00:00+03:00",
+          "stop": "2026-12-10T08:00:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

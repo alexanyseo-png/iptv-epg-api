@@ -8,64 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-07T08:21:04.870699+00:00",
+  "generatedAt": "2026-12-08T18:36:02.078245+00:00",
   "available": true,
-  "programmeCount": 31,
+  "programmeCount": 36,
   "days": [
-    {
-      "date": "2026-12-07",
-      "programs": [
-        {
-          "start": "2026-12-07T00:00:00+03:00",
-          "stop": "2026-12-07T02:25:00+03:00",
-          "title": "Peter Grimes.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T02:25:00+03:00",
-          "stop": "2026-12-07T03:55:00+03:00",
-          "title": "BBC Proms. \"Britten's War Requiem\".",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T03:55:00+03:00",
-          "stop": "2026-12-07T05:20:00+03:00",
-          "title": "Inside Classical. \"A Classical Christmas\".",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T05:20:00+03:00",
-          "stop": "2026-12-07T06:20:00+03:00",
-          "title": "Signed. \"Operation Stonehenge: What Lies Beneath\".",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T06:20:00+03:00",
-          "stop": "2026-12-07T22:00:00+03:00",
-          "title": "Close.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T22:00:00+03:00",
-          "stop": "2026-12-07T23:00:00+03:00",
-          "title": "Winter's Weirdest Events.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-07T23:00:00+03:00",
-          "stop": "2026-12-08T00:00:00+03:00",
-          "title": "Pavlopetri: The City Beneath the Waves.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-08",
       "programs": [
@@ -239,6 +185,95 @@
           "start": "2026-12-09T23:00:00+03:00",
           "stop": "2026-12-10T00:00:00+03:00",
           "title": "The Two Ronnies. \"An Old-Fashioned Christmas Mystery\".",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "programs": [
+        {
+          "start": "2026-12-10T00:00:00+03:00",
+          "stop": "2026-12-10T01:00:00+03:00",
+          "title": "Mrs Dickens's Family Christmas.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T01:00:00+03:00",
+          "stop": "2026-12-10T01:10:00+03:00",
+          "title": "Remembers... \"Julia Sawalha Remembers... Martin Chuzzlewit\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T01:10:00+03:00",
+          "stop": "2026-12-10T02:35:00+03:00",
+          "title": "Martin Chuzzlewit.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T02:35:00+03:00",
+          "stop": "2026-12-10T03:30:00+03:00",
+          "title": "Martin Chuzzlewit.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T03:30:00+03:00",
+          "stop": "2026-12-10T04:30:00+03:00",
+          "title": "Cruel Sea: The Penlee Lifeboat Disaster.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T04:30:00+03:00",
+          "stop": "2026-12-10T05:30:00+03:00",
+          "title": "Mrs Dickens's Family Christmas.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T05:30:00+03:00",
+          "stop": "2026-12-10T06:30:00+03:00",
+          "title": "Timeshift. \"Killer Storms and Cruel Winters: The History of Extreme Weather\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T06:30:00+03:00",
+          "stop": "2026-12-10T22:00:00+03:00",
+          "title": "Close.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T22:00:00+03:00",
+          "stop": "2026-12-10T22:30:00+03:00",
+          "title": "Winter Walks. \"Nihal Arthanayake\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T22:30:00+03:00",
+          "stop": "2026-12-10T23:00:00+03:00",
+          "title": "University Challenge. Ep.5 \"Christmas\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T23:00:00+03:00",
+          "stop": "2026-12-10T23:45:00+03:00",
+          "title": "Porridge. \"Christmas Special: The Desperate Hours\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T23:45:00+03:00",
+          "stop": "2026-12-11T00:35:00+03:00",
+          "title": "Waiting for God. \"Christmas at Bayview\".",
           "description": "L",
           "category": null
         }

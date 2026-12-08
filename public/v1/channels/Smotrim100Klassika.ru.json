@@ -8,8 +8,150 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-07T08:21:04.870699+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-08T18:36:02.078245+00:00",
+  "available": true,
+  "programmeCount": 18,
+  "days": [
+    {
+      "date": "2026-12-08",
+      "programs": [
+        {
+          "start": "2026-12-08T06:57:00+03:00",
+          "stop": "2026-12-08T13:34:00+03:00",
+          "title": "х/ф Цыган",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T13:34:00+03:00",
+          "stop": "2026-12-08T16:00:00+03:00",
+          "title": "х/ф Красавец-мужчина",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T16:00:00+03:00",
+          "stop": "2026-12-08T19:23:00+03:00",
+          "title": "х/ф Похищение",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T19:23:00+03:00",
+          "stop": "2026-12-08T21:02:00+03:00",
+          "title": "х/ф Опасный возраст",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T21:02:00+03:00",
+          "stop": "2026-12-09T01:01:00+03:00",
+          "title": "х/ф Наше призвание",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "programs": [
+        {
+          "start": "2026-12-09T01:01:00+03:00",
+          "stop": "2026-12-09T03:09:00+03:00",
+          "title": "х/ф Пятый десяток",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T03:09:00+03:00",
+          "stop": "2026-12-09T03:52:00+03:00",
+          "title": "Белые ночи",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T03:52:00+03:00",
+          "stop": "2026-12-09T04:55:00+03:00",
+          "title": "Наша биография. 1958",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T04:55:00+03:00",
+          "stop": "2026-12-09T07:34:00+03:00",
+          "title": "х/ф Господа Глембаи",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T07:34:00+03:00",
+          "stop": "2026-12-09T13:06:00+03:00",
+          "title": "х/ф Возвращение Будулая",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T13:06:00+03:00",
+          "stop": "2026-12-09T16:00:00+03:00",
+          "title": "х/ф Чародеи",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T16:00:00+03:00",
+          "stop": "2026-12-09T19:47:00+03:00",
+          "title": "х/ф Трест, который лопнул",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T19:47:00+03:00",
+          "stop": "2026-12-09T20:58:00+03:00",
+          "title": "х/ф Не было бы счастья",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T20:58:00+03:00",
+          "stop": "2026-12-10T00:26:00+03:00",
+          "title": "х/ф Переступить черту",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "programs": [
+        {
+          "start": "2026-12-10T00:26:00+03:00",
+          "stop": "2026-12-10T03:05:00+03:00",
+          "title": "х/ф Господа Глембаи",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T03:05:00+03:00",
+          "stop": "2026-12-10T03:58:00+03:00",
+          "title": "«Песни Марка Фрадкина». Концерт",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T03:58:00+03:00",
+          "stop": "2026-12-10T04:55:00+03:00",
+          "title": "Наша биография. 1959",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T04:55:00+03:00",
+          "stop": "2026-12-10T07:27:00+03:00",
+          "title": "Уходя, оглянись",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

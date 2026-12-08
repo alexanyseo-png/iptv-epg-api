@@ -8,8 +8,108 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-07T08:21:04.870699+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-08T18:36:02.078245+00:00",
+  "available": true,
+  "programmeCount": 12,
+  "days": [
+    {
+      "date": "2026-12-08",
+      "programs": [
+        {
+          "start": "2026-12-08T06:20:00+03:00",
+          "stop": "2026-12-08T09:10:00+03:00",
+          "title": "т/с Агент национальной безопасности",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T09:10:00+03:00",
+          "stop": "2026-12-08T12:50:00+03:00",
+          "title": "х/ф Кремень. Освобождение",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T12:50:00+03:00",
+          "stop": "2026-12-08T19:00:00+03:00",
+          "title": "т/с Улицы разбитых фонарей",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T19:00:00+03:00",
+          "stop": "2026-12-08T22:30:00+03:00",
+          "title": "х/ф Триггер",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T22:30:00+03:00",
+          "stop": "2026-12-09T01:05:00+03:00",
+          "title": "т/с Отчаянные",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "programs": [
+        {
+          "start": "2026-12-09T01:05:00+03:00",
+          "stop": "2026-12-09T06:20:00+03:00",
+          "title": "т/с Последний мент",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T06:20:00+03:00",
+          "stop": "2026-12-09T09:10:00+03:00",
+          "title": "т/с Агент национальной безопасности",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T09:10:00+03:00",
+          "stop": "2026-12-09T12:50:00+03:00",
+          "title": "т/с Грозовые ворота",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T12:50:00+03:00",
+          "stop": "2026-12-09T19:00:00+03:00",
+          "title": "т/с Улицы разбитых фонарей",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T19:00:00+03:00",
+          "stop": "2026-12-09T22:30:00+03:00",
+          "title": "х/ф Триггер",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T22:30:00+03:00",
+          "stop": "2026-12-10T01:05:00+03:00",
+          "title": "т/с Отчаянные",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "programs": [
+        {
+          "start": "2026-12-10T01:05:00+03:00",
+          "stop": "2026-12-10T06:20:00+03:00",
+          "title": "т/с Последний мент",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

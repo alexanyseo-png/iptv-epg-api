@@ -8,8 +8,136 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-07T08:21:04.870699+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-08T18:36:02.078245+00:00",
+  "available": true,
+  "programmeCount": 16,
+  "days": [
+    {
+      "date": "2026-12-08",
+      "programs": [
+        {
+          "start": "2026-12-08T07:00:00+03:00",
+          "stop": "2026-12-08T07:40:00+03:00",
+          "title": "м/ф Три кота",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T07:40:00+03:00",
+          "stop": "2026-12-08T10:40:00+03:00",
+          "title": "т/с Участок",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T10:40:00+03:00",
+          "stop": "2026-12-08T18:00:00+03:00",
+          "title": "т/с Ментовские войны",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T18:00:00+03:00",
+          "stop": "2026-12-09T00:55:00+03:00",
+          "title": "т/с Убойная сила",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "programs": [
+        {
+          "start": "2026-12-09T00:55:00+03:00",
+          "stop": "2026-12-09T02:20:00+03:00",
+          "title": "х/ф 30 свиданий",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T02:20:00+03:00",
+          "stop": "2026-12-09T03:45:00+03:00",
+          "title": "х/ф Zолушка",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T03:45:00+03:00",
+          "stop": "2026-12-09T04:55:00+03:00",
+          "title": "х/ф Снегурочка против всех",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T04:55:00+03:00",
+          "stop": "2026-12-09T06:15:00+03:00",
+          "title": "м/ф Коты Эрмитажа",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T06:15:00+03:00",
+          "stop": "2026-12-09T07:45:00+03:00",
+          "title": "м/ф Королевский корги",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T07:45:00+03:00",
+          "stop": "2026-12-09T10:40:00+03:00",
+          "title": "т/с Участок",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T10:40:00+03:00",
+          "stop": "2026-12-09T18:00:00+03:00",
+          "title": "т/с Ментовские войны",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T18:00:00+03:00",
+          "stop": "2026-12-10T00:50:00+03:00",
+          "title": "т/с Убойная сила",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "programs": [
+        {
+          "start": "2026-12-10T00:50:00+03:00",
+          "stop": "2026-12-10T02:10:00+03:00",
+          "title": "х/ф Новогодний ол инклюзив",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T02:10:00+03:00",
+          "stop": "2026-12-10T03:45:00+03:00",
+          "title": "х/ф Красотка в ударе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T03:45:00+03:00",
+          "stop": "2026-12-10T05:05:00+03:00",
+          "title": "х/ф Нереальная любовь",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T05:05:00+03:00",
+          "stop": "2026-12-10T06:55:00+03:00",
+          "title": "м/ф Зверокрекеры",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

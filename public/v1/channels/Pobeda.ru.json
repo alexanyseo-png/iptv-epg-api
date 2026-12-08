@@ -8,8 +8,122 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-07T08:21:04.870699+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-08T18:36:02.078245+00:00",
+  "available": true,
+  "programmeCount": 14,
+  "days": [
+    {
+      "date": "2026-12-08",
+      "programs": [
+        {
+          "start": "2026-12-08T07:10:00+03:00",
+          "stop": "2026-12-08T11:00:00+03:00",
+          "title": "т/с Балабол",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T11:00:00+03:00",
+          "stop": "2026-12-08T18:40:00+03:00",
+          "title": "т/с Петля Нестерова",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-08T18:40:00+03:00",
+          "stop": "2026-12-09T02:30:00+03:00",
+          "title": "т/с Охотники за бриллиантами",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "programs": [
+        {
+          "start": "2026-12-09T02:30:00+03:00",
+          "stop": "2026-12-09T04:15:00+03:00",
+          "title": "х/ф Свидетели",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T04:15:00+03:00",
+          "stop": "2026-12-09T05:20:00+03:00",
+          "title": "Путь к Победе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T05:20:00+03:00",
+          "stop": "2026-12-09T07:10:00+03:00",
+          "title": "х/ф Лев Яшин. Вратарь моей мечты",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T07:10:00+03:00",
+          "stop": "2026-12-09T11:00:00+03:00",
+          "title": "т/с Балабол",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T11:00:00+03:00",
+          "stop": "2026-12-09T15:00:00+03:00",
+          "title": "х/ф Сто дней свободы",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T15:00:00+03:00",
+          "stop": "2026-12-09T18:10:00+03:00",
+          "title": "х/ф Прощаться не будем",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-09T18:10:00+03:00",
+          "stop": "2026-12-10T01:30:00+03:00",
+          "title": "т/с Спутники",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "programs": [
+        {
+          "start": "2026-12-10T01:30:00+03:00",
+          "stop": "2026-12-10T03:00:00+03:00",
+          "title": "х/ф Весури",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T03:00:00+03:00",
+          "stop": "2026-12-10T04:20:00+03:00",
+          "title": "х/ф Семь пар нечистых",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T04:20:00+03:00",
+          "stop": "2026-12-10T05:20:00+03:00",
+          "title": "Путь к Победе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T05:20:00+03:00",
+          "stop": "2026-12-10T07:10:00+03:00",
+          "title": "х/ф Летчик",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }
