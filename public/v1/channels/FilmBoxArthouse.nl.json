@@ -8,223 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-08T18:36:02.078245+00:00",
+  "generatedAt": "2026-12-10T03:10:45.172365+00:00",
   "available": true,
-  "programmeCount": 32,
+  "programmeCount": 21,
   "days": [
-    {
-      "date": "2026-12-08",
-      "programs": [
-        {
-          "start": "2026-12-08T06:00:00+03:00",
-          "stop": "2026-12-08T07:40:00+03:00",
-          "title": "х/ф The Strange Love of Martha Ivers",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T07:40:00+03:00",
-          "stop": "2026-12-08T08:00:00+03:00",
-          "title": "м/ф Father",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T08:00:00+03:00",
-          "stop": "2026-12-08T09:05:00+03:00",
-          "title": "х/ф Bulldog Drummond's Peril",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T09:05:00+03:00",
-          "stop": "2026-12-08T10:45:00+03:00",
-          "title": "х/ф The End of Summer",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T10:45:00+03:00",
-          "stop": "2026-12-08T12:10:00+03:00",
-          "title": "д/ф True Smile",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T12:10:00+03:00",
-          "stop": "2026-12-08T13:40:00+03:00",
-          "title": "х/ф The Overlanders",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T13:40:00+03:00",
-          "stop": "2026-12-08T15:10:00+03:00",
-          "title": "х/ф Made For Each Other",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T15:10:00+03:00",
-          "stop": "2026-12-08T16:45:00+03:00",
-          "title": "х/ф Nel mio amore",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T16:45:00+03:00",
-          "stop": "2026-12-08T18:15:00+03:00",
-          "title": "х/ф They Made Me A Criminal",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T18:15:00+03:00",
-          "stop": "2026-12-08T19:45:00+03:00",
-          "title": "х/ф My Man Godfrey",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T19:45:00+03:00",
-          "stop": "2026-12-08T21:25:00+03:00",
-          "title": "х/ф The Red House",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T21:25:00+03:00",
-          "stop": "2026-12-08T22:35:00+03:00",
-          "title": "х/ф Mr Wong In Chinatown",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T22:35:00+03:00",
-          "stop": "2026-12-08T23:00:00+03:00",
-          "title": "К/ф Breathe",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T23:00:00+03:00",
-          "stop": "2026-12-09T00:15:00+03:00",
-          "title": "х/ф Stingaree",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "programs": [
-        {
-          "start": "2026-12-09T00:15:00+03:00",
-          "stop": "2026-12-09T01:20:00+03:00",
-          "title": "х/ф The Monster Maker",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T01:20:00+03:00",
-          "stop": "2026-12-09T03:05:00+03:00",
-          "title": "х/ф Smash-Up: The Story Of A Woman",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T03:05:00+03:00",
-          "stop": "2026-12-09T04:35:00+03:00",
-          "title": "х/ф Jack London",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T04:35:00+03:00",
-          "stop": "2026-12-09T06:20:00+03:00",
-          "title": "х/ф Mad Doctor of Blood Island",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T06:20:00+03:00",
-          "stop": "2026-12-09T08:00:00+03:00",
-          "title": "х/ф Fighting Caravans",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T08:00:00+03:00",
-          "stop": "2026-12-09T09:15:00+03:00",
-          "title": "х/ф Prelude to Murder",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T09:15:00+03:00",
-          "stop": "2026-12-09T11:10:00+03:00",
-          "title": "х/ф Last Time I Saw Paris",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T11:10:00+03:00",
-          "stop": "2026-12-09T12:45:00+03:00",
-          "title": "х/ф Nel mio amore",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T12:45:00+03:00",
-          "stop": "2026-12-09T14:25:00+03:00",
-          "title": "х/ф The Inspector General",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T14:25:00+03:00",
-          "stop": "2026-12-09T16:05:00+03:00",
-          "title": "х/ф Departure",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T16:05:00+03:00",
-          "stop": "2026-12-09T17:45:00+03:00",
-          "title": "х/ф The Proud Rebel",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T17:45:00+03:00",
-          "stop": "2026-12-09T19:35:00+03:00",
-          "title": "х/ф Charade",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T19:35:00+03:00",
-          "stop": "2026-12-09T21:00:00+03:00",
-          "title": "х/ф Pot O' Gold",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T21:00:00+03:00",
-          "stop": "2026-12-09T23:00:00+03:00",
-          "title": "х/ф La Via Degli Angeli",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T23:00:00+03:00",
-          "stop": "2026-12-10T00:40:00+03:00",
-          "title": "х/ф Little Lord Fauntleroy",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-10",
       "programs": [
@@ -246,6 +33,137 @@
           "start": "2026-12-10T04:15:00+03:00",
           "stop": "2026-12-10T06:05:00+03:00",
           "title": "х/ф Moulin Rouge",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T06:05:00+03:00",
+          "stop": "2026-12-10T08:00:00+03:00",
+          "title": "х/ф The Trial",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T08:00:00+03:00",
+          "stop": "2026-12-10T09:05:00+03:00",
+          "title": "х/ф Behind Green Lights",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T09:05:00+03:00",
+          "stop": "2026-12-10T10:55:00+03:00",
+          "title": "х/ф Kozje usi",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T10:55:00+03:00",
+          "stop": "2026-12-10T11:55:00+03:00",
+          "title": "х/ф The Terror of Tiny Town",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T11:55:00+03:00",
+          "stop": "2026-12-10T13:15:00+03:00",
+          "title": "х/ф Behave Yourself",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T13:15:00+03:00",
+          "stop": "2026-12-10T14:30:00+03:00",
+          "title": "д/ф The Harvest",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T14:30:00+03:00",
+          "stop": "2026-12-10T15:45:00+03:00",
+          "title": "х/ф Please Murder Me!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T15:45:00+03:00",
+          "stop": "2026-12-10T17:00:00+03:00",
+          "title": "х/ф The Fast and the Furious",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T17:00:00+03:00",
+          "stop": "2026-12-10T18:05:00+03:00",
+          "title": "х/ф Career Girl",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T18:05:00+03:00",
+          "stop": "2026-12-10T19:40:00+03:00",
+          "title": "х/ф The Strange Woman",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T19:40:00+03:00",
+          "stop": "2026-12-10T20:00:00+03:00",
+          "title": "К/ф Sea Dragon",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T20:00:00+03:00",
+          "stop": "2026-12-10T21:05:00+03:00",
+          "title": "х/ф College",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T21:05:00+03:00",
+          "stop": "2026-12-10T23:00:00+03:00",
+          "title": "х/ф The Outlaw",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T23:00:00+03:00",
+          "stop": "2026-12-11T00:25:00+03:00",
+          "title": "х/ф The Chase",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "programs": [
+        {
+          "start": "2026-12-11T00:25:00+03:00",
+          "stop": "2026-12-11T01:35:00+03:00",
+          "title": "х/ф Bluebeard",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T01:35:00+03:00",
+          "stop": "2026-12-11T03:10:00+03:00",
+          "title": "х/ф Brides",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T03:10:00+03:00",
+          "stop": "2026-12-11T04:40:00+03:00",
+          "title": "х/ф Footprints on the Moon",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T04:40:00+03:00",
+          "stop": "2026-12-11T06:20:00+03:00",
+          "title": "х/ф The Last Man on Earth",
           "description": "L",
           "category": null
         }

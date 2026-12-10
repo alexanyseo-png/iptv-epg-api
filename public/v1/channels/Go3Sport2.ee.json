@@ -8,202 +8,120 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-08T18:36:02.078245+00:00",
+  "generatedAt": "2026-12-10T03:10:45.172365+00:00",
   "available": true,
-  "programmeCount": 26,
+  "programmeCount": 15,
   "days": [
-    {
-      "date": "2026-12-08",
-      "programs": [
-        {
-          "start": "2026-12-08T06:05:00+03:00",
-          "stop": "2026-12-08T08:00:00+03:00",
-          "title": "Futbols – Holandes līga. Heerenveen – Cambuur",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T08:00:00+03:00",
-          "stop": "2026-12-08T10:00:00+03:00",
-          "title": "Hokejs: Šveices Nacionālā līga. ZSC Lions – SCL Tigers",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T10:00:00+03:00",
-          "stop": "2026-12-08T12:00:00+03:00",
-          "title": "Futbols – Itālijas līga. Genoa – Torino",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T12:00:00+03:00",
-          "stop": "2026-12-08T13:55:00+03:00",
-          "title": "Basketball – NCAA",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T13:55:00+03:00",
-          "stop": "2026-12-08T16:00:00+03:00",
-          "title": "Basketbols: ACB līga",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T16:00:00+03:00",
-          "stop": "2026-12-08T16:35:00+03:00",
-          "title": "NBA deg",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T16:35:00+03:00",
-          "stop": "2026-12-08T18:55:00+03:00",
-          "title": "Basketbols. NBA",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T18:55:00+03:00",
-          "stop": "2026-12-08T21:00:00+03:00",
-          "title": "Basketbols: ACB līga",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T21:00:00+03:00",
-          "stop": "2026-12-08T23:00:00+03:00",
-          "title": "Basketbols: ACB līga",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T23:00:00+03:00",
-          "stop": "2026-12-09T01:00:00+03:00",
-          "title": "Futbols: La Liga",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "programs": [
-        {
-          "start": "2026-12-09T01:00:00+03:00",
-          "stop": "2026-12-09T04:00:00+03:00",
-          "title": "Cīņu sports: UFC. Adesanya-Magomedov",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T04:00:00+03:00",
-          "stop": "2026-12-09T04:50:00+03:00",
-          "title": "Bobslejs: IBSF Pasaules kauss Insbrukā vīriešiem. 1. brauciens (V)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T04:50:00+03:00",
-          "stop": "2026-12-09T06:20:00+03:00",
-          "title": "Bobslejs: IBSF Pasaules kauss Insbrukā vīriešiem. 2. brauciens (V)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T06:20:00+03:00",
-          "stop": "2026-12-09T07:10:00+03:00",
-          "title": "Bobslejs: IBSF Pasaules kauss Insbrukā vīriešiem. Četrinieki. 1. brauciens (V)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T07:10:00+03:00",
-          "stop": "2026-12-09T08:00:00+03:00",
-          "title": "Bobslejs: IBSF Pasaules kauss Insbrukā vīriešiem. Četrinieki. 2. brauciens (V)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T08:00:00+03:00",
-          "stop": "2026-12-09T10:00:00+03:00",
-          "title": "Futbols – Itālijas līga. Milan – Parma",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T10:00:00+03:00",
-          "stop": "2026-12-09T12:00:00+03:00",
-          "title": "Hokejs: NHL. Monreālas «Canadiens» – Floridas «Panthers»",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T12:00:00+03:00",
-          "stop": "2026-12-09T13:55:00+03:00",
-          "title": "Basketball – NCAA",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T13:55:00+03:00",
-          "stop": "2026-12-09T15:50:00+03:00",
-          "title": "Basketball – NCAA",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T15:50:00+03:00",
-          "stop": "2026-12-09T17:50:00+03:00",
-          "title": "Basketbols: ACB līga",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T17:50:00+03:00",
-          "stop": "2026-12-09T19:50:00+03:00",
-          "title": "Basketbols. ULEB Eirokauss",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T19:50:00+03:00",
-          "stop": "2026-12-09T22:00:00+03:00",
-          "title": "Basketbols. ULEB Eirokauss",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T22:00:00+03:00",
-          "stop": "2026-12-09T23:55:00+03:00",
-          "title": "Basketball – NCAA",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T23:55:00+03:00",
-          "stop": "2026-12-10T01:50:00+03:00",
-          "title": "Basketball – NCAA",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-10",
       "programs": [
         {
           "start": "2026-12-10T01:50:00+03:00",
           "stop": "2026-12-10T03:50:00+03:00",
-          "title": "Basketbols: ACB līga",
+          "title": "Basketbols: ACB līga. Baskonia – Obradoiro",
           "description": "L",
           "category": null
         },
         {
           "start": "2026-12-10T03:50:00+03:00",
           "stop": "2026-12-10T06:00:00+03:00",
-          "title": "Basketbols: ACB līga",
+          "title": "Basketbols: ACB līga. Coruña – Real Madrid",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T06:00:00+03:00",
+          "stop": "2026-12-10T08:00:00+03:00",
+          "title": "Hokejs: Šveices Nacionālā līga. ZSC Lions – SCL Tigers",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T08:00:00+03:00",
+          "stop": "2026-12-10T10:00:00+03:00",
+          "title": "Hokejs: NHL. Avalanche – Islanders",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T10:00:00+03:00",
+          "stop": "2026-12-10T12:00:00+03:00",
+          "title": "Futbols: La Liga. Atlético Madrid – Real Betis",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T12:00:00+03:00",
+          "stop": "2026-12-10T12:30:00+03:00",
+          "title": "NBA deg",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T12:30:00+03:00",
+          "stop": "2026-12-10T14:30:00+03:00",
+          "title": "Basketbols. ULEB Eirokauss. «Rīgas Zeļļi» – Rostokas «Seawolves»",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T14:30:00+03:00",
+          "stop": "2026-12-10T16:30:00+03:00",
+          "title": "Basketbols. FIBA Čempionu līga. Trabzonspor – Rytas Vilnius",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T16:30:00+03:00",
+          "stop": "2026-12-10T18:30:00+03:00",
+          "title": "Basketbols: ACB līga. Coruña – Real Madrid",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T18:30:00+03:00",
+          "stop": "2026-12-10T20:30:00+03:00",
+          "title": "Basketball – NCAA. West Virginia – Pittsburgh",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T20:30:00+03:00",
+          "stop": "2026-12-10T23:00:00+03:00",
+          "title": "Basketbols: Eirolīga. Fenerbahce – Anadolu Efes",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T23:00:00+03:00",
+          "stop": "2026-12-11T01:00:00+03:00",
+          "title": "Basketbols: ACB līga. Murcia – Unicaja",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "programs": [
+        {
+          "start": "2026-12-11T01:00:00+03:00",
+          "stop": "2026-12-11T03:00:00+03:00",
+          "title": "Basketbols. ULEB Eirokauss. Siauliai – Frankfurt",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T03:00:00+03:00",
+          "stop": "2026-12-11T05:00:00+03:00",
+          "title": "Basketbols. ULEB Eirokauss. Lietkabelis – Roma",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T05:00:00+03:00",
+          "stop": "2026-12-11T08:00:00+03:00",
+          "title": "Maratón Valencia Trinidad Alfonso. 10K",
           "description": "L",
           "category": null
         }

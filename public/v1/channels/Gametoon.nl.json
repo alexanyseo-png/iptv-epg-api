@@ -8,426 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-08T18:36:02.078245+00:00",
+  "generatedAt": "2026-12-10T03:10:45.172365+00:00",
   "available": true,
-  "programmeCount": 67,
+  "programmeCount": 42,
   "days": [
-    {
-      "date": "2026-12-08",
-      "programs": [
-        {
-          "start": "2026-12-08T06:30:00+03:00",
-          "stop": "2026-12-08T07:05:00+03:00",
-          "title": "Rip Files Season 3. Showtime at the Apollo",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T07:05:00+03:00",
-          "stop": "2026-12-08T08:00:00+03:00",
-          "title": "Night Board",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T08:00:00+03:00",
-          "stop": "2026-12-08T09:00:00+03:00",
-          "title": "Stream Nation: Spyro Ep 3",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T09:00:00+03:00",
-          "stop": "2026-12-08T09:55:00+03:00",
-          "title": "Stream Nation: Spyro Ep 4",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T09:55:00+03:00",
-          "stop": "2026-12-08T10:55:00+03:00",
-          "title": "Stream Nation: Journey to the Savage Planet Ep 5",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T10:55:00+03:00",
-          "stop": "2026-12-08T11:55:00+03:00",
-          "title": "Stream Nation: Journey to the Savage Planet Ep 1",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T11:55:00+03:00",
-          "stop": "2026-12-08T12:15:00+03:00",
-          "title": "Wild Spirit Ep 45",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T12:15:00+03:00",
-          "stop": "2026-12-08T12:35:00+03:00",
-          "title": "Wild Spirit Ep 46",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T12:35:00+03:00",
-          "stop": "2026-12-08T12:55:00+03:00",
-          "title": "Wild Spirit Ep 47",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T12:55:00+03:00",
-          "stop": "2026-12-08T14:00:00+03:00",
-          "title": "Stream Nation: Ori and the Will of the Wisps Ep 5",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T14:00:00+03:00",
-          "stop": "2026-12-08T14:55:00+03:00",
-          "title": "Stream Nation: Ori and the Will of the Wisps Ep 1",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T14:55:00+03:00",
-          "stop": "2026-12-08T15:55:00+03:00",
-          "title": "Stream Nation: Journey to the Savage Planet Ep 5",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T15:55:00+03:00",
-          "stop": "2026-12-08T16:20:00+03:00",
-          "title": "GP Racing 2021 Ep 11",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T16:20:00+03:00",
-          "stop": "2026-12-08T16:45:00+03:00",
-          "title": "GP Racing 2021 Ep 12",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T16:45:00+03:00",
-          "stop": "2026-12-08T17:05:00+03:00",
-          "title": "Autospeed 2020 Ep 47",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T17:05:00+03:00",
-          "stop": "2026-12-08T17:30:00+03:00",
-          "title": "Autospeed 2020 Ep 48",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T17:30:00+03:00",
-          "stop": "2026-12-08T18:30:00+03:00",
-          "title": "Stream Nation: Spyro Ep 2",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T18:30:00+03:00",
-          "stop": "2026-12-08T19:30:00+03:00",
-          "title": "Stream Nation: Spyro Ep 3",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T19:30:00+03:00",
-          "stop": "2026-12-08T20:20:00+03:00",
-          "title": "Drone Wars Ep 6",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T20:20:00+03:00",
-          "stop": "2026-12-08T21:10:00+03:00",
-          "title": "Drone Wars Ep 7",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T21:10:00+03:00",
-          "stop": "2026-12-08T22:00:00+03:00",
-          "title": "Drone Wars Ep 8",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T22:00:00+03:00",
-          "stop": "2026-12-08T23:05:00+03:00",
-          "title": "Stream Nation: The Last of Us 2 Ep 3",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T23:05:00+03:00",
-          "stop": "2026-12-08T23:25:00+03:00",
-          "title": "Autospeed 2020 Ep 47",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T23:25:00+03:00",
-          "stop": "2026-12-08T23:50:00+03:00",
-          "title": "Autospeed 2020 Ep 48",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-08T23:50:00+03:00",
-          "stop": "2026-12-09T00:15:00+03:00",
-          "title": "Autospeed 2020 Ep 49",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "programs": [
-        {
-          "start": "2026-12-09T00:15:00+03:00",
-          "stop": "2026-12-09T00:35:00+03:00",
-          "title": "Zoomin – 10Up Ep 5",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T00:35:00+03:00",
-          "stop": "2026-12-09T01:00:00+03:00",
-          "title": "Zoomin – 10Up Ep 6",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T01:00:00+03:00",
-          "stop": "2026-12-09T02:05:00+03:00",
-          "title": "Stream Nation: Doom Eternal Ep 3",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T02:05:00+03:00",
-          "stop": "2026-12-09T03:05:00+03:00",
-          "title": "Stream Nation: Doom Eternal Ep 4",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T03:05:00+03:00",
-          "stop": "2026-12-09T04:10:00+03:00",
-          "title": "Stream Nation: Blair Witch Ep 3",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T04:10:00+03:00",
-          "stop": "2026-12-09T04:55:00+03:00",
-          "title": "Stream Nation: Blair Witch Ep 4",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T04:55:00+03:00",
-          "stop": "2026-12-09T05:40:00+03:00",
-          "title": "Rip Files Season 3. Spirit Journeys",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T05:40:00+03:00",
-          "stop": "2026-12-09T06:25:00+03:00",
-          "title": "Rip Files Season 3. Fear House",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T06:25:00+03:00",
-          "stop": "2026-12-09T07:00:00+03:00",
-          "title": "Rip Files Season 3. Gathering of Ghosts",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T07:00:00+03:00",
-          "stop": "2026-12-09T08:00:00+03:00",
-          "title": "Night Board",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T08:00:00+03:00",
-          "stop": "2026-12-09T08:55:00+03:00",
-          "title": "Stream Nation: Spyro Ep 1",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T08:55:00+03:00",
-          "stop": "2026-12-09T09:50:00+03:00",
-          "title": "Stream Nation: Spyro Ep 2",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T09:50:00+03:00",
-          "stop": "2026-12-09T10:50:00+03:00",
-          "title": "Stream Nation: Journey to the Savage Planet Ep 2",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T10:50:00+03:00",
-          "stop": "2026-12-09T11:50:00+03:00",
-          "title": "Stream Nation: Journey to the Savage Planet Ep 3",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T11:50:00+03:00",
-          "stop": "2026-12-09T12:15:00+03:00",
-          "title": "Wild Spirit Ep 48",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T12:15:00+03:00",
-          "stop": "2026-12-09T12:35:00+03:00",
-          "title": "Wild Spirit Ep 49",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T12:35:00+03:00",
-          "stop": "2026-12-09T13:00:00+03:00",
-          "title": "Wild Spirit Ep 50",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T13:00:00+03:00",
-          "stop": "2026-12-09T14:00:00+03:00",
-          "title": "Stream Nation: Ori and the Will of the Wisps Ep 2",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T14:00:00+03:00",
-          "stop": "2026-12-09T15:05:00+03:00",
-          "title": "Stream Nation: Ori and the Will of the Wisps Ep 3",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T15:05:00+03:00",
-          "stop": "2026-12-09T16:05:00+03:00",
-          "title": "Stream Nation: Journey to the Savage Planet Ep 1",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T16:05:00+03:00",
-          "stop": "2026-12-09T16:25:00+03:00",
-          "title": "GP Racing 2021 Ep 13",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T16:25:00+03:00",
-          "stop": "2026-12-09T16:50:00+03:00",
-          "title": "GP Racing 2021 Ep 14",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T16:50:00+03:00",
-          "stop": "2026-12-09T17:15:00+03:00",
-          "title": "Autospeed 2020 Ep 49",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T17:15:00+03:00",
-          "stop": "2026-12-09T17:35:00+03:00",
-          "title": "Autospeed 2020 Ep 50",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T17:35:00+03:00",
-          "stop": "2026-12-09T18:30:00+03:00",
-          "title": "Stream Nation: Spyro Ep 4",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T18:30:00+03:00",
-          "stop": "2026-12-09T19:25:00+03:00",
-          "title": "Stream Nation: Spyro Ep 1",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T19:25:00+03:00",
-          "stop": "2026-12-09T20:15:00+03:00",
-          "title": "Drone Wars Ep 9",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T20:15:00+03:00",
-          "stop": "2026-12-09T21:05:00+03:00",
-          "title": "Drone Wars Ep 10",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T21:05:00+03:00",
-          "stop": "2026-12-09T22:00:00+03:00",
-          "title": "Drone Wars Ep 11",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T22:00:00+03:00",
-          "stop": "2026-12-09T22:20:00+03:00",
-          "title": "Wild Spirit Ep 50",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T22:20:00+03:00",
-          "stop": "2026-12-09T23:25:00+03:00",
-          "title": "Stream Nation: The Last of Us 2 Ep 4",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T23:25:00+03:00",
-          "stop": "2026-12-09T23:45:00+03:00",
-          "title": "Autospeed 2020 Ep 50",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-09T23:45:00+03:00",
-          "stop": "2026-12-10T00:10:00+03:00",
-          "title": "Autospeed 2020 Ep 51",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-10",
       "programs": [
@@ -491,6 +75,242 @@
           "start": "2026-12-10T05:55:00+03:00",
           "stop": "2026-12-10T06:20:00+03:00",
           "title": "Rip Files Season 3. A Ghostly Night in London Town",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T06:20:00+03:00",
+          "stop": "2026-12-10T07:20:00+03:00",
+          "title": "Rip Files Season 3. Showtime at the Apollo",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T07:20:00+03:00",
+          "stop": "2026-12-10T08:00:00+03:00",
+          "title": "Night Board",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T08:00:00+03:00",
+          "stop": "2026-12-10T09:00:00+03:00",
+          "title": "Stream Nation: Spyro Ep 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T09:00:00+03:00",
+          "stop": "2026-12-10T09:55:00+03:00",
+          "title": "Stream Nation: Spyro Ep 4",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T09:55:00+03:00",
+          "stop": "2026-12-10T10:55:00+03:00",
+          "title": "Stream Nation: Journey to the Savage Planet Ep 4",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T10:55:00+03:00",
+          "stop": "2026-12-10T11:55:00+03:00",
+          "title": "Stream Nation: Journey to the Savage Planet Ep 5",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T11:55:00+03:00",
+          "stop": "2026-12-10T12:15:00+03:00",
+          "title": "Wild Spirit Ep 51",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T12:15:00+03:00",
+          "stop": "2026-12-10T12:35:00+03:00",
+          "title": "Wild Spirit Ep 52",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T12:35:00+03:00",
+          "stop": "2026-12-10T13:00:00+03:00",
+          "title": "Wild Spirit Ep 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T13:00:00+03:00",
+          "stop": "2026-12-10T14:00:00+03:00",
+          "title": "Stream Nation: Ori and the Will of the Wisps Ep 4",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T14:00:00+03:00",
+          "stop": "2026-12-10T15:00:00+03:00",
+          "title": "Stream Nation: Ori and the Will of the Wisps Ep 5",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T15:00:00+03:00",
+          "stop": "2026-12-10T16:00:00+03:00",
+          "title": "Stream Nation: Journey to the Savage Planet Ep 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T16:00:00+03:00",
+          "stop": "2026-12-10T16:25:00+03:00",
+          "title": "GP Racing 2021 Ep 15",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T16:25:00+03:00",
+          "stop": "2026-12-10T16:45:00+03:00",
+          "title": "GP Racing 2021 Ep 16",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T16:45:00+03:00",
+          "stop": "2026-12-10T17:10:00+03:00",
+          "title": "Autospeed 2020 Ep 51",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T17:10:00+03:00",
+          "stop": "2026-12-10T17:35:00+03:00",
+          "title": "Autospeed 2020 Ep 52",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T17:35:00+03:00",
+          "stop": "2026-12-10T18:30:00+03:00",
+          "title": "Stream Nation: Spyro Ep 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T18:30:00+03:00",
+          "stop": "2026-12-10T19:35:00+03:00",
+          "title": "Stream Nation: Spyro Ep 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T19:35:00+03:00",
+          "stop": "2026-12-10T20:25:00+03:00",
+          "title": "Drone Wars Ep 12",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T20:25:00+03:00",
+          "stop": "2026-12-10T21:15:00+03:00",
+          "title": "Drone Wars Ep 13",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T21:15:00+03:00",
+          "stop": "2026-12-10T22:05:00+03:00",
+          "title": "Drone Wars Ep 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T22:05:00+03:00",
+          "stop": "2026-12-10T23:05:00+03:00",
+          "title": "Stream Nation: The Last of Us 2 Ep 5",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T23:05:00+03:00",
+          "stop": "2026-12-10T23:25:00+03:00",
+          "title": "Autospeed 2020 Ep 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T23:25:00+03:00",
+          "stop": "2026-12-10T23:50:00+03:00",
+          "title": "Autospeed 2020 Ep 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-10T23:50:00+03:00",
+          "stop": "2026-12-11T00:15:00+03:00",
+          "title": "Autospeed 2020 Ep 3",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "programs": [
+        {
+          "start": "2026-12-11T00:15:00+03:00",
+          "stop": "2026-12-11T00:35:00+03:00",
+          "title": "Zoomin – 10Up Ep 9",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T00:35:00+03:00",
+          "stop": "2026-12-11T01:00:00+03:00",
+          "title": "Zoomin – 10Up Ep 10",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T01:00:00+03:00",
+          "stop": "2026-12-11T02:05:00+03:00",
+          "title": "Stream Nation: Doom Eternal Ep 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T02:05:00+03:00",
+          "stop": "2026-12-11T03:05:00+03:00",
+          "title": "Stream Nation: Doom Eternal Ep 4",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T03:05:00+03:00",
+          "stop": "2026-12-11T04:05:00+03:00",
+          "title": "Stream Nation: Blair Witch Ep 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T04:05:00+03:00",
+          "stop": "2026-12-11T04:55:00+03:00",
+          "title": "Stream Nation: Blair Witch Ep 4",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T04:55:00+03:00",
+          "stop": "2026-12-11T05:35:00+03:00",
+          "title": "Rip Files Season 3. Spirit Journeys",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T05:35:00+03:00",
+          "stop": "2026-12-11T06:35:00+03:00",
+          "title": "Rip Files Season 3. Fear House",
           "description": "L",
           "category": null
         }
