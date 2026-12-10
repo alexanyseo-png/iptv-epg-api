@@ -8,433 +8,71 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-10T03:10:45.172365+00:00",
+  "generatedAt": "2026-12-10T22:53:24.368403+00:00",
   "available": true,
-  "programmeCount": 160,
+  "programmeCount": 156,
   "days": [
-    {
-      "date": "2026-12-10",
-      "programs": [
-        {
-          "start": "2026-12-10T00:35:00+03:00",
-          "stop": "2026-12-10T01:05:00+03:00",
-          "title": "L'actu news.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T01:05:00+03:00",
-          "stop": "2026-12-10T01:08:00+03:00",
-          "title": "Météo.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T01:08:00+03:00",
-          "stop": "2026-12-10T02:29:00+03:00",
-          "title": "Grand marin.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T02:29:00+03:00",
-          "stop": "2026-12-10T02:55:00+03:00",
-          "title": "TV5MONDE, le journal Afrique.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T02:55:00+03:00",
-          "stop": "2026-12-10T02:57:00+03:00",
-          "title": "Météo.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T02:57:00+03:00",
-          "stop": "2026-12-10T03:51:00+03:00",
-          "title": "Je sais pas. S: 1 / Ep: 3.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T03:51:00+03:00",
-          "stop": "2026-12-10T04:42:00+03:00",
-          "title": "Je sais pas. S: 1 / Ep: 4.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T04:42:00+03:00",
-          "stop": "2026-12-10T05:34:00+03:00",
-          "title": "Silence, ça pousse ! - Rencontre: Jean Boucault et Johnny Rasse.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T05:34:00+03:00",
-          "stop": "2026-12-10T06:00:00+03:00",
-          "title": "Rassemblance - Nawal Benali (Tunisie).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T06:00:00+03:00",
-          "stop": "2026-12-10T07:00:00+03:00",
-          "title": "Le 23h.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T07:00:00+03:00",
-          "stop": "2026-12-10T07:29:00+03:00",
-          "title": "Un si grand soleil. S: 4 / Ep: 997.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T07:29:00+03:00",
-          "stop": "2026-12-10T07:58:00+03:00",
-          "title": "Chroniques d'en haut.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T07:58:00+03:00",
-          "stop": "2026-12-10T08:24:00+03:00",
-          "title": "Le 6h info.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T08:24:00+03:00",
-          "stop": "2026-12-10T08:26:00+03:00",
-          "title": "Météo.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T08:26:00+03:00",
-          "stop": "2026-12-10T08:41:00+03:00",
-          "title": "Kassa le messager. S: 2 / Ep: 3.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T08:41:00+03:00",
-          "stop": "2026-12-10T08:52:00+03:00",
-          "title": "Billy, le hamster cowboy. S: 1 / Ep: 41.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T08:52:00+03:00",
-          "stop": "2026-12-10T09:03:00+03:00",
-          "title": "Billy, le hamster cowboy. S: 1 / Ep: 42.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T09:03:00+03:00",
-          "stop": "2026-12-10T09:16:00+03:00",
-          "title": "Bestioles et cie. S: 1 / Ep: 5.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T09:16:00+03:00",
-          "stop": "2026-12-10T09:30:00+03:00",
-          "title": "Bestioles et cie. S: 1 / Ep: 6.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T09:30:00+03:00",
-          "stop": "2026-12-10T09:50:00+03:00",
-          "title": "Télématin.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T09:50:00+03:00",
-          "stop": "2026-12-10T10:11:00+03:00",
-          "title": "Télématin.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T10:11:00+03:00",
-          "stop": "2026-12-10T10:38:00+03:00",
-          "title": "Télématin.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T10:38:00+03:00",
-          "stop": "2026-12-10T10:49:00+03:00",
-          "title": "L'invité.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T10:49:00+03:00",
-          "stop": "2026-12-10T11:00:00+03:00",
-          "title": "#VF - Chloé Nègre, architecte d'intérieur.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T11:00:00+03:00",
-          "stop": "2026-12-10T11:28:00+03:00",
-          "title": "Le téléjournal de Radio-Canada.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T11:28:00+03:00",
-          "stop": "2026-12-10T11:53:00+03:00",
-          "title": "Construire demain - L'emménagement.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T11:53:00+03:00",
-          "stop": "2026-12-10T12:20:00+03:00",
-          "title": "Littoral.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T12:20:00+03:00",
-          "stop": "2026-12-10T12:46:00+03:00",
-          "title": "La cuisine des mousquetaires - Houmous et artichauts.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T12:46:00+03:00",
-          "stop": "2026-12-10T13:12:00+03:00",
-          "title": "Une brique dans le ventre.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T13:12:00+03:00",
-          "stop": "2026-12-10T13:55:00+03:00",
-          "title": "Toute la vie. S: 3 / Ep: 12.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T13:55:00+03:00",
-          "stop": "2026-12-10T14:19:00+03:00",
-          "title": "Secrets des profondeurs. S: 2 / Ep: 7.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T14:19:00+03:00",
-          "stop": "2026-12-10T14:42:00+03:00",
-          "title": "Un si grand soleil. S: 8 / Ep: 1959.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T14:42:00+03:00",
-          "stop": "2026-12-10T15:30:00+03:00",
-          "title": "Tout le monde veut prendre sa place.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T15:30:00+03:00",
-          "stop": "2026-12-10T16:03:00+03:00",
-          "title": "Le journal de la RTBF.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T16:03:00+03:00",
-          "stop": "2026-12-10T16:53:00+03:00",
-          "title": "OPJ, Pacifique Sud. S: 4 / Ep: 15.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T16:53:00+03:00",
-          "stop": "2026-12-10T17:43:00+03:00",
-          "title": "OPJ, Pacifique Sud. S: 4 / Ep: 16.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T17:43:00+03:00",
-          "stop": "2026-12-10T18:00:00+03:00",
-          "title": "100 châteaux - Boucard.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T18:00:00+03:00",
-          "stop": "2026-12-10T18:11:00+03:00",
-          "title": "Les trois Bricochons. S: 1 / Ep: 31.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T18:11:00+03:00",
-          "stop": "2026-12-10T18:21:00+03:00",
-          "title": "Gbassman. S: 1 / Ep: 26.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T18:21:00+03:00",
-          "stop": "2026-12-10T18:43:00+03:00",
-          "title": "Les aventures fantastiques de Sacré Coeur. S: 1 / Ep: 17.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T18:43:00+03:00",
-          "stop": "2026-12-10T18:58:00+03:00",
-          "title": "Partie de campagne. S: 1 / Ep: 45.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T18:58:00+03:00",
-          "stop": "2026-12-10T19:27:00+03:00",
-          "title": "Suisse en scène.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T19:27:00+03:00",
-          "stop": "2026-12-10T20:00:00+03:00",
-          "title": "Hep taxi !",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T20:00:00+03:00",
-          "stop": "2026-12-10T20:27:00+03:00",
-          "title": "64': Actu.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T20:27:00+03:00",
-          "stop": "2026-12-10T20:30:00+03:00",
-          "title": "Météo.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T20:30:00+03:00",
-          "stop": "2026-12-10T20:53:00+03:00",
-          "title": "64': Débat.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T20:53:00+03:00",
-          "stop": "2026-12-10T21:04:00+03:00",
-          "title": "L'invité.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T21:04:00+03:00",
-          "stop": "2026-12-10T21:30:00+03:00",
-          "title": "Un si grand soleil. S: 8 / Ep: 1959.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T21:30:00+03:00",
-          "stop": "2026-12-10T22:00:00+03:00",
-          "title": "Un si grand soleil. S: 8 / Ep: 1960.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T22:00:00+03:00",
-          "stop": "2026-12-10T22:30:00+03:00",
-          "title": "Le Journal de la RTS.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T22:30:00+03:00",
-          "stop": "2026-12-10T23:05:00+03:00",
-          "title": "Le Journal de France 2.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T23:05:00+03:00",
-          "stop": "2026-12-11T00:56:00+03:00",
-          "title": "Laissez-vous guider - Au temps des premières invasions vikings en France.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-11",
       "programs": [
         {
-          "start": "2026-12-11T00:56:00+03:00",
-          "stop": "2026-12-11T01:27:00+03:00",
+          "start": "2026-12-11T00:51:00+03:00",
+          "stop": "2026-12-11T01:22:00+03:00",
           "title": "L'actu news.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-11T01:27:00+03:00",
-          "stop": "2026-12-11T01:30:00+03:00",
+          "start": "2026-12-11T01:22:00+03:00",
+          "stop": "2026-12-11T01:24:00+03:00",
           "title": "Météo.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-11T01:30:00+03:00",
-          "stop": "2026-12-11T03:33:00+03:00",
-          "title": "Envoyé spécial.",
+          "start": "2026-12-11T01:24:00+03:00",
+          "stop": "2026-12-11T03:25:00+03:00",
+          "title": "L'heure de vérité.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-11T03:33:00+03:00",
-          "stop": "2026-12-11T04:00:00+03:00",
+          "start": "2026-12-11T03:25:00+03:00",
+          "stop": "2026-12-11T03:52:00+03:00",
           "title": "TV5MONDE, le journal Afrique.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-11T04:00:00+03:00",
-          "stop": "2026-12-11T04:03:00+03:00",
+          "start": "2026-12-11T03:52:00+03:00",
+          "stop": "2026-12-11T03:55:00+03:00",
           "title": "Météo.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-11T04:03:00+03:00",
-          "stop": "2026-12-11T04:48:00+03:00",
+          "start": "2026-12-11T03:55:00+03:00",
+          "stop": "2026-12-11T04:39:00+03:00",
           "title": "Projet innocence. S: 1 / Ep: 9.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-11T04:48:00+03:00",
-          "stop": "2026-12-11T05:33:00+03:00",
+          "start": "2026-12-11T04:39:00+03:00",
+          "stop": "2026-12-11T05:23:00+03:00",
           "title": "Projet innocence. S: 1 / Ep: 10.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-11T05:33:00+03:00",
+          "start": "2026-12-11T05:23:00+03:00",
+          "stop": "2026-12-11T05:32:00+03:00",
+          "title": "Tendance XXI.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T05:32:00+03:00",
           "stop": "2026-12-11T06:00:00+03:00",
           "title": "Tendance XXI - Stéphane Rolland.",
           "description": "L",
@@ -1142,6 +780,340 @@
           "start": "2026-12-12T22:40:00+03:00",
           "stop": "2026-12-13T00:43:00+03:00",
           "title": "▶️ Football Championnat De France Ligue 1 - 14e journée: OGC Nice - RC Lens.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "programs": [
+        {
+          "start": "2026-12-13T00:43:00+03:00",
+          "stop": "2026-12-13T01:10:00+03:00",
+          "title": "Le Journal de France 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T01:10:00+03:00",
+          "stop": "2026-12-13T02:31:00+03:00",
+          "title": "Les nouveaux boss.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T02:31:00+03:00",
+          "stop": "2026-12-13T02:57:00+03:00",
+          "title": "TV5MONDE, le journal Afrique.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T02:57:00+03:00",
+          "stop": "2026-12-13T03:45:00+03:00",
+          "title": "OPJ, Pacifique Sud. S: 4 / Ep: 15.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T03:45:00+03:00",
+          "stop": "2026-12-13T04:33:00+03:00",
+          "title": "OPJ, Pacifique Sud. S: 4 / Ep: 16.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T04:33:00+03:00",
+          "stop": "2026-12-13T06:06:00+03:00",
+          "title": "Meurtres à...",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T06:06:00+03:00",
+          "stop": "2026-12-13T07:06:00+03:00",
+          "title": "Le 23h.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T07:06:00+03:00",
+          "stop": "2026-12-13T07:29:00+03:00",
+          "title": "Un si grand soleil. S: 4 / Ep: 1000.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T07:29:00+03:00",
+          "stop": "2026-12-13T08:00:00+03:00",
+          "title": "Population d'Afrique.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T08:00:00+03:00",
+          "stop": "2026-12-13T08:29:00+03:00",
+          "title": "Wari.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T08:29:00+03:00",
+          "stop": "2026-12-13T09:02:00+03:00",
+          "title": "Mediterraneo.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T09:02:00+03:00",
+          "stop": "2026-12-13T09:43:00+03:00",
+          "title": "Savourer - Canapés festifs.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T09:43:00+03:00",
+          "stop": "2026-12-13T10:00:00+03:00",
+          "title": "Le dessous des cartes - Extrême droite: une tendance européenne.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:00:00+03:00",
+          "stop": "2026-12-13T11:00:00+03:00",
+          "title": "Ça va l'faire !",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:00:00+03:00",
+          "stop": "2026-12-13T11:21:00+03:00",
+          "title": "Le téléjournal de Radio-Canada.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:21:00+03:00",
+          "stop": "2026-12-13T11:25:00+03:00",
+          "title": "Histoires et morales. S: 1 / Ep: 27.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:25:00+03:00",
+          "stop": "2026-12-13T11:32:00+03:00",
+          "title": "Bestioles en questions - La pluie.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:32:00+03:00",
+          "stop": "2026-12-13T11:39:00+03:00",
+          "title": "Pompon Ours. S: 2 / Ep: 8.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:39:00+03:00",
+          "stop": "2026-12-13T11:46:00+03:00",
+          "title": "Les nouvelles aventures de Kaeloo. S: 5 / Ep: 18.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:46:00+03:00",
+          "stop": "2026-12-13T11:51:00+03:00",
+          "title": "Dessine les animaux avec Koumi. S: 2 / Ep: 18.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:51:00+03:00",
+          "stop": "2026-12-13T11:54:00+03:00",
+          "title": "Ta vie sans ça. S: 2 / Ep: 17.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:54:00+03:00",
+          "stop": "2026-12-13T11:57:00+03:00",
+          "title": "Jad et ses soeurs. S: 2 / Ep: 5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:57:00+03:00",
+          "stop": "2026-12-13T12:20:00+03:00",
+          "title": "Comme des têtes pas de poule. S: 3 / Ep: 13.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T12:20:00+03:00",
+          "stop": "2026-12-13T12:27:00+03:00",
+          "title": "Drôlement débrouillards.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T12:27:00+03:00",
+          "stop": "2026-12-13T12:38:00+03:00",
+          "title": "Le Roi Keita. S: 3 / Ep: 16.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T12:38:00+03:00",
+          "stop": "2026-12-13T13:03:00+03:00",
+          "title": "Hiveraganza.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T13:03:00+03:00",
+          "stop": "2026-12-13T14:36:00+03:00",
+          "title": "La grande librairie.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T14:36:00+03:00",
+          "stop": "2026-12-13T15:30:00+03:00",
+          "title": "Pendant que la Terre tourne - La jeunesse défie le pouvoir.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T15:30:00+03:00",
+          "stop": "2026-12-13T16:03:00+03:00",
+          "title": "Le journal de la RTBF.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T16:03:00+03:00",
+          "stop": "2026-12-13T17:23:00+03:00",
+          "title": "Les nouveaux boss.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T17:23:00+03:00",
+          "stop": "2026-12-13T17:42:00+03:00",
+          "title": "20h30 en fêtes - Le Noël d'Alice au pays des merveilles.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T17:42:00+03:00",
+          "stop": "2026-12-13T18:03:00+03:00",
+          "title": "Le match dans le match.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T18:03:00+03:00",
+          "stop": "2026-12-13T18:29:00+03:00",
+          "title": "100 châteaux - Saumur.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T18:29:00+03:00",
+          "stop": "2026-12-13T18:56:00+03:00",
+          "title": "A travers champs. S: 2 / Ep: 1.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T18:56:00+03:00",
+          "stop": "2026-12-13T19:36:00+03:00",
+          "title": "Franc-jeu.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T19:36:00+03:00",
+          "stop": "2026-12-13T19:49:00+03:00",
+          "title": "Le dessous des cartes - Extrême droite: une tendance européenne.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T19:49:00+03:00",
+          "stop": "2026-12-13T20:00:00+03:00",
+          "title": "Projet Sénégal OIT.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T20:00:00+03:00",
+          "stop": "2026-12-13T20:27:00+03:00",
+          "title": "64': Actu.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T20:27:00+03:00",
+          "stop": "2026-12-13T20:30:00+03:00",
+          "title": "Météo.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T20:30:00+03:00",
+          "stop": "2026-12-13T20:53:00+03:00",
+          "title": "64': Débat.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T20:53:00+03:00",
+          "stop": "2026-12-13T21:02:00+03:00",
+          "title": "L'invité.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T21:02:00+03:00",
+          "stop": "2026-12-13T21:56:00+03:00",
+          "title": "La grande galerie francophone - Angélique Kidjo / Olivier Py.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T21:56:00+03:00",
+          "stop": "2026-12-13T22:00:00+03:00",
+          "title": "Projet Sénégal OIT.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T22:00:00+03:00",
+          "stop": "2026-12-13T22:30:00+03:00",
+          "title": "Le Journal de la RTS.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T22:30:00+03:00",
+          "stop": "2026-12-13T22:57:00+03:00",
+          "title": "Le Journal de France 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T22:57:00+03:00",
+          "stop": "2026-12-13T23:02:00+03:00",
+          "title": "Météo.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T23:02:00+03:00",
+          "stop": "2026-12-14T00:37:00+03:00",
+          "title": "Bécassine !",
           "description": "L",
           "category": null
         }

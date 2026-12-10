@@ -8,49 +8,105 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-10T03:10:45.172365+00:00",
+  "generatedAt": "2026-12-10T22:53:24.368403+00:00",
   "available": true,
-  "programmeCount": 5,
+  "programmeCount": 13,
   "days": [
-    {
-      "date": "2026-12-10",
-      "programs": [
-        {
-          "start": "2026-12-10T01:30:00+03:00",
-          "stop": "2026-12-10T16:00:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T16:00:00+03:00",
-          "stop": "2026-12-10T20:00:00+03:00",
-          "title": "Next Gen ATP Finals. Singles RR",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T20:00:00+03:00",
-          "stop": "2026-12-10T22:15:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T22:15:00+03:00",
-          "stop": "2026-12-11T00:45:00+03:00",
-          "title": "EuroLeague. Valencia – Crvena Zvezda",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-11",
       "programs": [
         {
           "start": "2026-12-11T00:45:00+03:00",
           "stop": "2026-12-11T11:30:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T11:30:00+03:00",
+          "stop": "2026-12-11T12:40:00+03:00",
+          "title": "Skeleton IBSF. Innsbruck 2 Skeleton M Heat 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T12:40:00+03:00",
+          "stop": "2026-12-11T13:10:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T13:10:00+03:00",
+          "stop": "2026-12-11T14:05:00+03:00",
+          "title": "Skeleton IBSF. Innsbruck 2 Skeleton M Heat 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T14:05:00+03:00",
+          "stop": "2026-12-11T15:30:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T15:30:00+03:00",
+          "stop": "2026-12-11T16:40:00+03:00",
+          "title": "Skeleton IBSF. Innsbruck 2 Skeleton W Heat 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T16:40:00+03:00",
+          "stop": "2026-12-11T17:00:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T17:00:00+03:00",
+          "stop": "2026-12-11T17:50:00+03:00",
+          "title": "Bobslejs un Skeletons. Insbruka. Skeletons. 2. brauciens (S)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T17:50:00+03:00",
+          "stop": "2026-12-11T19:30:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T19:30:00+03:00",
+          "stop": "2026-12-11T21:00:00+03:00",
+          "title": "Skeleton IBSF. Innsbruck 2 Skeleton team event",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T21:00:00+03:00",
+          "stop": "2026-12-11T22:15:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T22:15:00+03:00",
+          "stop": "2026-12-12T00:45:00+03:00",
+          "title": "EuroLeague. Virtus – Maccabi",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "programs": [
+        {
+          "start": "2026-12-12T00:45:00+03:00",
+          "stop": "2026-12-12T13:00:00+03:00",
           "title": "Перерыв в программе",
           "description": "L",
           "category": null

@@ -8,92 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-10T03:10:45.172365+00:00",
+  "generatedAt": "2026-12-10T22:53:24.368403+00:00",
   "available": true,
-  "programmeCount": 24,
+  "programmeCount": 27,
   "days": [
-    {
-      "date": "2026-12-10",
-      "programs": [
-        {
-          "start": "2026-12-10T05:00:00+03:00",
-          "stop": "2026-12-10T06:00:00+03:00",
-          "title": "Хит за хитом.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T06:00:00+03:00",
-          "stop": "2026-12-10T07:00:00+03:00",
-          "title": "Караоке.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T07:00:00+03:00",
-          "stop": "2026-12-10T13:00:00+03:00",
-          "title": "Хит за хитом.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T13:00:00+03:00",
-          "stop": "2026-12-10T15:00:00+03:00",
-          "title": "Статус: в сети.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T15:00:00+03:00",
-          "stop": "2026-12-10T16:00:00+03:00",
-          "title": "Караоке.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T16:00:00+03:00",
-          "stop": "2026-12-10T17:00:00+03:00",
-          "title": "Тема.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T17:00:00+03:00",
-          "stop": "2026-12-10T18:00:00+03:00",
-          "title": "Музыка поколений.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T18:00:00+03:00",
-          "stop": "2026-12-10T20:00:00+03:00",
-          "title": "Хит за хитом.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T20:00:00+03:00",
-          "stop": "2026-12-10T21:00:00+03:00",
-          "title": "Музыка поколений.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T21:00:00+03:00",
-          "stop": "2026-12-10T22:00:00+03:00",
-          "title": "Караоке.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-10T22:00:00+03:00",
-          "stop": "2026-12-11T05:00:00+03:00",
-          "title": "Хит за хитом.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-11",
       "programs": [
@@ -183,7 +101,110 @@
         },
         {
           "start": "2026-12-11T22:00:00+03:00",
-          "stop": "2026-12-11T23:00:00+03:00",
+          "stop": "2026-12-12T05:00:00+03:00",
+          "title": "Хит за хитом.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "programs": [
+        {
+          "start": "2026-12-12T05:00:00+03:00",
+          "stop": "2026-12-12T06:00:00+03:00",
+          "title": "Хит за хитом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T06:00:00+03:00",
+          "stop": "2026-12-12T07:00:00+03:00",
+          "title": "Караоке.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T07:00:00+03:00",
+          "stop": "2026-12-12T09:00:00+03:00",
+          "title": "Хит за хитом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T09:00:00+03:00",
+          "stop": "2026-12-12T09:20:00+03:00",
+          "title": "Новости. Итоги.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T09:20:00+03:00",
+          "stop": "2026-12-12T12:00:00+03:00",
+          "title": "Хит за хитом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T12:00:00+03:00",
+          "stop": "2026-12-12T13:20:00+03:00",
+          "title": "Русская 20-ка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T13:20:00+03:00",
+          "stop": "2026-12-12T15:00:00+03:00",
+          "title": "Хит за хитом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T15:00:00+03:00",
+          "stop": "2026-12-12T15:20:00+03:00",
+          "title": "Новости. Итоги.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T15:20:00+03:00",
+          "stop": "2026-12-12T17:00:00+03:00",
+          "title": "Хит за хитом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T17:00:00+03:00",
+          "stop": "2026-12-12T18:00:00+03:00",
+          "title": "Музыка поколений.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T18:00:00+03:00",
+          "stop": "2026-12-12T20:00:00+03:00",
+          "title": "Хит за хитом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T20:00:00+03:00",
+          "stop": "2026-12-12T21:00:00+03:00",
+          "title": "Музыка поколений.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T21:00:00+03:00",
+          "stop": "2026-12-12T22:00:00+03:00",
+          "title": "Караоке.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T22:00:00+03:00",
+          "stop": "2026-12-12T23:00:00+03:00",
           "title": "Хит за хитом.",
           "description": "L",
           "category": null

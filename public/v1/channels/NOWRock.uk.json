@@ -8,22 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-10T03:10:45.172365+00:00",
+  "generatedAt": "2026-12-10T22:53:24.368403+00:00",
   "available": true,
-  "programmeCount": 2,
+  "programmeCount": 4,
   "days": [
-    {
-      "date": "2026-12-10",
-      "programs": [
-        {
-          "start": "2026-12-10T00:00:00+03:00",
-          "stop": "2026-12-11T00:00:00+03:00",
-          "title": "The Anthems!",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-11",
       "programs": [
@@ -31,6 +19,32 @@
           "start": "2026-12-11T00:00:00+03:00",
           "stop": "2026-12-11T22:00:00+03:00",
           "title": "The Anthems!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-11T22:00:00+03:00",
+          "stop": "2026-12-12T00:00:00+03:00",
+          "title": "Weekend Anthems!",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "programs": [
+        {
+          "start": "2026-12-12T00:00:00+03:00",
+          "stop": "2026-12-12T05:00:00+03:00",
+          "title": "Weekend Anthems!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T05:00:00+03:00",
+          "stop": "2026-12-12T09:00:00+03:00",
+          "title": "The All Night Rock Party!",
           "description": "L",
           "category": null
         }
