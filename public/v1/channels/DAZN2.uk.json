@@ -8,78 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-10T22:53:24.368403+00:00",
+  "generatedAt": "2026-12-12T09:39:50.566617+00:00",
   "available": true,
-  "programmeCount": 12,
+  "programmeCount": 17,
   "days": [
-    {
-      "date": "2026-12-11",
-      "programs": [
-        {
-          "start": "2026-12-11T02:00:00+03:00",
-          "stop": "2026-12-11T10:00:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T10:00:00+03:00",
-          "stop": "2026-12-11T12:00:00+03:00",
-          "title": "Bundesliga 26/27 – SV Elversberg – VFB Stuttgart",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T12:00:00+03:00",
-          "stop": "2026-12-11T13:50:00+03:00",
-          "title": "Bundesliga 26/27 – 1. FC Union Berlin – Hamburger SV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T13:50:00+03:00",
-          "stop": "2026-12-11T14:40:00+03:00",
-          "title": "All In – Bundesliga Highlights Show 26/27 – 12. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T14:40:00+03:00",
-          "stop": "2026-12-11T15:20:00+03:00",
-          "title": "LALIGA Top Goals 26/27 – Episode 3",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T15:20:00+03:00",
-          "stop": "2026-12-11T17:35:00+03:00",
-          "title": "Bundesliga 26/27 – FC Bayern München – SC Paderborn",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T17:35:00+03:00",
-          "stop": "2026-12-11T20:15:00+03:00",
-          "title": "⋗ Saudi Pro League 26/27 – Al Kholood – Al Hilal",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T20:15:00+03:00",
-          "stop": "2026-12-11T22:00:00+03:00",
-          "title": "⋗ Saudi Pro League 26/27 – Al Ittihad – Al Ahli",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T22:00:00+03:00",
-          "stop": "2026-12-12T02:00:00+03:00",
-          "title": "⋗ World Darts Championship 26/27 – Tag 1",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-12",
       "programs": [
@@ -100,6 +32,109 @@
         {
           "start": "2026-12-12T02:50:00+03:00",
           "stop": "2026-12-12T10:00:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T10:00:00+03:00",
+          "stop": "2026-12-12T11:50:00+03:00",
+          "title": "Bundesliga 26/27 – Hamburger SV – FC Schalke 04",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T11:50:00+03:00",
+          "stop": "2026-12-12T12:10:00+03:00",
+          "title": "«Mehr als 90 Minuten» – Staffel 2 – Folge 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T12:10:00+03:00",
+          "stop": "2026-12-12T12:25:00+03:00",
+          "title": "«Mehr als 90 Minuten» – Staffel 2 – Folge 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T12:25:00+03:00",
+          "stop": "2026-12-12T12:40:00+03:00",
+          "title": "«Mehr als 90 Minuten» – Staffel 2 – Folge 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T12:40:00+03:00",
+          "stop": "2026-12-12T13:10:00+03:00",
+          "title": "LALIGA Highlightshow 26/27 – 15. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T13:10:00+03:00",
+          "stop": "2026-12-12T13:45:00+03:00",
+          "title": "Google Pixel Frauen-Bundesliga Highlightshow 26/27 – 11. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T13:45:00+03:00",
+          "stop": "2026-12-12T15:55:00+03:00",
+          "title": "⋗ Frauen Bundesliga 26/27 – SV Werder Bremen – Eintracht Frankfurt",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T15:55:00+03:00",
+          "stop": "2026-12-12T18:10:00+03:00",
+          "title": "⋗ Frauen Bundesliga 26/27 – TSG Hoffenheim – Hamburger SV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T18:10:00+03:00",
+          "stop": "2026-12-12T20:25:00+03:00",
+          "title": "⋗ LaLiga 26/27 – FC Villarreal – Rayo Vallecano",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T20:25:00+03:00",
+          "stop": "2026-12-12T22:35:00+03:00",
+          "title": "⋗ LaLiga 26/27 – FC Málaga – FC Barcelona",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T22:35:00+03:00",
+          "stop": "2026-12-12T22:55:00+03:00",
+          "title": "LALIGA Top Goals 26/27 – Episode 4",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T22:55:00+03:00",
+          "stop": "2026-12-13T01:05:00+03:00",
+          "title": "⋗ LaLiga 26/27 – Real Betis Sevilla – Racing Santander",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "programs": [
+        {
+          "start": "2026-12-13T01:05:00+03:00",
+          "stop": "2026-12-13T02:00:00+03:00",
+          "title": "Porträt von Holger Gehrke – Fußball-Urgestein auf neuen Plätzen",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T02:00:00+03:00",
+          "stop": "2026-12-13T10:00:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null

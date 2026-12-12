@@ -8,71 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-10T22:53:24.368403+00:00",
+  "generatedAt": "2026-12-12T09:39:50.566617+00:00",
   "available": true,
-  "programmeCount": 17,
+  "programmeCount": 16,
   "days": [
-    {
-      "date": "2026-12-11",
-      "programs": [
-        {
-          "start": "2026-12-11T02:00:00+03:00",
-          "stop": "2026-12-11T04:50:00+03:00",
-          "title": "Яд любви.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T04:50:00+03:00",
-          "stop": "2026-12-11T08:25:00+03:00",
-          "title": "Очарован тобой.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T08:25:00+03:00",
-          "stop": "2026-12-11T12:00:00+03:00",
-          "title": "Рам и Лакхан.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T12:00:00+03:00",
-          "stop": "2026-12-11T14:35:00+03:00",
-          "title": "Кровная связь.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T14:35:00+03:00",
-          "stop": "2026-12-11T17:10:00+03:00",
-          "title": "Жил-был тигр.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T17:10:00+03:00",
-          "stop": "2026-12-11T20:00:00+03:00",
-          "title": "Акаш и Вани.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T20:00:00+03:00",
-          "stop": "2026-12-11T22:20:00+03:00",
-          "title": "Фотография 8x10.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T22:20:00+03:00",
-          "stop": "2026-12-12T01:15:00+03:00",
-          "title": "Неверная.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-12",
       "programs": [
@@ -139,8 +78,57 @@
       "programs": [
         {
           "start": "2026-12-13T01:20:00+03:00",
-          "stop": "2026-12-13T02:20:00+03:00",
+          "stop": "2026-12-13T05:05:00+03:00",
           "title": "Месть и закон.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T05:05:00+03:00",
+          "stop": "2026-12-13T08:10:00+03:00",
+          "title": "Родной ребёнок.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T08:10:00+03:00",
+          "stop": "2026-12-13T10:50:00+03:00",
+          "title": "Кровная связь.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:50:00+03:00",
+          "stop": "2026-12-13T14:30:00+03:00",
+          "title": "Очарован тобой.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T14:30:00+03:00",
+          "stop": "2026-12-13T17:35:00+03:00",
+          "title": "Преступные тайны.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T17:35:00+03:00",
+          "stop": "2026-12-13T20:00:00+03:00",
+          "title": "Фотография 8x10.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T20:00:00+03:00",
+          "stop": "2026-12-13T22:55:00+03:00",
+          "title": "Неверная.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T22:55:00+03:00",
+          "stop": "2026-12-13T23:55:00+03:00",
+          "title": "Мы впятером.",
           "description": "L",
           "category": null
         }

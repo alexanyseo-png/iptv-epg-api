@@ -8,49 +8,65 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-10T22:53:24.368403+00:00",
+  "generatedAt": "2026-12-12T09:39:50.566617+00:00",
   "available": true,
-  "programmeCount": 5,
+  "programmeCount": 8,
   "days": [
-    {
-      "date": "2026-12-11",
-      "programs": [
-        {
-          "start": "2026-12-11T08:00:00+03:00",
-          "stop": "2026-12-11T19:40:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T19:40:00+03:00",
-          "stop": "2026-12-11T20:00:00+03:00",
-          "title": "⋗ 2. Bundesliga",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T20:00:00+03:00",
-          "stop": "2026-12-11T22:30:00+03:00",
-          "title": "⋗ 2. BL: Arminia Bielefeld – 1. FC Kaiserslautern, 15. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T22:30:00+03:00",
-          "stop": "2026-12-12T00:30:00+03:00",
-          "title": "⋗ BL: Sky Sport Fantasy: HSV – S04, 13. Spieltag",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-12",
       "programs": [
         {
           "start": "2026-12-12T00:30:00+03:00",
           "stop": "2026-12-12T08:00:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T08:00:00+03:00",
+          "stop": "2026-12-12T14:10:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T14:10:00+03:00",
+          "stop": "2026-12-12T14:30:00+03:00",
+          "title": "⋗ 2. Bundesliga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T14:30:00+03:00",
+          "stop": "2026-12-12T17:00:00+03:00",
+          "title": "⋗ 2. BL: Hertha BSC – SV Darmstadt 98, 15. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T17:00:00+03:00",
+          "stop": "2026-12-12T17:15:00+03:00",
+          "title": "⋗ BL: VFB – FCU: NEO.bet Countdown, 13. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T17:15:00+03:00",
+          "stop": "2026-12-12T19:45:00+03:00",
+          "title": "⋗ BL: VfB Stuttgart – 1. FC Union Berlin, 13. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T19:45:00+03:00",
+          "stop": "2026-12-12T23:15:00+03:00",
+          "title": "⋗ BL: Tactical Feed: BMG – SGE, 13. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T23:15:00+03:00",
+          "stop": "2026-12-13T08:00:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null

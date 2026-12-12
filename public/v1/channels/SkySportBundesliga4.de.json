@@ -8,37 +8,51 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-10T22:53:24.368403+00:00",
+  "generatedAt": "2026-12-12T09:39:50.566617+00:00",
   "available": true,
-  "programmeCount": 4,
+  "programmeCount": 6,
   "days": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "programs": [
         {
-          "start": "2026-12-11T08:00:00+03:00",
-          "stop": "2026-12-11T19:40:00+03:00",
+          "start": "2026-12-12T08:00:00+03:00",
+          "stop": "2026-12-12T14:10:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-11T19:40:00+03:00",
-          "stop": "2026-12-11T20:00:00+03:00",
+          "start": "2026-12-12T14:10:00+03:00",
+          "stop": "2026-12-12T14:30:00+03:00",
           "title": "⋗ 2. Bundesliga",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-11T20:00:00+03:00",
-          "stop": "2026-12-11T22:30:00+03:00",
-          "title": "⋗ 2. BL: 1. FC Magdeburg – 1. FC Nürnberg, 15. Spieltag",
+          "start": "2026-12-12T14:30:00+03:00",
+          "stop": "2026-12-12T17:00:00+03:00",
+          "title": "⋗ 2. BL: Holstein Kiel – Hannover 96, 15. Spieltag",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-11T22:30:00+03:00",
-          "stop": "2026-12-12T08:00:00+03:00",
+          "start": "2026-12-12T17:00:00+03:00",
+          "stop": "2026-12-12T17:15:00+03:00",
+          "title": "⋗ BL: SCP – ELV: NEO.bet Countdown, 13. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T17:15:00+03:00",
+          "stop": "2026-12-12T19:45:00+03:00",
+          "title": "⋗ BL: SC Paderborn – SV Elversberg, 13. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-12T19:45:00+03:00",
+          "stop": "2026-12-13T08:00:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null

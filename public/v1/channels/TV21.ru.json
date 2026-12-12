@@ -8,106 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-10T22:53:24.368403+00:00",
+  "generatedAt": "2026-12-12T09:39:50.566617+00:00",
   "available": true,
-  "programmeCount": 27,
+  "programmeCount": 25,
   "days": [
-    {
-      "date": "2026-12-11",
-      "programs": [
-        {
-          "start": "2026-12-11T02:05:00+03:00",
-          "stop": "2026-12-11T04:10:00+03:00",
-          "title": "Меч короля.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T04:10:00+03:00",
-          "stop": "2026-12-11T05:45:00+03:00",
-          "title": "Конан-Варвар.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T05:45:00+03:00",
-          "stop": "2026-12-11T07:00:00+03:00",
-          "title": "Убийство Кеннета Чемберлена.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T07:00:00+03:00",
-          "stop": "2026-12-11T09:05:00+03:00",
-          "title": "Аритмия.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T09:05:00+03:00",
-          "stop": "2026-12-11T11:30:00+03:00",
-          "title": "Высоцкий. Спасибо, что живой.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T11:30:00+03:00",
-          "stop": "2026-12-11T13:20:00+03:00",
-          "title": "С любовью, Рози.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T13:20:00+03:00",
-          "stop": "2026-12-11T15:00:00+03:00",
-          "title": "Осьминог.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T15:00:00+03:00",
-          "stop": "2026-12-11T17:05:00+03:00",
-          "title": "Сердцеедки.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T17:05:00+03:00",
-          "stop": "2026-12-11T18:50:00+03:00",
-          "title": "Из Парижа с любовью.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T18:50:00+03:00",
-          "stop": "2026-12-11T20:20:00+03:00",
-          "title": "Такси.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T20:20:00+03:00",
-          "stop": "2026-12-11T21:55:00+03:00",
-          "title": "Такси 2.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T21:55:00+03:00",
-          "stop": "2026-12-11T23:25:00+03:00",
-          "title": "Такси 3.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T23:25:00+03:00",
-          "stop": "2026-12-12T01:00:00+03:00",
-          "title": "Такси 4.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-12",
       "programs": [
@@ -209,8 +113,85 @@
       "programs": [
         {
           "start": "2026-12-13T01:30:00+03:00",
-          "stop": "2026-12-13T02:30:00+03:00",
+          "stop": "2026-12-13T03:25:00+03:00",
           "title": "Олигарх.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T03:25:00+03:00",
+          "stop": "2026-12-13T05:10:00+03:00",
+          "title": "Кровь за кровь.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T05:10:00+03:00",
+          "stop": "2026-12-13T07:00:00+03:00",
+          "title": "Бронкская история.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T07:00:00+03:00",
+          "stop": "2026-12-13T08:25:00+03:00",
+          "title": "Не одна дома.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T08:25:00+03:00",
+          "stop": "2026-12-13T10:30:00+03:00",
+          "title": "Маме снова 17.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:30:00+03:00",
+          "stop": "2026-12-13T12:20:00+03:00",
+          "title": "Я худею.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T12:20:00+03:00",
+          "stop": "2026-12-13T14:25:00+03:00",
+          "title": "1+1.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T14:25:00+03:00",
+          "stop": "2026-12-13T16:50:00+03:00",
+          "title": "Лучшее предложение.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T16:50:00+03:00",
+          "stop": "2026-12-13T19:05:00+03:00",
+          "title": "Легенда.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T19:05:00+03:00",
+          "stop": "2026-12-13T20:55:00+03:00",
+          "title": "Поцелуй дракона.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T20:55:00+03:00",
+          "stop": "2026-12-13T22:45:00+03:00",
+          "title": "Артур, ты король.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T22:45:00+03:00",
+          "stop": "2026-12-13T23:45:00+03:00",
+          "title": "Догмен.",
           "description": "L",
           "category": null
         }

@@ -8,17 +8,29 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-10T22:53:24.368403+00:00",
+  "generatedAt": "2026-12-12T09:39:50.566617+00:00",
   "available": true,
-  "programmeCount": 1,
+  "programmeCount": 2,
   "days": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "programs": [
         {
-          "start": "2026-12-11T16:30:00+03:00",
-          "stop": "2026-12-11T20:10:00+03:00",
-          "title": "One Championship. ONE Friday Fights 182",
+          "start": "2026-12-12T22:00:00+03:00",
+          "stop": "2026-12-13T02:10:00+03:00",
+          "title": "Glory Kickboxing. Mory Kromah vs Antonio Plazibat",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "programs": [
+        {
+          "start": "2026-12-13T05:00:00+03:00",
+          "stop": "2026-12-13T10:00:00+03:00",
+          "title": "UFC. Charles Oliveira vs Diego Lopes (ENG)",
           "description": "L",
           "category": null
         }

@@ -8,92 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-10T22:53:24.368403+00:00",
+  "generatedAt": "2026-12-12T09:39:50.566617+00:00",
   "available": true,
-  "programmeCount": 23,
+  "programmeCount": 20,
   "days": [
-    {
-      "date": "2026-12-11",
-      "programs": [
-        {
-          "start": "2026-12-11T00:00:00+03:00",
-          "stop": "2026-12-11T01:30:00+03:00",
-          "title": "Простоквашино.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T01:30:00+03:00",
-          "stop": "2026-12-11T03:15:00+03:00",
-          "title": "Просто о важном. Про Миру и Гошу.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T03:15:00+03:00",
-          "stop": "2026-12-11T06:00:00+03:00",
-          "title": "Простоквашино.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T06:00:00+03:00",
-          "stop": "2026-12-11T08:00:00+03:00",
-          "title": "Простоквашино.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T08:00:00+03:00",
-          "stop": "2026-12-11T09:00:00+03:00",
-          "title": "Лунтик и его друзья.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T09:00:00+03:00",
-          "stop": "2026-12-11T10:00:00+03:00",
-          "title": "Чебурашка.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T10:00:00+03:00",
-          "stop": "2026-12-11T12:30:00+03:00",
-          "title": "Простоквашино.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T12:30:00+03:00",
-          "stop": "2026-12-11T23:00:00+03:00",
-          "title": "Приключения Пети и Волка.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T23:00:00+03:00",
-          "stop": "2026-12-11T23:05:00+03:00",
-          "title": "Тёплая звезда.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T23:05:00+03:00",
-          "stop": "2026-12-11T23:20:00+03:00",
-          "title": "Белозубка.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-11T23:20:00+03:00",
-          "stop": "2026-12-12T00:00:00+03:00",
-          "title": "Три кота.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-12",
       "programs": [
@@ -181,8 +99,64 @@
         },
         {
           "start": "2026-12-13T01:50:00+03:00",
-          "stop": "2026-12-13T02:50:00+03:00",
+          "stop": "2026-12-13T03:15:00+03:00",
           "title": "Чуч-Мяуч.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T03:15:00+03:00",
+          "stop": "2026-12-13T03:35:00+03:00",
+          "title": "Крошки.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T03:35:00+03:00",
+          "stop": "2026-12-13T06:00:00+03:00",
+          "title": "Простоквашино.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T06:00:00+03:00",
+          "stop": "2026-12-13T06:30:00+03:00",
+          "title": "Простоквашино.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T06:30:00+03:00",
+          "stop": "2026-12-13T07:00:00+03:00",
+          "title": "Крошки.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T07:00:00+03:00",
+          "stop": "2026-12-13T12:30:00+03:00",
+          "title": "Котики, вперёд!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T12:30:00+03:00",
+          "stop": "2026-12-13T18:30:00+03:00",
+          "title": "Барбоскины.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T18:30:00+03:00",
+          "stop": "2026-12-13T20:30:00+03:00",
+          "title": "Три кота.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T20:30:00+03:00",
+          "stop": "2026-12-13T21:30:00+03:00",
+          "title": "Три кота.",
           "description": "L",
           "category": null
         }
