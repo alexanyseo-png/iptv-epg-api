@@ -8,50 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-12T09:39:50.566617+00:00",
+  "generatedAt": "2026-12-13T04:32:01.653257+00:00",
   "available": true,
-  "programmeCount": 7,
+  "programmeCount": 6,
   "days": [
-    {
-      "date": "2026-12-12",
-      "programs": [
-        {
-          "start": "2026-12-12T01:30:00+03:00",
-          "stop": "2026-12-12T02:00:00+03:00",
-          "title": "Best Hits",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T02:00:00+03:00",
-          "stop": "2026-12-12T05:00:00+03:00",
-          "title": "Best Hits",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T05:00:00+03:00",
-          "stop": "2026-12-12T09:00:00+03:00",
-          "title": "Best Polish",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T09:00:00+03:00",
-          "stop": "2026-12-12T11:00:00+03:00",
-          "title": "Best Hits",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T11:00:00+03:00",
-          "stop": "2026-12-13T02:00:00+03:00",
-          "title": "Top wszech czasów edycja 2025",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-13",
       "programs": [
@@ -65,6 +25,39 @@
         {
           "start": "2026-12-13T05:00:00+03:00",
           "stop": "2026-12-13T09:00:00+03:00",
+          "title": "Best Polish",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T09:00:00+03:00",
+          "stop": "2026-12-13T11:00:00+03:00",
+          "title": "Best Hits",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:00:00+03:00",
+          "stop": "2026-12-14T02:00:00+03:00",
+          "title": "Top wszech czasów edycja 2025 według widzów",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "programs": [
+        {
+          "start": "2026-12-14T02:00:00+03:00",
+          "stop": "2026-12-14T05:00:00+03:00",
+          "title": "Best Hits",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T05:00:00+03:00",
+          "stop": "2026-12-14T09:00:00+03:00",
           "title": "Best Polish",
           "description": "L",
           "category": null

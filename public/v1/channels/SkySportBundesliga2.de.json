@@ -8,78 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-12T09:39:50.566617+00:00",
+  "generatedAt": "2026-12-13T04:32:01.653257+00:00",
   "available": true,
-  "programmeCount": 11,
+  "programmeCount": 10,
   "days": [
-    {
-      "date": "2026-12-12",
-      "programs": [
-        {
-          "start": "2026-12-12T08:00:00+03:00",
-          "stop": "2026-12-12T14:10:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T14:10:00+03:00",
-          "stop": "2026-12-12T14:30:00+03:00",
-          "title": "⋗ 2. Bundesliga",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T14:30:00+03:00",
-          "stop": "2026-12-12T17:00:00+03:00",
-          "title": "⋗ 2. BL: Samstags-Konferenz, 15. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T17:00:00+03:00",
-          "stop": "2026-12-12T17:15:00+03:00",
-          "title": "⋗ BL: KOE – RBL: NEO.bet Countdown, 13. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T17:15:00+03:00",
-          "stop": "2026-12-12T19:30:00+03:00",
-          "title": "⋗ BL: 1. FC Köln – RB Leipzig, 13. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T19:30:00+03:00",
-          "stop": "2026-12-12T20:45:00+03:00",
-          "title": "⋗ BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show, 13. Spieltag, Samstag ┊ 64",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T20:45:00+03:00",
-          "stop": "2026-12-12T21:00:00+03:00",
-          "title": "BL: Highlights XXL: HSV – S04, 13. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T21:00:00+03:00",
-          "stop": "2026-12-12T22:00:00+03:00",
-          "title": "2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show, 15. Spieltag, Samstag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-12T22:00:00+03:00",
-          "stop": "2026-12-13T01:00:00+03:00",
-          "title": "⋗ 2. BL: Dynamo Dresden – Energie Cottbus, tipico Topspiel der Woche, 15. Spieltag",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-13",
       "programs": [
@@ -93,6 +25,67 @@
         {
           "start": "2026-12-13T02:00:00+03:00",
           "stop": "2026-12-13T08:00:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T08:00:00+03:00",
+          "stop": "2026-12-13T14:40:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T14:40:00+03:00",
+          "stop": "2026-12-13T15:00:00+03:00",
+          "title": "⋗ 2. Bundesliga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T15:00:00+03:00",
+          "stop": "2026-12-13T17:30:00+03:00",
+          "title": "⋗ 2. BL: VfL Osnabrück – FC St. Pauli, 15.Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T17:30:00+03:00",
+          "stop": "2026-12-13T19:30:00+03:00",
+          "title": "Bundesliga Re-Live",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T19:30:00+03:00",
+          "stop": "2026-12-13T21:30:00+03:00",
+          "title": "BL: 1. FSV Mainz 05 – SC Freiburg, 13. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T21:30:00+03:00",
+          "stop": "2026-12-13T23:30:00+03:00",
+          "title": "BL: TSG Hoffenheim – FC Bayern München, 13. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T23:30:00+03:00",
+          "stop": "2026-12-14T01:30:00+03:00",
+          "title": "BL: Werder Bremen – Bayer Leverkusen, 13. Spieltag",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "programs": [
+        {
+          "start": "2026-12-14T01:30:00+03:00",
+          "stop": "2026-12-14T08:00:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null

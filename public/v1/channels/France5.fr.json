@@ -8,73 +8,1245 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-12T09:39:50.566617+00:00",
+  "generatedAt": "2026-12-13T04:32:01.653257+00:00",
   "available": true,
-  "programmeCount": 9,
+  "programmeCount": 175,
   "days": [
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "programs": [
         {
-          "start": "2026-12-12T00:35:00+03:00",
-          "stop": "2026-12-12T01:35:00+03:00",
-          "title": "Aux arts et caetera. \"La belle époque des bourgeois !\".",
+          "start": "2026-12-13T00:35:00+03:00",
+          "stop": "2026-12-13T02:10:00+03:00",
+          "title": "Echappées belles.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-12T01:35:00+03:00",
-          "stop": "2026-12-12T01:40:00+03:00",
+          "start": "2026-12-13T02:10:00+03:00",
+          "stop": "2026-12-13T02:15:00+03:00",
           "title": "La p'tite librairie.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-12T01:40:00+03:00",
-          "stop": "2026-12-12T03:20:00+03:00",
-          "title": "L'affaire Thomas Crown.",
+          "start": "2026-12-13T02:15:00+03:00",
+          "stop": "2026-12-13T02:40:00+03:00",
+          "title": "Outremer.story.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-12T03:20:00+03:00",
-          "stop": "2026-12-12T04:10:00+03:00",
+          "start": "2026-12-13T02:40:00+03:00",
+          "stop": "2026-12-13T04:10:00+03:00",
+          "title": "Il était une fois... le triomphe de la Fantasy.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T04:10:00+03:00",
+          "stop": "2026-12-13T05:06:00+03:00",
+          "title": "Caméras espions au coeur des océans. Ep.4 \"Piège en haute mer\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T05:06:00+03:00",
+          "stop": "2026-12-13T05:48:00+03:00",
+          "title": "Huiles végétales : un marché bouillant.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T05:48:00+03:00",
+          "stop": "2026-12-13T06:36:00+03:00",
+          "title": "Baffin, une île au coeur de la banquise.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T06:36:00+03:00",
+          "stop": "2026-12-13T07:03:00+03:00",
+          "title": "Imprévus.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T07:03:00+03:00",
+          "stop": "2026-12-13T07:14:00+03:00",
+          "title": "Les trois Bricochons. S.1,Ep.48/52 \"Le méga jeu\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T07:14:00+03:00",
+          "stop": "2026-12-13T07:15:00+03:00",
+          "title": "Les trois Bricochons. S.1,Ep.49/52 \"Wilf donne un coup de main\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T07:15:00+03:00",
+          "stop": "2026-12-13T07:35:00+03:00",
+          "title": "Les trois Bricochons. S.1,Ep.50/52 \"Radio Lucie\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T07:35:00+03:00",
+          "stop": "2026-12-13T07:36:00+03:00",
+          "title": "Les trois Bricochons. S.1,Ep.51/52 \"Une amitié à réparer\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T07:36:00+03:00",
+          "stop": "2026-12-13T07:46:00+03:00",
+          "title": "Les trois Bricochons. S.1,Ep.52/52 \"L'école des Bricos\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T07:46:00+03:00",
+          "stop": "2026-12-13T08:04:00+03:00",
+          "title": "Les mini-héros de la forêt. Ep.34 \"Le petit château fort\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T08:04:00+03:00",
+          "stop": "2026-12-13T08:07:00+03:00",
+          "title": "Yétili. Ep.186 \"Les choses précieuses\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T08:07:00+03:00",
+          "stop": "2026-12-13T08:09:00+03:00",
+          "title": "Yétili. Ep.52 \"Au bureau des objets trouvés\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T08:09:00+03:00",
+          "stop": "2026-12-13T08:20:00+03:00",
+          "title": "Yétili. \"On joue à cache-cache ?\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T08:20:00+03:00",
+          "stop": "2026-12-13T08:28:00+03:00",
+          "title": "Monsieur Crocodile. Ep.2 \"Premier croco-anniversaire\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T08:28:00+03:00",
+          "stop": "2026-12-13T08:49:00+03:00",
+          "title": "Monsieur Crocodile. Ep.3 \"Mon copain Buzzy\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T08:49:00+03:00",
+          "stop": "2026-12-13T09:00:00+03:00",
+          "title": "Monsieur Crocodile. Ep.1 \"La chance du croco\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T09:00:00+03:00",
+          "stop": "2026-12-13T09:02:00+03:00",
+          "title": "Monsieur Crocodile. Ep.1 \"Le croco insomniaque\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T09:02:00+03:00",
+          "stop": "2026-12-13T09:15:00+03:00",
+          "title": "Les triplés. \"La fête du Père Noël\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T09:15:00+03:00",
+          "stop": "2026-12-13T09:17:00+03:00",
+          "title": "Taki Tanuki. Ep.27 \"Le patin à glace\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T09:17:00+03:00",
+          "stop": "2026-12-13T09:33:00+03:00",
+          "title": "Taki Tanuki. Ep.13 \"Les reines de la glisse\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T09:33:00+03:00",
+          "stop": "2026-12-13T09:36:00+03:00",
+          "title": "Taki Tanuki. Ep.26 \"L'igloo\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T09:36:00+03:00",
+          "stop": "2026-12-13T09:48:00+03:00",
+          "title": "Bluey. S.1,Ep.52/52 \"Le Père Noël de la véranda\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T09:48:00+03:00",
+          "stop": "2026-12-13T09:50:00+03:00",
+          "title": "Bluey. S.2,Ep.51/52 \"Le grand bain de Noël\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T09:50:00+03:00",
+          "stop": "2026-12-13T10:01:00+03:00",
+          "title": "Bluey. S.3,Ep.6/50 \"Né hier\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:01:00+03:00",
+          "stop": "2026-12-13T10:08:00+03:00",
+          "title": "Bluey. S.3,Ep.35/50 \"Le petit bisou\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:08:00+03:00",
+          "stop": "2026-12-13T10:10:00+03:00",
+          "title": "Bluey. S.1,Ep.51/52 \"Papa met Bingo et Bluey au lit\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:10:00+03:00",
+          "stop": "2026-12-13T10:19:00+03:00",
+          "title": "Simon Superlapin. \"La revanche de Super Lou\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:19:00+03:00",
+          "stop": "2026-12-13T10:24:00+03:00",
+          "title": "Simon Superlapin. \"La drôle de danse de Superlapin\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:24:00+03:00",
+          "stop": "2026-12-13T10:29:00+03:00",
+          "title": "Simon Superlapin. \"Méga montre perdue\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:29:00+03:00",
+          "stop": "2026-12-13T10:30:00+03:00",
+          "title": "Simon Superlapin. Ep.185 \"Mission : retrouver les clés !\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:30:00+03:00",
+          "stop": "2026-12-13T10:38:00+03:00",
+          "title": "Les trois Bricochons. S.1,Ep.20/52 \"Capitaine Driss\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:38:00+03:00",
+          "stop": "2026-12-13T10:55:00+03:00",
+          "title": "Les trois Bricochons. S.1,Ep.19/52 \"Driss à la rescousse !\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T10:55:00+03:00",
+          "stop": "2026-12-13T11:11:00+03:00",
+          "title": "Mojo TipTop. Ep.46 \"Les agents secrets\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:11:00+03:00",
+          "stop": "2026-12-13T11:20:00+03:00",
+          "title": "Moustache & Patoune spéciaux. \"Un Noël magique\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:20:00+03:00",
+          "stop": "2026-12-13T11:25:00+03:00",
+          "title": "La p'tite librairie.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T11:25:00+03:00",
+          "stop": "2026-12-13T12:20:00+03:00",
+          "title": "Silence, ça pousse !",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T12:20:00+03:00",
+          "stop": "2026-12-13T14:00:00+03:00",
+          "title": "Echappées belles.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T14:00:00+03:00",
+          "stop": "2026-12-13T15:40:00+03:00",
+          "title": "Echappées belles.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T15:40:00+03:00",
+          "stop": "2026-12-13T16:15:00+03:00",
+          "title": "Les 100 lieux qu'il faut voir. \"La vallée du Rhône, de Lyon au mont Ventoux\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T16:15:00+03:00",
+          "stop": "2026-12-13T17:50:00+03:00",
+          "title": "La Belle au bois dormant.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T17:50:00+03:00",
+          "stop": "2026-12-13T18:25:00+03:00",
+          "title": "Des trains pas comme les autres. \"Belgique\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T18:25:00+03:00",
+          "stop": "2026-12-13T19:25:00+03:00",
+          "title": "Apocalypse : la Première Guerre mondiale. Ep.4 \"Rage\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T19:25:00+03:00",
+          "stop": "2026-12-13T20:25:00+03:00",
+          "title": "Apocalypse : la Première Guerre mondiale. Ep.5 \"Délivrance\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T20:25:00+03:00",
+          "stop": "2026-12-13T20:30:00+03:00",
+          "title": "Réflexe !",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T20:30:00+03:00",
+          "stop": "2026-12-13T22:00:00+03:00",
+          "title": "▶️ C politique.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T22:00:00+03:00",
+          "stop": "2026-12-13T23:00:00+03:00",
+          "title": "▶️ C politique, la suite.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T23:00:00+03:00",
+          "stop": "2026-12-13T23:05:00+03:00",
+          "title": "C'est bon à savoir.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T23:05:00+03:00",
+          "stop": "2026-12-13T23:50:00+03:00",
+          "title": "Elysée-Matignon, pour le meilleur et pour le pire. Ep.1 \"Pour le meilleur ?\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-13T23:50:00+03:00",
+          "stop": "2026-12-14T00:40:00+03:00",
+          "title": "Elysée-Matignon, pour le meilleur et pour le pire. Ep.2 \"Pour le pire ?\".",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "programs": [
+        {
+          "start": "2026-12-14T00:40:00+03:00",
+          "stop": "2026-12-14T01:40:00+03:00",
+          "title": "La case du siècle. \"Somport, le tunnel de la discorde\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T01:40:00+03:00",
+          "stop": "2026-12-14T02:05:00+03:00",
+          "title": "À vous de voir. \"Echecs et mains\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T02:05:00+03:00",
+          "stop": "2026-12-14T03:00:00+03:00",
+          "title": "Les aventuriers de l'Egypte antique. \"Champollion au pays des pharaons (1828-1829)\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T03:00:00+03:00",
+          "stop": "2026-12-14T03:50:00+03:00",
+          "title": "Les aventuriers de l'Egypte antique. \"La guerre des pyramides (1837-1848)\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T03:50:00+03:00",
+          "stop": "2026-12-14T04:39:00+03:00",
+          "title": "Les aventuriers de l'Egypte antique. \"Le gardien des merveilles (1850-1881)\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T04:39:00+03:00",
+          "stop": "2026-12-14T05:15:00+03:00",
+          "title": "Sale temps pour la planète. Ep.1 \"Mayotte, les défis d'un archipel\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T05:15:00+03:00",
+          "stop": "2026-12-14T05:41:00+03:00",
+          "title": "Sale temps pour la planète. Ep.2 \"Mayotte, les défis d'un archipel\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T05:41:00+03:00",
+          "stop": "2026-12-14T06:19:00+03:00",
+          "title": "Petits animaux, grandes aventures. Ep.1 \"Un refuge à tout prix\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T06:19:00+03:00",
+          "stop": "2026-12-14T06:46:00+03:00",
+          "title": "Les 100 lieux qu'il faut voir. \"Les Pyrénées, terre d'histoire et de transhumance\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T06:46:00+03:00",
+          "stop": "2026-12-14T07:05:00+03:00",
+          "title": "Imprévus.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T07:05:00+03:00",
+          "stop": "2026-12-14T07:16:00+03:00",
+          "title": "Les Trois Bricochons. S.1,Ep.29/52 \"Le pique-nique de Bois-Mignon\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T07:16:00+03:00",
+          "stop": "2026-12-14T07:17:00+03:00",
+          "title": "Les Trois Bricochons. S.1,Ep.27/52 \"Le Rebondingo\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T07:17:00+03:00",
+          "stop": "2026-12-14T07:37:00+03:00",
+          "title": "Les Trois Bricochons. S.1,Ep.28/52 \"Wilf le golfeur\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T07:37:00+03:00",
+          "stop": "2026-12-14T07:38:00+03:00",
+          "title": "Les Trois Bricochons. S.1,Ep.30/52 \"L'attrape-tout\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T07:38:00+03:00",
+          "stop": "2026-12-14T07:48:00+03:00",
+          "title": "Les Trois Bricochons. S.1,Ep.31/52 \"La grande idée de César\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T07:48:00+03:00",
+          "stop": "2026-12-14T08:05:00+03:00",
+          "title": "Les mini-héros de la forêt. Ep.35 \"La petite cheffe\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T08:05:00+03:00",
+          "stop": "2026-12-14T08:08:00+03:00",
+          "title": "Yétili. \"Le grand inventaire des petits plaisirs de Luchien\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T08:08:00+03:00",
+          "stop": "2026-12-14T08:15:00+03:00",
+          "title": "Yétili. \"Le grand voyage de Flamingo\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T08:15:00+03:00",
+          "stop": "2026-12-14T08:23:00+03:00",
+          "title": "Monsieur Crocodile. Ep.3 \"Une cabane à soi\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T08:23:00+03:00",
+          "stop": "2026-12-14T08:40:00+03:00",
+          "title": "Monsieur Crocodile. Ep.5 \"Un croco au camping\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T08:40:00+03:00",
+          "stop": "2026-12-14T08:43:00+03:00",
+          "title": "Taki Tanuki. Ep.2 \"Soirée pyjama\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T08:43:00+03:00",
+          "stop": "2026-12-14T08:50:00+03:00",
+          "title": "Les triplés. \"Pas de Noël pour Nini\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T08:50:00+03:00",
+          "stop": "2026-12-14T09:00:00+03:00",
+          "title": "Les triplés. \"La danse de la neige\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T09:00:00+03:00",
+          "stop": "2026-12-14T09:03:00+03:00",
+          "title": "Simon. Ep.76 \"L'anniversaire de Lou\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T09:03:00+03:00",
+          "stop": "2026-12-14T09:17:00+03:00",
+          "title": "Simon. Ep.124 \"Elle est trop forte super Lou !\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T09:17:00+03:00",
+          "stop": "2026-12-14T09:19:00+03:00",
+          "title": "Simon. Ep.137 \"On veut rester chez Lou\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T09:19:00+03:00",
+          "stop": "2026-12-14T09:20:00+03:00",
+          "title": "Simon Superlapin. \"On a perdu Super Lapin\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T09:20:00+03:00",
+          "stop": "2026-12-14T09:26:00+03:00",
+          "title": "Bluey. S.3,Ep.33/50 \"Le scooter à mamies\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T09:26:00+03:00",
+          "stop": "2026-12-14T09:33:00+03:00",
+          "title": "Bluey. S.3,Ep.23/50 \"La réunion de famille\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T09:33:00+03:00",
+          "stop": "2026-12-14T09:49:00+03:00",
+          "title": "Bluey. S.2,Ep.14/52 \"L'école des mamans\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T09:49:00+03:00",
+          "stop": "2026-12-14T09:50:00+03:00",
+          "title": "Bluey. S.1,Ep.41/52 \"Les mamans et les papas\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T09:50:00+03:00",
+          "stop": "2026-12-14T09:55:00+03:00",
+          "title": "Bluey. S.2,Ep.8/52 \"C'est papa qui nous emmène !\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T09:55:00+03:00",
+          "stop": "2026-12-14T10:04:00+03:00",
+          "title": "Les trois Bricochons. S.1,Ep.21/52 \"Un froid de cochons !\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T10:04:00+03:00",
+          "stop": "2026-12-14T10:15:00+03:00",
+          "title": "Les trois Bricochons. S.1,Ep.5/52 \"Le maxi courant d'air\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T10:15:00+03:00",
+          "stop": "2026-12-14T10:27:00+03:00",
+          "title": "Mojo TipTop. Ep.30 \"Le voleur d'aiguille\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T10:27:00+03:00",
+          "stop": "2026-12-14T10:40:00+03:00",
+          "title": "Mojo TipTop. Ep.32 \"La panne de téléphérique\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T10:40:00+03:00",
+          "stop": "2026-12-14T10:43:00+03:00",
+          "title": "Peppa Pig. S.6,Ep.22/52 \"L'observation des oiseaux\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T10:43:00+03:00",
+          "stop": "2026-12-14T10:56:00+03:00",
+          "title": "Peppa Pig. S.8,Ep.10/52 \"Le petit martinet\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T10:56:00+03:00",
+          "stop": "2026-12-14T11:02:00+03:00",
+          "title": "Peppa Pig. S.2,Ep.21/52 \"Les petites bêtes\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T11:02:00+03:00",
+          "stop": "2026-12-14T11:03:00+03:00",
+          "title": "Peppa Pig. S.7,Ep.13/65 \"Le safari des petites bestioles\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T11:03:00+03:00",
+          "stop": "2026-12-14T11:04:00+03:00",
+          "title": "Les contes de Masha. S.1,Ep.9/26 \"La fille des neiges\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T11:04:00+03:00",
+          "stop": "2026-12-14T11:05:00+03:00",
+          "title": "Trotro et Zaza. Ep.73 \"Grand Dada Tchouc-Tchouc\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T11:05:00+03:00",
+          "stop": "2026-12-14T11:23:00+03:00",
+          "title": "Yétili. \"Rendez-moi mes poux !\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T11:23:00+03:00",
+          "stop": "2026-12-14T11:29:00+03:00",
+          "title": "Masha Songs Christmas. S.1,Ep.1 \"Le sapin\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T11:29:00+03:00",
+          "stop": "2026-12-14T11:30:00+03:00",
+          "title": "Bluey Minisodes. Ep.2 \"Bingo 3000\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T11:30:00+03:00",
+          "stop": "2026-12-14T11:35:00+03:00",
+          "title": "Ensemble construisons demain.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T11:35:00+03:00",
+          "stop": "2026-12-14T12:00:00+03:00",
+          "title": "Des trains pas comme les autres. \"Bolivie\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T12:00:00+03:00",
+          "stop": "2026-12-14T12:05:00+03:00",
+          "title": "La p'tite librairie.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T12:05:00+03:00",
+          "stop": "2026-12-14T13:45:00+03:00",
+          "title": "Tautavel : vivre en Europe avant Néandertal.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T13:45:00+03:00",
+          "stop": "2026-12-14T14:40:00+03:00",
+          "title": "Maux de ventre : nos luttes intestines.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T14:40:00+03:00",
+          "stop": "2026-12-14T15:00:00+03:00",
+          "title": "Imprévus.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T15:00:00+03:00",
+          "stop": "2026-12-14T15:35:00+03:00",
+          "title": "L'oeil et la main. \"Miel et chocolat, la passion d'abord\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T15:35:00+03:00",
+          "stop": "2026-12-14T16:35:00+03:00",
+          "title": "Silence, ça pousse !",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T16:35:00+03:00",
+          "stop": "2026-12-14T18:10:00+03:00",
+          "title": "Echappées belles. \"Les Baléares, d'île en île\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T18:10:00+03:00",
+          "stop": "2026-12-14T18:20:00+03:00",
+          "title": "Imprévus.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T18:20:00+03:00",
+          "stop": "2026-12-14T18:55:00+03:00",
+          "title": "Des trains pas comme les autres. \"Guatemala\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T18:55:00+03:00",
+          "stop": "2026-12-14T19:25:00+03:00",
+          "title": "C pas si loin.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T19:25:00+03:00",
+          "stop": "2026-12-14T19:40:00+03:00",
+          "title": "▶️ C dans l'air l'invité.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T19:40:00+03:00",
+          "stop": "2026-12-14T20:55:00+03:00",
+          "title": "C dans l'air.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T20:55:00+03:00",
+          "stop": "2026-12-14T22:00:00+03:00",
+          "title": "▶️ C à vous.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T22:00:00+03:00",
+          "stop": "2026-12-14T23:05:00+03:00",
+          "title": "▶️ C à vous la suite.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T23:05:00+03:00",
+          "stop": "2026-12-14T23:55:00+03:00",
+          "title": "Les aventuriers de l'Egypte antique. Ep.7 \"Ramsès II, la découverte du siècle (1873-1886)\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T23:55:00+03:00",
+          "stop": "2026-12-15T00:55:00+03:00",
+          "title": "Les aventuriers de l'Egypte antique. Ep.8 \"Le mystère Akhenaton (1887-1892)\".",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "programs": [
+        {
+          "start": "2026-12-15T00:55:00+03:00",
+          "stop": "2026-12-15T02:00:00+03:00",
+          "title": "C ce soir.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T02:00:00+03:00",
+          "stop": "2026-12-15T02:05:00+03:00",
+          "title": "La p'tite librairie.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T02:05:00+03:00",
+          "stop": "2026-12-15T03:10:00+03:00",
+          "title": "C dans l'air.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T03:10:00+03:00",
+          "stop": "2026-12-15T04:05:00+03:00",
           "title": "C à vous.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-12T04:10:00+03:00",
-          "stop": "2026-12-12T05:09:00+03:00",
+          "start": "2026-12-15T04:05:00+03:00",
+          "stop": "2026-12-15T05:01:00+03:00",
           "title": "C à vous la suite.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-12T05:09:00+03:00",
-          "stop": "2026-12-12T06:02:00+03:00",
-          "title": "Chaud patate ! La pomme de terre en danger.",
+          "start": "2026-12-15T05:01:00+03:00",
+          "stop": "2026-12-15T06:03:00+03:00",
+          "title": "Le monde de Jamy. Ep.53 \"Climat : notre patrimoine en danger ?\".",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-12T06:02:00+03:00",
-          "stop": "2026-12-12T06:28:00+03:00",
-          "title": "Les 100 lieux qu'il faut voir. \"Sur les traces de Vauban, du Morvan à Besançon\".",
+          "start": "2026-12-15T06:03:00+03:00",
+          "stop": "2026-12-15T07:04:00+03:00",
+          "title": "Mécaniques du journalisme. \"L'affaire Abbé Pierre\".",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-12T06:28:00+03:00",
-          "stop": "2026-12-12T06:51:00+03:00",
+          "start": "2026-12-15T07:04:00+03:00",
+          "stop": "2026-12-15T07:15:00+03:00",
+          "title": "Les Trois Bricochons. S.1,Ep.32/52 \"Le Gazou-Gazou\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T07:15:00+03:00",
+          "stop": "2026-12-15T07:16:00+03:00",
+          "title": "Les Trois Bricochons. S.1,Ep.33/52 \"La grande fête du partage\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T07:16:00+03:00",
+          "stop": "2026-12-15T07:36:00+03:00",
+          "title": "Les Trois Bricochons. S.1,Ep.34/52 \"Le concert de Lucie\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T07:36:00+03:00",
+          "stop": "2026-12-15T07:47:00+03:00",
+          "title": "Les Trois Bricochons. S.1,Ep.35/52 \"Les croquichoux !\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T07:47:00+03:00",
+          "stop": "2026-12-15T07:48:00+03:00",
+          "title": "Les Trois Bricochons. S.1,Ep.36/52 \"Une surprise pour les Bricochons\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T07:48:00+03:00",
+          "stop": "2026-12-15T08:05:00+03:00",
+          "title": "Les mini-héros de la forêt. Ep.36 \"Dans la forêt enchantée\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:05:00+03:00",
+          "stop": "2026-12-15T08:08:00+03:00",
+          "title": "Yétili. Ep.136 \"Aldo et la neige\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:08:00+03:00",
+          "stop": "2026-12-15T08:15:00+03:00",
+          "title": "Yétili. \"Aldo & Aldo la neige\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:15:00+03:00",
+          "stop": "2026-12-15T08:32:00+03:00",
+          "title": "Monsieur Crocodile. Ep.7 \"Pas de bobo pour le croco\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:32:00+03:00",
+          "stop": "2026-12-15T08:34:00+03:00",
+          "title": "Monsieur Crocodile. Ep.4 \"Une dent perdue\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:34:00+03:00",
+          "stop": "2026-12-15T08:41:00+03:00",
+          "title": "Masha et Michka. S.3,Ep.9/26 \"Conte de Noël\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:41:00+03:00",
+          "stop": "2026-12-15T08:57:00+03:00",
+          "title": "Masha et Michka. S.5,Ep.16/26 \"Tout le monde en piste\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:57:00+03:00",
+          "stop": "2026-12-15T09:00:00+03:00",
+          "title": "Masha et Michka. S.1,Ep.21/26 \"Pas de Noël sans amis\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:00:00+03:00",
+          "stop": "2026-12-15T09:10:00+03:00",
+          "title": "Simon. Ep.117 \"Non, pas l'hôpital\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:10:00+03:00",
+          "stop": "2026-12-15T09:11:00+03:00",
+          "title": "Simon. Ep.24 \"Assistant docteur\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:11:00+03:00",
+          "stop": "2026-12-15T09:12:00+03:00",
+          "title": "Simon. Ep.8 \"Ah ! Pas le dentiste\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:12:00+03:00",
+          "stop": "2026-12-15T09:20:00+03:00",
+          "title": "Simon. Ep.140 \"Milou chez la vétérinaire\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:20:00+03:00",
+          "stop": "2026-12-15T09:24:00+03:00",
+          "title": "Bluey. S.3,Ep.48/50 \"Le panier-fantôme\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:24:00+03:00",
+          "stop": "2026-12-15T09:40:00+03:00",
+          "title": "Bluey. S.1,Ep.8/52 \"La chauve-souris\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:40:00+03:00",
+          "stop": "2026-12-15T09:42:00+03:00",
+          "title": "Bluey. S.3,Ep.43/50 \"Le dragon\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:42:00+03:00",
+          "stop": "2026-12-15T09:53:00+03:00",
+          "title": "Bluey. S.2,Ep.29/52 \"Au cinéma\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:53:00+03:00",
+          "stop": "2026-12-15T09:55:00+03:00",
+          "title": "Bluey. S.2,Ep.33/52 \"Le cirque\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:55:00+03:00",
+          "stop": "2026-12-15T10:02:00+03:00",
+          "title": "Les trois Bricochons. S.1,Ep.52/52 \"L'école des Bricos\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T10:02:00+03:00",
+          "stop": "2026-12-15T10:15:00+03:00",
+          "title": "Les trois Bricochons. S.1,Ep.13/52 \"Porte qui grince, porte qui coince !\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T10:15:00+03:00",
+          "stop": "2026-12-15T10:25:00+03:00",
+          "title": "Mojo TipTop. Ep.41 \"Largage de pizza\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T10:25:00+03:00",
+          "stop": "2026-12-15T10:40:00+03:00",
+          "title": "Mojo TipTop. Ep.45 \"Une sauce bien collante\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T10:40:00+03:00",
+          "stop": "2026-12-15T10:41:00+03:00",
+          "title": "Peppa Pig. S.8,Ep.42/52 \"Faire le bébé\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T10:41:00+03:00",
+          "stop": "2026-12-15T10:54:00+03:00",
+          "title": "Peppa Pig. S.8,Ep.11/52 \"Ce que font les bébés\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T10:54:00+03:00",
+          "stop": "2026-12-15T11:00:00+03:00",
+          "title": "Peppa Pig. S.4,Ep.27/52 \"La reine\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:00:00+03:00",
+          "stop": "2026-12-15T11:01:00+03:00",
+          "title": "Peppa Pig. S.1,Ep.36/52 \"La princesse fatiguée\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:01:00+03:00",
+          "stop": "2026-12-15T11:02:00+03:00",
+          "title": "Les mini-héros de la forêt. Ep.52 \"La fée de la neige\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:02:00+03:00",
+          "stop": "2026-12-15T11:05:00+03:00",
+          "title": "Trotro et Zaza. Ep.76 \"Trotro et Zaza disent non\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:05:00+03:00",
+          "stop": "2026-12-15T11:22:00+03:00",
+          "title": "Yétili. \"Hulul\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:22:00+03:00",
+          "stop": "2026-12-15T11:28:00+03:00",
+          "title": "Masha Songs Christmas. \"L'hiver\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:28:00+03:00",
+          "stop": "2026-12-15T11:30:00+03:00",
+          "title": "Boucle d'or et les trois ours. Ep.19 \"Boucle d'or et les trois ours\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:30:00+03:00",
+          "stop": "2026-12-15T11:35:00+03:00",
+          "title": "Ensemble construisons demain.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:35:00+03:00",
+          "stop": "2026-12-15T12:05:00+03:00",
+          "title": "Des trains pas comme les autres. \"Bolivie\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T12:05:00+03:00",
+          "stop": "2026-12-15T12:10:00+03:00",
+          "title": "La p'tite librairie.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T12:10:00+03:00",
+          "stop": "2026-12-15T13:05:00+03:00",
+          "title": "Les routes de l'impossible. \"Mongolie, les irréductibles des steppes\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T13:05:00+03:00",
+          "stop": "2026-12-15T13:51:00+03:00",
+          "title": "Vivre loin du monde. Ep.51 \"Une yourte en Nouvelle-Zélande\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T13:51:00+03:00",
+          "stop": "2026-12-15T14:15:00+03:00",
           "title": "Imprévus.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-12T06:51:00+03:00",
-          "stop": "2026-12-12T07:51:00+03:00",
+          "start": "2026-12-15T14:15:00+03:00",
+          "stop": "2026-12-15T15:35:00+03:00",
+          "title": "Instagram/TikTok, la guerre des réseaux.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T15:35:00+03:00",
+          "stop": "2026-12-15T16:35:00+03:00",
+          "title": "Silence, ça pousse !",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T16:35:00+03:00",
+          "stop": "2026-12-15T18:08:00+03:00",
+          "title": "Echappées belles. \"Berry, le choix du coeur\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T18:08:00+03:00",
+          "stop": "2026-12-15T18:20:00+03:00",
           "title": "Imprévus.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T18:20:00+03:00",
+          "stop": "2026-12-15T18:55:00+03:00",
+          "title": "Des trains pas comme les autres. \"Guatemala\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T18:55:00+03:00",
+          "stop": "2026-12-15T19:25:00+03:00",
+          "title": "C pas si loin.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T19:25:00+03:00",
+          "stop": "2026-12-15T19:40:00+03:00",
+          "title": "▶️ C dans l'air l'invité.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T19:40:00+03:00",
+          "stop": "2026-12-15T20:55:00+03:00",
+          "title": "C dans l'air.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:55:00+03:00",
+          "stop": "2026-12-15T22:00:00+03:00",
+          "title": "▶️ C à vous.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T22:00:00+03:00",
+          "stop": "2026-12-15T23:05:00+03:00",
+          "title": "▶️ C à vous la suite.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T23:05:00+03:00",
+          "stop": "2026-12-16T00:35:00+03:00",
+          "title": "La basket : histoires secrètes d'un objet culte.",
           "description": "L",
           "category": null
         }
