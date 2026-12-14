@@ -8,73 +8,251 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-13T04:32:01.653257+00:00",
+  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
   "available": true,
-  "programmeCount": 9,
+  "programmeCount": 33,
   "days": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "programs": [
         {
-          "start": "2026-12-13T00:00:00+03:00",
-          "stop": "2026-12-13T04:40:00+03:00",
-          "title": "MMA Series Gold. Лучшие турниры: MMA Серия-55: Grand arena. С.Бобрышев, С.Дьяконов, З.Гаджибабаев.",
+          "start": "2026-12-14T00:00:00+03:00",
+          "stop": "2026-12-14T01:25:00+03:00",
+          "title": "MMA Series Classic.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T04:40:00+03:00",
-          "stop": "2026-12-13T08:00:00+03:00",
-          "title": "MMA Series. Girls party. И.Чернышева, Е.Яр, Д.Фабриэли.",
+          "start": "2026-12-14T01:25:00+03:00",
+          "stop": "2026-12-14T04:10:00+03:00",
+          "title": "MMA Series Main Card.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T08:00:00+03:00",
-          "stop": "2026-12-13T12:00:00+03:00",
-          "title": "MMA Series. Топ бойцов полусреднего веса. С.Бобрышев, В.Руденко, Д.Засинец.",
+          "start": "2026-12-14T04:10:00+03:00",
+          "stop": "2026-12-14T07:20:00+03:00",
+          "title": "MMA Series. Топ бойцов полусреднего веса. Д.Гонсалвес, В.Руденко, О.Дадонов.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T12:00:00+03:00",
-          "stop": "2026-12-13T13:25:00+03:00",
-          "title": "MMA Series Names. М.Саидов.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T13:25:00+03:00",
-          "stop": "2026-12-13T15:25:00+03:00",
-          "title": "MMA Series Names. Е.Мякинкин, Ш.Исмаилов.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T15:25:00+03:00",
-          "stop": "2026-12-13T16:00:00+03:00",
+          "start": "2026-12-14T07:20:00+03:00",
+          "stop": "2026-12-14T08:00:00+03:00",
           "title": "Разговоры с Фёдором (Д.Погосян).",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T16:00:00+03:00",
-          "stop": "2026-12-13T19:10:00+03:00",
-          "title": "MMA Series Gold. Лучшие турниры: MMA Серия-70. C.Бобрышев vs Б.Курбонов.",
+          "start": "2026-12-14T08:00:00+03:00",
+          "stop": "2026-12-14T09:45:00+03:00",
+          "title": "MMA Series Names (Д.Веженко).",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T19:10:00+03:00",
-          "stop": "2026-12-13T23:30:00+03:00",
-          "title": "MMA Серия-68. С.Хатиев, Д.Засинец, Д.Гонсалвес, Д.Андрюшко,Т.Кардосо.",
+          "start": "2026-12-14T09:45:00+03:00",
+          "stop": "2026-12-14T12:00:00+03:00",
+          "title": "MMA Series Names. В.Клюев.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T23:30:00+03:00",
-          "stop": "2026-12-14T00:30:00+03:00",
+          "start": "2026-12-14T12:00:00+03:00",
+          "stop": "2026-12-14T15:25:00+03:00",
+          "title": "MMA Series. Girls party. М.Артюхина, Н.Харинова, А.Руденко.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T15:25:00+03:00",
+          "stop": "2026-12-14T16:00:00+03:00",
           "title": "Разговоры с Фёдором (Д.Погосян).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T16:00:00+03:00",
+          "stop": "2026-12-14T19:45:00+03:00",
+          "title": "ММА Серия-53. О.Попов, С.Дьяконов, А.Дурыманов, В.Клюев.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T19:45:00+03:00",
+          "stop": "2026-12-14T20:00:00+03:00",
+          "title": "MMA Series Names (С.Хатиев).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T20:00:00+03:00",
+          "stop": "2026-12-15T00:00:00+03:00",
+          "title": "MMA Series Classic.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "programs": [
+        {
+          "start": "2026-12-15T00:00:00+03:00",
+          "stop": "2026-12-15T01:25:00+03:00",
+          "title": "MMA Series Classic.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T01:25:00+03:00",
+          "stop": "2026-12-15T04:00:00+03:00",
+          "title": "MMA Series Main Card.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T04:00:00+03:00",
+          "stop": "2026-12-15T07:35:00+03:00",
+          "title": "ММА Серия-53. О.Попов, С.Дьяконов, А.Дурыманов, В.Клюев.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T07:35:00+03:00",
+          "stop": "2026-12-15T08:00:00+03:00",
+          "title": "MMA Series Names (С.Хатиев).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:00:00+03:00",
+          "stop": "2026-12-15T11:25:00+03:00",
+          "title": "MMA Series. Girls party. М.Артюхина, Н.Харинова, А.Руденко.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:25:00+03:00",
+          "stop": "2026-12-15T12:00:00+03:00",
+          "title": "Разговоры с Фёдором (Д.Погосян).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T12:00:00+03:00",
+          "stop": "2026-12-15T16:00:00+03:00",
+          "title": "MMA Series Classic.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T16:00:00+03:00",
+          "stop": "2026-12-15T20:00:00+03:00",
+          "title": "MMA Series. Топ бойцов полусреднего веса. Д.Гонсалвес, В.Руденко, О.Дадонов.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:00:00+03:00",
+          "stop": "2026-12-15T21:40:00+03:00",
+          "title": "MMA Series Names (А.Лебедев).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T21:40:00+03:00",
+          "stop": "2026-12-15T23:25:00+03:00",
+          "title": "MMA Series Names (Г.Мишин).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T23:25:00+03:00",
+          "stop": "2026-12-16T00:00:00+03:00",
+          "title": "Разговоры с Фёдором (Д.Погосян).",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "programs": [
+        {
+          "start": "2026-12-16T00:00:00+03:00",
+          "stop": "2026-12-16T01:20:00+03:00",
+          "title": "MMA Series Classic.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T01:20:00+03:00",
+          "stop": "2026-12-16T03:25:00+03:00",
+          "title": "MMA Series Main Card.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T03:25:00+03:00",
+          "stop": "2026-12-16T04:00:00+03:00",
+          "title": "Разговоры с Фёдором (Д.Погосян).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T04:00:00+03:00",
+          "stop": "2026-12-16T07:55:00+03:00",
+          "title": "MMA Series Classic.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T07:55:00+03:00",
+          "stop": "2026-12-16T12:00:00+03:00",
+          "title": "MMA Series. Топ бойцов полусреднего веса. Д.Гонсалвес, В.Руденко, О.Дадонов.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T12:00:00+03:00",
+          "stop": "2026-12-16T13:40:00+03:00",
+          "title": "MMA Series Names (А.Лебедев).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T13:40:00+03:00",
+          "stop": "2026-12-16T15:25:00+03:00",
+          "title": "MMA Series Names (Г.Мишин).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T15:25:00+03:00",
+          "stop": "2026-12-16T16:00:00+03:00",
+          "title": "Разговоры с Фёдором (Д.Погосян).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T16:00:00+03:00",
+          "stop": "2026-12-16T17:40:00+03:00",
+          "title": "MMA Series Names (Д.Веженко).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T17:40:00+03:00",
+          "stop": "2026-12-16T20:00:00+03:00",
+          "title": "MMA Series Names. В.Клюев.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T20:00:00+03:00",
+          "stop": "2026-12-17T00:00:00+03:00",
+          "title": "MMA Series. Виктори Party. С.Дьяконов, В.Руденко, С.Бобрышев.",
           "description": "L",
           "category": null
         }

@@ -8,64 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-13T04:32:01.653257+00:00",
+  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
   "available": true,
-  "programmeCount": 11,
+  "programmeCount": 5,
   "days": [
-    {
-      "date": "2026-12-13",
-      "programs": [
-        {
-          "start": "2026-12-13T00:30:00+03:00",
-          "stop": "2026-12-13T02:30:00+03:00",
-          "title": "х/ф Смотри на меня!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T02:30:00+03:00",
-          "stop": "2026-12-13T04:50:00+03:00",
-          "title": "х/ф Брестская крепость",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T04:50:00+03:00",
-          "stop": "2026-12-13T06:40:00+03:00",
-          "title": "х/ф Единичка",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T06:40:00+03:00",
-          "stop": "2026-12-13T08:30:00+03:00",
-          "title": "х/ф А зори здесь тихие…",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T08:30:00+03:00",
-          "stop": "2026-12-13T12:30:00+03:00",
-          "title": "х/ф Батальонъ",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T12:30:00+03:00",
-          "stop": "2026-12-13T23:30:00+03:00",
-          "title": "т/с Собор",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T23:30:00+03:00",
-          "stop": "2026-12-14T00:20:00+03:00",
-          "title": "т/с Собор",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-14",
       "programs": [
@@ -94,6 +40,13 @@
           "start": "2026-12-14T05:40:00+03:00",
           "stop": "2026-12-14T07:40:00+03:00",
           "title": "х/ф Ржев",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T07:40:00+03:00",
+          "stop": "2026-12-14T11:00:00+03:00",
+          "title": "х/ф Не покидай меня!",
           "description": "L",
           "category": null
         }

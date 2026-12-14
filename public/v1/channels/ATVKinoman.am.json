@@ -8,8 +8,49 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-13T04:32:01.653257+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
+  "available": true,
+  "programmeCount": 5,
+  "days": [
+    {
+      "date": "2026-12-14",
+      "programs": [
+        {
+          "start": "2026-12-14T00:30:00+03:00",
+          "stop": "2026-12-14T02:10:00+03:00",
+          "title": "х/ф Գեղարվեստական ֆիլմ",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T02:10:00+03:00",
+          "stop": "2026-12-14T04:10:00+03:00",
+          "title": "х/ф Գեղարվեստական ֆիլմ",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T04:10:00+03:00",
+          "stop": "2026-12-14T05:45:00+03:00",
+          "title": "х/ф Գեղարվեստական ֆիլմ",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T05:45:00+03:00",
+          "stop": "2026-12-14T07:55:00+03:00",
+          "title": "х/ф Գեղարվեստական ֆիլմ",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T07:55:00+03:00",
+          "stop": "2026-12-14T09:45:00+03:00",
+          "title": "х/ф Գեղարվեստական ֆիլմ",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

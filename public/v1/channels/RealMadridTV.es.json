@@ -8,64 +8,38 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-13T04:32:01.653257+00:00",
+  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
   "available": true,
-  "programmeCount": 7,
+  "programmeCount": 4,
   "days": [
-    {
-      "date": "2026-12-13",
-      "programs": [
-        {
-          "start": "2026-12-13T02:00:00+03:00",
-          "stop": "2026-12-13T06:00:00+03:00",
-          "title": "Real Madrid TV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T06:00:00+03:00",
-          "stop": "2026-12-13T10:00:00+03:00",
-          "title": "Real Madrid TV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T10:00:00+03:00",
-          "stop": "2026-12-13T14:00:00+03:00",
-          "title": "Real Madrid TV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T14:00:00+03:00",
-          "stop": "2026-12-13T18:00:00+03:00",
-          "title": "Real Madrid TV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T18:00:00+03:00",
-          "stop": "2026-12-13T22:00:00+03:00",
-          "title": "Real Madrid TV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T22:00:00+03:00",
-          "stop": "2026-12-14T02:00:00+03:00",
-          "title": "Real Madrid TV",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-14",
       "programs": [
         {
-          "start": "2026-12-14T02:00:00+03:00",
-          "stop": "2026-12-14T06:00:00+03:00",
-          "title": "Real Madrid TV",
+          "start": "2026-12-14T00:55:00+03:00",
+          "stop": "2026-12-14T02:15:00+03:00",
+          "title": "Hoy jugamos: El análisis",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T02:15:00+03:00",
+          "stop": "2026-12-14T03:45:00+03:00",
+          "title": "El misterio de God's Pocket",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T03:45:00+03:00",
+          "stop": "2026-12-14T07:40:00+03:00",
+          "title": "Ciudad Real Madrid",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T07:40:00+03:00",
+          "stop": "2026-12-14T10:00:00+03:00",
+          "title": "Historia que tú hiciste: La Decimoquinta. Final Champions League (23/24): Borussia Dortmund – Real Madrid",
           "description": "L",
           "category": null
         }

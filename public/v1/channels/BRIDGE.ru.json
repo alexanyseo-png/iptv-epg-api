@@ -8,79 +8,236 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-13T04:32:01.653257+00:00",
+  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
   "available": true,
-  "programmeCount": 10,
+  "programmeCount": 31,
   "days": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "programs": [
         {
-          "start": "2026-12-13T00:00:00+03:00",
-          "stop": "2026-12-13T01:00:00+03:00",
+          "start": "2026-12-14T00:00:00+03:00",
+          "stop": "2026-12-14T01:00:00+03:00",
           "title": "Bridge to Nightlife.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T01:00:00+03:00",
-          "stop": "2026-12-13T06:00:00+03:00",
+          "start": "2026-12-14T01:00:00+03:00",
+          "stop": "2026-12-14T06:00:00+03:00",
           "title": "Bridge.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T06:00:00+03:00",
-          "stop": "2026-12-13T09:10:00+03:00",
+          "start": "2026-12-14T06:00:00+03:00",
+          "stop": "2026-12-14T09:10:00+03:00",
           "title": "Wake Up Call.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T09:10:00+03:00",
-          "stop": "2026-12-13T09:40:00+03:00",
+          "start": "2026-12-14T09:10:00+03:00",
+          "stop": "2026-12-14T09:40:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T09:40:00+03:00",
+          "stop": "2026-12-14T17:10:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-14T17:10:00+03:00",
+          "stop": "2026-12-14T17:40:00+03:00",
           "title": "Горячая десятка.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T09:40:00+03:00",
-          "stop": "2026-12-13T13:10:00+03:00",
+          "start": "2026-12-14T17:40:00+03:00",
+          "stop": "2026-12-14T19:30:00+03:00",
           "title": "Bridge.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T13:10:00+03:00",
-          "stop": "2026-12-13T13:40:00+03:00",
-          "title": "Bridge.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T13:40:00+03:00",
-          "stop": "2026-12-13T19:30:00+03:00",
-          "title": "Bridge.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-13T19:30:00+03:00",
-          "stop": "2026-12-13T21:00:00+03:00",
+          "start": "2026-12-14T19:30:00+03:00",
+          "stop": "2026-12-14T21:00:00+03:00",
           "title": "Bridge in time.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T21:00:00+03:00",
-          "stop": "2026-12-13T23:00:00+03:00",
+          "start": "2026-12-14T21:00:00+03:00",
+          "stop": "2026-12-14T23:00:00+03:00",
           "title": "Bridge.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-13T23:00:00+03:00",
-          "stop": "2026-12-14T00:00:00+03:00",
+          "start": "2026-12-14T23:00:00+03:00",
+          "stop": "2026-12-15T00:00:00+03:00",
+          "title": "Retro dance.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "programs": [
+        {
+          "start": "2026-12-15T00:00:00+03:00",
+          "stop": "2026-12-15T01:00:00+03:00",
+          "title": "Bridge to Nightlife.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T01:00:00+03:00",
+          "stop": "2026-12-15T06:00:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T06:00:00+03:00",
+          "stop": "2026-12-15T09:00:00+03:00",
+          "title": "Wake Up Call.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:00:00+03:00",
+          "stop": "2026-12-15T13:10:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T13:10:00+03:00",
+          "stop": "2026-12-15T13:40:00+03:00",
+          "title": "Горячая десятка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T13:40:00+03:00",
+          "stop": "2026-12-15T17:10:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T17:10:00+03:00",
+          "stop": "2026-12-15T17:40:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T17:40:00+03:00",
+          "stop": "2026-12-15T19:30:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T19:30:00+03:00",
+          "stop": "2026-12-15T21:00:00+03:00",
+          "title": "Bridge in time.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T21:00:00+03:00",
+          "stop": "2026-12-15T23:00:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T23:00:00+03:00",
+          "stop": "2026-12-16T00:00:00+03:00",
+          "title": "Retro dance.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "programs": [
+        {
+          "start": "2026-12-16T00:00:00+03:00",
+          "stop": "2026-12-16T01:00:00+03:00",
+          "title": "Bridge to Nightlife.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T01:00:00+03:00",
+          "stop": "2026-12-16T06:00:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T06:00:00+03:00",
+          "stop": "2026-12-16T09:10:00+03:00",
+          "title": "Wake Up Call.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T09:10:00+03:00",
+          "stop": "2026-12-16T09:40:00+03:00",
+          "title": "Горячая десятка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T09:40:00+03:00",
+          "stop": "2026-12-16T13:10:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T13:10:00+03:00",
+          "stop": "2026-12-16T13:40:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T13:40:00+03:00",
+          "stop": "2026-12-16T19:30:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T19:30:00+03:00",
+          "stop": "2026-12-16T21:00:00+03:00",
+          "title": "Bridge in time.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T21:00:00+03:00",
+          "stop": "2026-12-16T23:00:00+03:00",
+          "title": "Bridge.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T23:00:00+03:00",
+          "stop": "2026-12-17T00:00:00+03:00",
           "title": "Retro dance.",
           "description": "L",
           "category": null
