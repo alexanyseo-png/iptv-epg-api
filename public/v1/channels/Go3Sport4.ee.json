@@ -8,8 +8,33 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
+  "available": true,
+  "programmeCount": 2,
+  "days": [
+    {
+      "date": "2026-12-15",
+      "programs": [
+        {
+          "start": "2026-12-15T22:15:00+03:00",
+          "stop": "2026-12-16T01:25:00+03:00",
+          "title": "EuroLeague. Virtus Bologna – Asvel",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "programs": [
+        {
+          "start": "2026-12-16T19:45:00+03:00",
+          "stop": "2026-12-16T22:55:00+03:00",
+          "title": "EuroLeague. Besiktas Istanbul – Olimpia Milan",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

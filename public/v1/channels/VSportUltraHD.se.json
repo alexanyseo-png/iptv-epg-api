@@ -8,8 +8,61 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
+  "available": true,
+  "programmeCount": 6,
+  "days": [
+    {
+      "date": "2026-12-15",
+      "programs": [
+        {
+          "start": "2026-12-15T12:00:00+03:00",
+          "stop": "2026-12-15T20:30:00+03:00",
+          "title": "RedBull TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:30:00+03:00",
+          "stop": "2026-12-15T23:00:00+03:00",
+          "title": "Valioliiga: Hull – Tottenham",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T23:00:00+03:00",
+          "stop": "2026-12-16T01:30:00+03:00",
+          "title": "Valioliiga: Manchester City – Chelsea",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "programs": [
+        {
+          "start": "2026-12-16T12:00:00+03:00",
+          "stop": "2026-12-16T20:30:00+03:00",
+          "title": "RedBull TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T20:30:00+03:00",
+          "stop": "2026-12-16T23:00:00+03:00",
+          "title": "Valioliiga: Manchester City – Chelsea",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T23:00:00+03:00",
+          "stop": "2026-12-17T01:30:00+03:00",
+          "title": "Valioliiga: Hull – Tottenham",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

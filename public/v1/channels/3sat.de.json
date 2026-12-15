@@ -8,286 +8,64 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
+  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
   "available": true,
-  "programmeCount": 107,
+  "programmeCount": 115,
   "days": [
-    {
-      "date": "2026-12-14",
-      "programs": [
-        {
-          "start": "2026-12-14T07:20:00+03:00",
-          "stop": "2026-12-14T08:15:00+03:00",
-          "title": "Die Schweizergarde - Das geheime Leben im Vatikan.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T08:15:00+03:00",
-          "stop": "2026-12-14T08:20:00+03:00",
-          "title": "Sendepause.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T08:20:00+03:00",
-          "stop": "2026-12-14T09:00:00+03:00",
-          "title": "Kulturzeit - Das 3sat-Kulturmagazin von ZDF, ORF, SRF und ARD.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T09:00:00+03:00",
-          "stop": "2026-12-14T09:30:00+03:00",
-          "title": "nano - Die Welt von morgen.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T09:30:00+03:00",
-          "stop": "2026-12-14T10:00:00+03:00",
-          "title": "▶️ Alpenpanorama.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T10:00:00+03:00",
-          "stop": "2026-12-14T10:05:00+03:00",
-          "title": "ZIB.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T10:05:00+03:00",
-          "stop": "2026-12-14T10:30:00+03:00",
-          "title": "▶️ Alpenpanorama.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T10:30:00+03:00",
-          "stop": "2026-12-14T10:33:00+03:00",
-          "title": "ZIB.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T10:33:00+03:00",
-          "stop": "2026-12-14T11:00:00+03:00",
-          "title": "▶️ Alpenpanorama.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T11:00:00+03:00",
-          "stop": "2026-12-14T11:05:00+03:00",
-          "title": "ZIB.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T11:05:00+03:00",
-          "stop": "2026-12-14T11:45:00+03:00",
-          "title": "Kulturzeit - Das 3sat-Kulturmagazin von ZDF, ORF, SRF und ARD.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T11:45:00+03:00",
-          "stop": "2026-12-14T12:15:00+03:00",
-          "title": "nano - Die Welt von morgen.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T12:15:00+03:00",
-          "stop": "2026-12-14T13:00:00+03:00",
-          "title": "Von Wölfen und Menschen.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T13:00:00+03:00",
-          "stop": "2026-12-14T13:45:00+03:00",
-          "title": "Der wilde Wald der Kaiserin.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T13:45:00+03:00",
-          "stop": "2026-12-14T14:15:00+03:00",
-          "title": "Usedom im Winter - Auszeit auf der Insel.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T14:15:00+03:00",
-          "stop": "2026-12-14T14:45:00+03:00",
-          "title": "Servicezeit.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T14:45:00+03:00",
-          "stop": "2026-12-14T15:15:00+03:00",
-          "title": "Elsass, da will ich hin! - mit Simin Sadeghi.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T15:15:00+03:00",
-          "stop": "2026-12-14T15:40:00+03:00",
-          "title": "Pfeif drauf! Die Alpenmurmeltiere.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T15:40:00+03:00",
-          "stop": "2026-12-14T16:25:00+03:00",
-          "title": "Der Flug des Seeadlers.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T16:25:00+03:00",
-          "stop": "2026-12-14T17:10:00+03:00",
-          "title": "Der Flug der Störche.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T17:10:00+03:00",
-          "stop": "2026-12-14T18:00:00+03:00",
-          "title": "Geheimnisvolle Eichhörnchen.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T18:00:00+03:00",
-          "stop": "2026-12-14T18:40:00+03:00",
-          "title": "Wildschweine - Das Comeback.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T18:40:00+03:00",
-          "stop": "2026-12-14T19:30:00+03:00",
-          "title": "Der Flug der Eule.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T19:30:00+03:00",
-          "stop": "2026-12-14T20:15:00+03:00",
-          "title": "Der Prinz der Alpen.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T20:15:00+03:00",
-          "stop": "2026-12-14T21:00:00+03:00",
-          "title": "Kitz & Co - Die Kunst des Verschwindens.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T21:00:00+03:00",
-          "stop": "2026-12-14T21:18:00+03:00",
-          "title": "heute.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T21:18:00+03:00",
-          "stop": "2026-12-14T21:20:00+03:00",
-          "title": "3sat-Wetter.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T21:20:00+03:00",
-          "stop": "2026-12-14T22:00:00+03:00",
-          "title": "Das Geheimnis der Meister. S: 1 / Ep: 22.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T22:00:00+03:00",
-          "stop": "2026-12-14T22:15:00+03:00",
-          "title": "Tagesschau.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T22:15:00+03:00",
-          "stop": "2026-12-14T23:05:00+03:00",
-          "title": "Die Schweiz - Der Geschmack der Berge II - Im Einklang mit der Natur.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T23:05:00+03:00",
-          "stop": "2026-12-15T00:00:00+03:00",
-          "title": "Die Schweiz - Der Geschmack der Berge II - Im Einklang mit der Natur.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-15",
       "programs": [
         {
           "start": "2026-12-15T00:00:00+03:00",
-          "stop": "2026-12-15T00:25:00+03:00",
+          "stop": "2026-12-15T00:29:00+03:00",
           "title": "ZIB 2.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-15T00:25:00+03:00",
-          "stop": "2026-12-15T03:10:00+03:00",
+          "start": "2026-12-15T00:29:00+03:00",
+          "stop": "2026-12-15T03:12:00+03:00",
           "title": "Der Anschlag.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-15T03:10:00+03:00",
-          "stop": "2026-12-15T03:40:00+03:00",
+          "start": "2026-12-15T03:12:00+03:00",
+          "stop": "2026-12-15T03:42:00+03:00",
           "title": "Hype - die Noelgoescrazy-Story.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-15T03:40:00+03:00",
-          "stop": "2026-12-15T04:05:00+03:00",
+          "start": "2026-12-15T03:42:00+03:00",
+          "stop": "2026-12-15T04:08:00+03:00",
           "title": "10 vor 10.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-15T04:05:00+03:00",
-          "stop": "2026-12-15T05:05:00+03:00",
+          "start": "2026-12-15T04:08:00+03:00",
+          "stop": "2026-12-15T05:09:00+03:00",
           "title": "Caren Miosga - AfD regiert - wie reagiert Schwarz-Rot?",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-15T05:05:00+03:00",
-          "stop": "2026-12-15T05:55:00+03:00",
+          "start": "2026-12-15T05:09:00+03:00",
+          "stop": "2026-12-15T05:53:00+03:00",
           "title": "Wildschweine - Das Comeback.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-15T05:55:00+03:00",
-          "stop": "2026-12-15T06:40:00+03:00",
+          "start": "2026-12-15T05:53:00+03:00",
+          "stop": "2026-12-15T06:39:00+03:00",
           "title": "Der Flug der Eule.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-15T06:40:00+03:00",
+          "start": "2026-12-15T06:39:00+03:00",
           "stop": "2026-12-15T07:25:00+03:00",
           "title": "Der Prinz der Alpen.",
           "description": "L",
@@ -771,6 +549,284 @@
           "start": "2026-12-16T23:05:00+03:00",
           "stop": "2026-12-17T00:00:00+03:00",
           "title": "Das Geheimnis der Bibel - Auf der Jagd nach verschollenen Papyri.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "programs": [
+        {
+          "start": "2026-12-17T00:00:00+03:00",
+          "stop": "2026-12-17T00:25:00+03:00",
+          "title": "ZIB 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T00:25:00+03:00",
+          "stop": "2026-12-17T02:05:00+03:00",
+          "title": "Das Ende der Wahrheit.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T02:05:00+03:00",
+          "stop": "2026-12-17T02:35:00+03:00",
+          "title": "10 vor 10.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T02:35:00+03:00",
+          "stop": "2026-12-17T03:30:00+03:00",
+          "title": "STÖCKL - Mit Sky du Mont, Christa Kummer, Patricia Aulitzy und Florian Freistetter.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T03:30:00+03:00",
+          "stop": "2026-12-17T04:00:00+03:00",
+          "title": "Frauen. Forschen. Sammeln - 150 Jahre Naturhistorisches Museum.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T04:00:00+03:00",
+          "stop": "2026-12-17T04:45:00+03:00",
+          "title": "Im Reich der Wolga. S: 1 / Ep: 1.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T04:45:00+03:00",
+          "stop": "2026-12-17T05:25:00+03:00",
+          "title": "Im Reich der Wolga. S: 1 / Ep: 3.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T05:25:00+03:00",
+          "stop": "2026-12-17T06:10:00+03:00",
+          "title": "Im Reich der Wolga. S: 1 / Ep: 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T06:10:00+03:00",
+          "stop": "2026-12-17T06:55:00+03:00",
+          "title": "Ein Jahr auf Kihnu in Estland - Leben zwischen Leichtigkeit und Schwermut.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T06:55:00+03:00",
+          "stop": "2026-12-17T07:40:00+03:00",
+          "title": "Das Glück der Freiheit - Unterwegs in Litauen.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T07:40:00+03:00",
+          "stop": "2026-12-17T08:10:00+03:00",
+          "title": "Bergauf-Bergab - Das Magazin für Bergsteiger.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T08:10:00+03:00",
+          "stop": "2026-12-17T08:25:00+03:00",
+          "title": "Sendepause.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T08:25:00+03:00",
+          "stop": "2026-12-17T09:00:00+03:00",
+          "title": "Das Geheimnis der Meister. S: 1 / Ep: 17.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T09:00:00+03:00",
+          "stop": "2026-12-17T09:30:00+03:00",
+          "title": "O Tannenbaum - Die Christbäume vom Jauerling.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T09:30:00+03:00",
+          "stop": "2026-12-17T10:00:00+03:00",
+          "title": "▶️ Alpenpanorama.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T10:00:00+03:00",
+          "stop": "2026-12-17T10:05:00+03:00",
+          "title": "ZIB.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T10:05:00+03:00",
+          "stop": "2026-12-17T10:30:00+03:00",
+          "title": "▶️ Alpenpanorama.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T10:30:00+03:00",
+          "stop": "2026-12-17T10:33:00+03:00",
+          "title": "ZIB.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T10:33:00+03:00",
+          "stop": "2026-12-17T11:00:00+03:00",
+          "title": "▶️ Alpenpanorama.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T11:00:00+03:00",
+          "stop": "2026-12-17T11:05:00+03:00",
+          "title": "ZIB.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T11:05:00+03:00",
+          "stop": "2026-12-17T11:45:00+03:00",
+          "title": "Das Geheimnis der Meister. S: 1 / Ep: 17.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T11:45:00+03:00",
+          "stop": "2026-12-17T12:15:00+03:00",
+          "title": "Roadtrip durch Polen - Danzig bis Hohe Tatra mit Sarazar.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T12:15:00+03:00",
+          "stop": "2026-12-17T13:45:00+03:00",
+          "title": "Mit dem Zug durch den Norden Polens.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T13:45:00+03:00",
+          "stop": "2026-12-17T14:15:00+03:00",
+          "title": "Erlebnis Österreich - Jetzt fangen wir zum Singen an - Adventsingen in Salzburg.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T14:15:00+03:00",
+          "stop": "2026-12-17T14:45:00+03:00",
+          "title": "Servicezeit.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T14:45:00+03:00",
+          "stop": "2026-12-17T15:10:00+03:00",
+          "title": "Querbeet.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T15:10:00+03:00",
+          "stop": "2026-12-17T16:00:00+03:00",
+          "title": "Sylt im Winter - Auszeit vom Saisontrubel.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T16:00:00+03:00",
+          "stop": "2026-12-17T16:40:00+03:00",
+          "title": "Nyksund - Lebenskünstler in Nordnorwegen.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T16:40:00+03:00",
+          "stop": "2026-12-17T17:30:00+03:00",
+          "title": "Salla - Finnlands arktischer Klimaort.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T17:30:00+03:00",
+          "stop": "2026-12-17T18:10:00+03:00",
+          "title": "Wintersportparadies Ċre in Schweden.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T18:10:00+03:00",
+          "stop": "2026-12-17T18:55:00+03:00",
+          "title": "Auf Schlittschuhen durch Schweden.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T18:55:00+03:00",
+          "stop": "2026-12-17T19:40:00+03:00",
+          "title": "Geilo - das Wintersportdorf in Süd-Norwegen.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T19:40:00+03:00",
+          "stop": "2026-12-17T21:00:00+03:00",
+          "title": "Feuer, Wasser und Posaunen.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:00:00+03:00",
+          "stop": "2026-12-17T21:18:00+03:00",
+          "title": "heute.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:18:00+03:00",
+          "stop": "2026-12-17T21:20:00+03:00",
+          "title": "3sat-Wetter.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:20:00+03:00",
+          "stop": "2026-12-17T22:00:00+03:00",
+          "title": "Das Geheimnis der Meister. S: 1 / Ep: 13.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T22:00:00+03:00",
+          "stop": "2026-12-17T22:15:00+03:00",
+          "title": "Tagesschau.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T22:15:00+03:00",
+          "stop": "2026-12-17T23:45:00+03:00",
+          "title": "Der Kommissar und das Meer. S: 1 / Ep: 25.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T23:45:00+03:00",
+          "stop": "2026-12-18T00:00:00+03:00",
+          "title": "Auf Entdeckungsreise mit Karl Ploberger. S: 1 / Ep: 14.",
           "description": "L",
           "category": null
         }

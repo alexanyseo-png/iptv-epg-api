@@ -8,59 +8,664 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
+  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
   "available": true,
-  "programmeCount": 7,
+  "programmeCount": 92,
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "programs": [
         {
-          "start": "2026-12-14T01:10:00+03:00",
-          "stop": "2026-12-14T03:15:00+03:00",
-          "title": "Varnas",
+          "start": "2026-12-15T01:25:00+03:00",
+          "stop": "2026-12-15T02:25:00+03:00",
+          "title": "FTB. Tarptautinis skyrius (6)",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T03:15:00+03:00",
-          "stop": "2026-12-14T06:15:00+03:00",
-          "title": "Kopa. Antra dalis",
+          "start": "2026-12-15T02:25:00+03:00",
+          "stop": "2026-12-15T04:30:00+03:00",
+          "title": "Duok ženklą",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T06:15:00+03:00",
-          "stop": "2026-12-14T07:00:00+03:00",
+          "start": "2026-12-15T04:30:00+03:00",
+          "stop": "2026-12-15T05:20:00+03:00",
+          "title": "Šviežias kraujas (8)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T05:20:00+03:00",
+          "stop": "2026-12-15T07:00:00+03:00",
           "title": "Programos pabaiga",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T07:00:00+03:00",
-          "stop": "2026-12-14T07:30:00+03:00",
-          "title": "Kempiniukas Plačiakelnis (4)",
+          "start": "2026-12-15T07:00:00+03:00",
+          "stop": "2026-12-15T07:30:00+03:00",
+          "title": "Kempiniukas Plačiakelnis (5)",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T07:30:00+03:00",
-          "stop": "2026-12-14T08:00:00+03:00",
-          "title": "Tomo ir Džerio pasakos (9)",
+          "start": "2026-12-15T07:30:00+03:00",
+          "stop": "2026-12-15T08:00:00+03:00",
+          "title": "Tomo ir Džerio pasakos (10)",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T08:00:00+03:00",
-          "stop": "2026-12-14T08:30:00+03:00",
+          "start": "2026-12-15T08:00:00+03:00",
+          "stop": "2026-12-15T08:30:00+03:00",
           "title": "TAIP ir NE",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T08:30:00+03:00",
-          "stop": "2026-12-14T10:00:00+03:00",
-          "title": "Muzikos detektyvai",
+          "start": "2026-12-15T08:30:00+03:00",
+          "stop": "2026-12-15T09:00:00+03:00",
+          "title": "Rimti reikalai 9 (37)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:00:00+03:00",
+          "stop": "2026-12-15T10:00:00+03:00",
+          "title": "Šeškinės 20",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T10:00:00+03:00",
+          "stop": "2026-12-15T11:00:00+03:00",
+          "title": "Šviežias kraujas (9)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:00:00+03:00",
+          "stop": "2026-12-15T11:30:00+03:00",
+          "title": "Man reikia meilės 2 (61)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:30:00+03:00",
+          "stop": "2026-12-15T12:00:00+03:00",
+          "title": "Man reikia meilės 2 (62)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T12:00:00+03:00",
+          "stop": "2026-12-15T13:00:00+03:00",
+          "title": "Širdžių slėnis (48)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T13:00:00+03:00",
+          "stop": "2026-12-15T14:00:00+03:00",
+          "title": "Širdžių slėnis (49)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T14:00:00+03:00",
+          "stop": "2026-12-15T15:00:00+03:00",
+          "title": "Turtuolė varguolė (7)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T15:00:00+03:00",
+          "stop": "2026-12-15T16:00:00+03:00",
+          "title": "Meilė iš pirmo žvilgsnio (9)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T16:00:00+03:00",
+          "stop": "2026-12-15T17:00:00+03:00",
+          "title": "Nuodėmės ir rožės (33)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T17:00:00+03:00",
+          "stop": "2026-12-15T17:30:00+03:00",
+          "title": "Žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T17:30:00+03:00",
+          "stop": "2026-12-15T18:00:00+03:00",
+          "title": "TAIP ir NE",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T18:00:00+03:00",
+          "stop": "2026-12-15T18:35:00+03:00",
+          "title": "Pas Editą",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T18:35:00+03:00",
+          "stop": "2026-12-15T19:30:00+03:00",
+          "title": "Labas vakaras, Lietuva",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T19:30:00+03:00",
+          "stop": "2026-12-15T20:20:00+03:00",
+          "title": "Žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:20:00+03:00",
+          "stop": "2026-12-15T20:27:00+03:00",
+          "title": "Sportas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:27:00+03:00",
+          "stop": "2026-12-15T20:30:00+03:00",
+          "title": "Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:30:00+03:00",
+          "stop": "2026-12-15T21:00:00+03:00",
+          "title": "Rimti reikalai 9 (60)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T21:00:00+03:00",
+          "stop": "2026-12-15T22:00:00+03:00",
+          "title": "Slaptažodis",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T22:00:00+03:00",
+          "stop": "2026-12-15T22:30:00+03:00",
+          "title": "Vieno kraujo (20)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T22:30:00+03:00",
+          "stop": "2026-12-15T23:20:00+03:00",
+          "title": "Žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T23:20:00+03:00",
+          "stop": "2026-12-15T23:27:00+03:00",
+          "title": "Sportas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T23:27:00+03:00",
+          "stop": "2026-12-15T23:30:00+03:00",
+          "title": "Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T23:30:00+03:00",
+          "stop": "2026-12-16T01:35:00+03:00",
+          "title": "VAKARO SEANSAS Saulė irgi žvaigždė",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "programs": [
+        {
+          "start": "2026-12-16T01:35:00+03:00",
+          "stop": "2026-12-16T02:35:00+03:00",
+          "title": "FTB. Tarptautinis skyrius (7)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T02:35:00+03:00",
+          "stop": "2026-12-16T04:30:00+03:00",
+          "title": "Begalinė audra",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T04:30:00+03:00",
+          "stop": "2026-12-16T05:20:00+03:00",
+          "title": "Šviežias kraujas (9)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T05:20:00+03:00",
+          "stop": "2026-12-16T07:00:00+03:00",
+          "title": "Programos pabaiga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T07:00:00+03:00",
+          "stop": "2026-12-16T07:30:00+03:00",
+          "title": "Kempiniukas Plačiakelnis (6)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T07:30:00+03:00",
+          "stop": "2026-12-16T08:00:00+03:00",
+          "title": "Tomo ir Džerio pasakos (11)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T08:00:00+03:00",
+          "stop": "2026-12-16T08:30:00+03:00",
+          "title": "TAIP ir NE",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T08:30:00+03:00",
+          "stop": "2026-12-16T09:00:00+03:00",
+          "title": "Rimti reikalai 9 (38)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T09:00:00+03:00",
+          "stop": "2026-12-16T10:00:00+03:00",
+          "title": "Nuo… Iki…",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T10:00:00+03:00",
+          "stop": "2026-12-16T11:00:00+03:00",
+          "title": "Šviežias kraujas (10)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T11:00:00+03:00",
+          "stop": "2026-12-16T11:30:00+03:00",
+          "title": "Man reikia meilės 2 (63)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T11:30:00+03:00",
+          "stop": "2026-12-16T12:00:00+03:00",
+          "title": "Man reikia meilės 2 (64)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T12:00:00+03:00",
+          "stop": "2026-12-16T13:00:00+03:00",
+          "title": "Širdžių slėnis (50)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T13:00:00+03:00",
+          "stop": "2026-12-16T14:00:00+03:00",
+          "title": "Širdžių slėnis (51)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T14:00:00+03:00",
+          "stop": "2026-12-16T15:00:00+03:00",
+          "title": "Turtuolė varguolė (8)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T15:00:00+03:00",
+          "stop": "2026-12-16T16:00:00+03:00",
+          "title": "Meilė iš pirmo žvilgsnio (10)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T16:00:00+03:00",
+          "stop": "2026-12-16T17:00:00+03:00",
+          "title": "Nuodėmės ir rožės (34)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T17:00:00+03:00",
+          "stop": "2026-12-16T17:30:00+03:00",
+          "title": "Žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T17:30:00+03:00",
+          "stop": "2026-12-16T18:00:00+03:00",
+          "title": "TAIP ir NE",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T18:00:00+03:00",
+          "stop": "2026-12-16T18:35:00+03:00",
+          "title": "Pas Editą",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T18:35:00+03:00",
+          "stop": "2026-12-16T19:30:00+03:00",
+          "title": "Labas vakaras, Lietuva",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T19:30:00+03:00",
+          "stop": "2026-12-16T20:20:00+03:00",
+          "title": "Žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T20:20:00+03:00",
+          "stop": "2026-12-16T20:27:00+03:00",
+          "title": "Sportas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T20:27:00+03:00",
+          "stop": "2026-12-16T20:30:00+03:00",
+          "title": "Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T20:30:00+03:00",
+          "stop": "2026-12-16T21:00:00+03:00",
+          "title": "Rimti reikalai 9 (61)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T21:00:00+03:00",
+          "stop": "2026-12-16T22:00:00+03:00",
+          "title": "Šeškinės 20",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T22:00:00+03:00",
+          "stop": "2026-12-16T22:30:00+03:00",
+          "title": "Vieno kraujo (21)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T22:30:00+03:00",
+          "stop": "2026-12-16T23:20:00+03:00",
+          "title": "Žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T23:20:00+03:00",
+          "stop": "2026-12-16T23:27:00+03:00",
+          "title": "Sportas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T23:27:00+03:00",
+          "stop": "2026-12-16T23:30:00+03:00",
+          "title": "Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T23:30:00+03:00",
+          "stop": "2026-12-17T02:25:00+03:00",
+          "title": "VAKARO SEANSAS Matrica. Prisikėlimas",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "programs": [
+        {
+          "start": "2026-12-17T02:25:00+03:00",
+          "stop": "2026-12-17T04:25:00+03:00",
+          "title": "Saulė irgi žvaigždė",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T04:25:00+03:00",
+          "stop": "2026-12-17T05:15:00+03:00",
+          "title": "Šviežias kraujas (10)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T05:15:00+03:00",
+          "stop": "2026-12-17T07:00:00+03:00",
+          "title": "Programos pabaiga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T07:00:00+03:00",
+          "stop": "2026-12-17T07:30:00+03:00",
+          "title": "Kempiniukas Plačiakelnis (7)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T07:30:00+03:00",
+          "stop": "2026-12-17T08:00:00+03:00",
+          "title": "Tomo ir Džerio pasakos (12)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T08:00:00+03:00",
+          "stop": "2026-12-17T08:30:00+03:00",
+          "title": "TAIP ir NE",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T08:30:00+03:00",
+          "stop": "2026-12-17T09:00:00+03:00",
+          "title": "Rimti reikalai 9 (39)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T09:00:00+03:00",
+          "stop": "2026-12-17T10:00:00+03:00",
+          "title": "Bus Visko",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T10:00:00+03:00",
+          "stop": "2026-12-17T11:00:00+03:00",
+          "title": "Šviežias kraujas (11)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T11:00:00+03:00",
+          "stop": "2026-12-17T11:30:00+03:00",
+          "title": "Man reikia meilės 2 (65)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T11:30:00+03:00",
+          "stop": "2026-12-17T12:00:00+03:00",
+          "title": "Man reikia meilės 2 (66)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T12:00:00+03:00",
+          "stop": "2026-12-17T13:00:00+03:00",
+          "title": "Širdžių slėnis (52)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T13:00:00+03:00",
+          "stop": "2026-12-17T14:00:00+03:00",
+          "title": "Širdžių slėnis (53)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T14:00:00+03:00",
+          "stop": "2026-12-17T15:00:00+03:00",
+          "title": "Turtuolė varguolė (9)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T15:00:00+03:00",
+          "stop": "2026-12-17T16:00:00+03:00",
+          "title": "Meilė iš pirmo žvilgsnio (11)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T16:00:00+03:00",
+          "stop": "2026-12-17T17:00:00+03:00",
+          "title": "Nuodėmės ir rožės (35)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T17:00:00+03:00",
+          "stop": "2026-12-17T17:30:00+03:00",
+          "title": "Žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T17:30:00+03:00",
+          "stop": "2026-12-17T18:00:00+03:00",
+          "title": "TAIP ir NE",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T18:00:00+03:00",
+          "stop": "2026-12-17T18:35:00+03:00",
+          "title": "Pas Editą",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T18:35:00+03:00",
+          "stop": "2026-12-17T19:30:00+03:00",
+          "title": "Labas vakaras, Lietuva",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T19:30:00+03:00",
+          "stop": "2026-12-17T20:20:00+03:00",
+          "title": "Žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T20:20:00+03:00",
+          "stop": "2026-12-17T20:27:00+03:00",
+          "title": "Sportas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T20:27:00+03:00",
+          "stop": "2026-12-17T20:30:00+03:00",
+          "title": "Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T20:30:00+03:00",
+          "stop": "2026-12-17T21:00:00+03:00",
+          "title": "Rimti reikalai 9 (62)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:00:00+03:00",
+          "stop": "2026-12-17T22:00:00+03:00",
+          "title": "Už ar prieš?",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T22:00:00+03:00",
+          "stop": "2026-12-17T22:30:00+03:00",
+          "title": "Vieno kraujo (22)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T22:30:00+03:00",
+          "stop": "2026-12-17T23:20:00+03:00",
+          "title": "Žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T23:20:00+03:00",
+          "stop": "2026-12-17T23:27:00+03:00",
+          "title": "Sportas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T23:27:00+03:00",
+          "stop": "2026-12-17T23:30:00+03:00",
+          "title": "Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T23:30:00+03:00",
+          "stop": "2026-12-18T01:35:00+03:00",
+          "title": "VAKARO SEANSAS. PREMJERA Gyventi",
           "description": "L",
           "category": null
         }

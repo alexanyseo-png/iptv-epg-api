@@ -8,52 +8,440 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
+  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
   "available": true,
-  "programmeCount": 6,
+  "programmeCount": 60,
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "programs": [
         {
-          "start": "2026-12-14T00:50:00+03:00",
-          "stop": "2026-12-14T01:00:00+03:00",
-          "title": "NHL News",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T01:00:00+03:00",
-          "stop": "2026-12-14T01:05:00+03:00",
+          "start": "2026-12-15T01:00:00+03:00",
+          "stop": "2026-12-15T01:05:00+03:00",
           "title": "Sportovní noviny",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T01:05:00+03:00",
-          "stop": "2026-12-14T02:05:00+03:00",
-          "title": "King's Resort Events (49)",
+          "start": "2026-12-15T01:05:00+03:00",
+          "stop": "2026-12-15T01:20:00+03:00",
+          "title": "NHL News",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T02:05:00+03:00",
-          "stop": "2026-12-14T05:00:00+03:00",
+          "start": "2026-12-15T01:20:00+03:00",
+          "stop": "2026-12-15T03:05:00+03:00",
           "title": "New York Rangers – Columbus Blue Jackets",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T05:00:00+03:00",
-          "stop": "2026-12-14T06:45:00+03:00",
-          "title": "Toronto Maple Leafs – Vegas Golden Knights",
+          "start": "2026-12-15T03:05:00+03:00",
+          "stop": "2026-12-15T03:35:00+03:00",
+          "title": "FIA Karting World Championship",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T06:45:00+03:00",
-          "stop": "2026-12-14T09:00:00+03:00",
+          "start": "2026-12-15T03:35:00+03:00",
+          "stop": "2026-12-15T06:15:00+03:00",
+          "title": "Montreal Canadiens – Edmonton Oilers",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T06:15:00+03:00",
+          "stop": "2026-12-15T09:00:00+03:00",
           "title": "Minnesota Wild – Winnipeg Jets",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:00:00+03:00",
+          "stop": "2026-12-15T09:05:00+03:00",
+          "title": "Sportovní noviny",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:05:00+03:00",
+          "stop": "2026-12-15T10:45:00+03:00",
+          "title": "Stade Rennes – AS Monaco",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T10:45:00+03:00",
+          "stop": "2026-12-15T11:15:00+03:00",
+          "title": "FIA Karting World Championship",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:15:00+03:00",
+          "stop": "2026-12-15T13:00:00+03:00",
+          "title": "Montreal Canadiens – Edmonton Oilers",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T13:00:00+03:00",
+          "stop": "2026-12-15T15:00:00+03:00",
+          "title": "Ottawa Senators – Buffalo Sabres",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T15:00:00+03:00",
+          "stop": "2026-12-15T15:05:00+03:00",
+          "title": "Polední Sportovní noviny",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T15:05:00+03:00",
+          "stop": "2026-12-15T16:45:00+03:00",
+          "title": "HSG Wetzlar – SG Flensburg-Handewitt",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T16:45:00+03:00",
+          "stop": "2026-12-15T17:15:00+03:00",
+          "title": "FIA Karting World Championship",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T17:15:00+03:00",
+          "stop": "2026-12-15T17:45:00+03:00",
+          "title": "GKA Freestyle Kite World Cup",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T17:45:00+03:00",
+          "stop": "2026-12-15T18:00:00+03:00",
+          "title": "České taekwondo ITF (4)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T18:00:00+03:00",
+          "stop": "2026-12-15T20:00:00+03:00",
+          "title": "New York Rangers – Columbus Blue Jackets",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:00:00+03:00",
+          "stop": "2026-12-15T20:25:00+03:00",
+          "title": "NHL News",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:25:00+03:00",
+          "stop": "2026-12-15T22:25:00+03:00",
+          "title": "Salon Vilpas – AEK BC",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T22:25:00+03:00",
+          "stop": "2026-12-15T22:55:00+03:00",
+          "title": "Queen & King of the Court",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T22:55:00+03:00",
+          "stop": "2026-12-16T01:00:00+03:00",
+          "title": "Manchester City – Bradford City",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "programs": [
+        {
+          "start": "2026-12-16T01:00:00+03:00",
+          "stop": "2026-12-16T01:05:00+03:00",
+          "title": "Sportovní noviny",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T01:05:00+03:00",
+          "stop": "2026-12-16T01:20:00+03:00",
+          "title": "NHL News",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T01:20:00+03:00",
+          "stop": "2026-12-16T03:05:00+03:00",
+          "title": "Montreal Canadiens – Edmonton Oilers",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T03:05:00+03:00",
+          "stop": "2026-12-16T05:45:00+03:00",
+          "title": "Buffalo Sabres – Calgary Flames",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T05:45:00+03:00",
+          "stop": "2026-12-16T09:00:00+03:00",
+          "title": "Levhartice Chomutov – DSK Basketball Brandýs",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T09:00:00+03:00",
+          "stop": "2026-12-16T09:05:00+03:00",
+          "title": "Sportovní noviny",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T09:05:00+03:00",
+          "stop": "2026-12-16T10:45:00+03:00",
+          "title": "Manchester City – Bradford City",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T10:45:00+03:00",
+          "stop": "2026-12-16T11:15:00+03:00",
+          "title": "Epic Series – SPAR Swiss Epis",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T11:15:00+03:00",
+          "stop": "2026-12-16T13:00:00+03:00",
+          "title": "Buffalo Sabres – Calgary Flames",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T13:00:00+03:00",
+          "stop": "2026-12-16T15:00:00+03:00",
+          "title": "Utah Mammoth – New York Islanders",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T15:00:00+03:00",
+          "stop": "2026-12-16T15:05:00+03:00",
+          "title": "Polední Sportovní noviny",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T15:05:00+03:00",
+          "stop": "2026-12-16T17:00:00+03:00",
+          "title": "Salon Vilpas – AEK BC",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T17:00:00+03:00",
+          "stop": "2026-12-16T17:30:00+03:00",
+          "title": "Queen & King of the Court",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T17:30:00+03:00",
+          "stop": "2026-12-16T19:30:00+03:00",
+          "title": "Ottawa Senators – Buffalo Sabres",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T19:30:00+03:00",
+          "stop": "2026-12-16T19:55:00+03:00",
+          "title": "NHL News",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T19:55:00+03:00",
+          "stop": "2026-12-16T22:15:00+03:00",
+          "title": "BK KVIS Pardubice – BC Juventus Utena",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T22:15:00+03:00",
+          "stop": "2026-12-16T22:55:00+03:00",
+          "title": "Studio Carabao cup",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T22:55:00+03:00",
+          "stop": "2026-12-17T01:30:00+03:00",
+          "title": "Liverpool FC – AFC Bournemouth",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "programs": [
+        {
+          "start": "2026-12-17T01:30:00+03:00",
+          "stop": "2026-12-17T01:35:00+03:00",
+          "title": "Sportovní noviny",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T01:35:00+03:00",
+          "stop": "2026-12-17T01:50:00+03:00",
+          "title": "NHL News",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T01:50:00+03:00",
+          "stop": "2026-12-17T03:35:00+03:00",
+          "title": "Buffalo Sabres – Calgary Flames",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T03:35:00+03:00",
+          "stop": "2026-12-17T06:15:00+03:00",
+          "title": "Philadelphia Flyers – New York Rangers",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T06:15:00+03:00",
+          "stop": "2026-12-17T09:00:00+03:00",
+          "title": "Manchester City – Bradford City",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T09:00:00+03:00",
+          "stop": "2026-12-17T09:05:00+03:00",
+          "title": "Sportovní noviny",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T09:05:00+03:00",
+          "stop": "2026-12-17T10:45:00+03:00",
+          "title": "Liverpool FC – AFC Bournemouth",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T10:45:00+03:00",
+          "stop": "2026-12-17T11:15:00+03:00",
+          "title": "Hockey Tour – HC Olomouc",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T11:15:00+03:00",
+          "stop": "2026-12-17T13:00:00+03:00",
+          "title": "Philadelphia Flyers – New York Rangers",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T13:00:00+03:00",
+          "stop": "2026-12-17T15:00:00+03:00",
+          "title": "Colorado Avalanche – New York Islanders",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T15:00:00+03:00",
+          "stop": "2026-12-17T15:05:00+03:00",
+          "title": "Polední Sportovní noviny",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T15:05:00+03:00",
+          "stop": "2026-12-17T17:00:00+03:00",
+          "title": "BK KVIS Pardubice – BC Juventus Utena",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T17:00:00+03:00",
+          "stop": "2026-12-17T18:45:00+03:00",
+          "title": "Levhartice Chomutov – DSK Basketball Brandýs",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T18:45:00+03:00",
+          "stop": "2026-12-17T19:00:00+03:00",
+          "title": "České taekwondo ITF (4)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T19:00:00+03:00",
+          "stop": "2026-12-17T20:45:00+03:00",
+          "title": "Buffalo Sabres – Calgary Flames",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T20:45:00+03:00",
+          "stop": "2026-12-17T21:00:00+03:00",
+          "title": "NHL News",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:00:00+03:00",
+          "stop": "2026-12-17T21:05:00+03:00",
+          "title": "Odpolední Sportovní noviny",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:05:00+03:00",
+          "stop": "2026-12-17T21:25:00+03:00",
+          "title": "Run Aréna (12)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:25:00+03:00",
+          "stop": "2026-12-17T21:55:00+03:00",
+          "title": "SpadePoker Show 2026 (46)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:55:00+03:00",
+          "stop": "2026-12-17T22:55:00+03:00",
+          "title": "King's Resort Events (50)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T22:55:00+03:00",
+          "stop": "2026-12-18T01:00:00+03:00",
+          "title": "Fleetwood Town – Everton FC",
           "description": "L",
           "category": null
         }

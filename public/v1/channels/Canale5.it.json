@@ -8,52 +8,274 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
+  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
   "available": true,
-  "programmeCount": 6,
+  "programmeCount": 37,
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "programs": [
         {
-          "start": "2026-12-14T00:41:00+03:00",
-          "stop": "2026-12-14T01:36:00+03:00",
-          "title": "Racconto di una notte.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T01:36:00+03:00",
-          "stop": "2026-12-14T02:21:00+03:00",
-          "title": "Racconto di una notte.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T02:21:00+03:00",
-          "stop": "2026-12-14T03:04:00+03:00",
+          "start": "2026-12-15T01:57:00+03:00",
+          "stop": "2026-12-15T02:41:00+03:00",
           "title": "TG5.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T03:04:00+03:00",
-          "stop": "2026-12-14T04:59:00+03:00",
-          "title": "Film.",
+          "start": "2026-12-15T02:41:00+03:00",
+          "stop": "2026-12-15T03:47:00+03:00",
+          "title": "Ok, il prezzo è giusto!",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T04:59:00+03:00",
-          "stop": "2026-12-14T06:33:00+03:00",
-          "title": "Dov'è mia figlia?",
+          "start": "2026-12-15T03:47:00+03:00",
+          "stop": "2026-12-15T06:27:00+03:00",
+          "title": "Uomini e donne.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T06:33:00+03:00",
-          "stop": "2026-12-14T07:33:00+03:00",
-          "title": "R.I.S. Roma Delitti imperfetti.",
+          "start": "2026-12-15T06:27:00+03:00",
+          "stop": "2026-12-15T07:08:00+03:00",
+          "title": "All American. S.5,Ep.14 \"Spazi vuoti\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T07:08:00+03:00",
+          "stop": "2026-12-15T08:00:00+03:00",
+          "title": "Squadra antimafia. \"La morte di Lara\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:00:00+03:00",
+          "stop": "2026-12-15T08:15:00+03:00",
+          "title": "Prima Pagina TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:15:00+03:00",
+          "stop": "2026-12-15T08:30:00+03:00",
+          "title": "Prima Pagina TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:30:00+03:00",
+          "stop": "2026-12-15T08:45:00+03:00",
+          "title": "Prima Pagina TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:45:00+03:00",
+          "stop": "2026-12-15T09:00:00+03:00",
+          "title": "Prima Pagina TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:00:00+03:00",
+          "stop": "2026-12-15T09:15:00+03:00",
+          "title": "Prima Pagina TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:15:00+03:00",
+          "stop": "2026-12-15T09:30:00+03:00",
+          "title": "Prima Pagina TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:30:00+03:00",
+          "stop": "2026-12-15T09:45:00+03:00",
+          "title": "Prima Pagina TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:45:00+03:00",
+          "stop": "2026-12-15T09:53:00+03:00",
+          "title": "Prima Pagina TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:53:00+03:00",
+          "stop": "2026-12-15T09:58:00+03:00",
+          "title": "Traffico.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:58:00+03:00",
+          "stop": "2026-12-15T10:42:00+03:00",
+          "title": "TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T10:42:00+03:00",
+          "stop": "2026-12-15T12:52:00+03:00",
+          "title": "Mattino Cinque.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T12:52:00+03:00",
+          "stop": "2026-12-15T12:59:00+03:00",
+          "title": "Tg5 ore 10.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T12:59:00+03:00",
+          "stop": "2026-12-15T14:58:00+03:00",
+          "title": "Forum.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T14:58:00+03:00",
+          "stop": "2026-12-15T15:43:00+03:00",
+          "title": "TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T15:43:00+03:00",
+          "stop": "2026-12-15T16:01:00+03:00",
+          "title": "Beautiful. Ep.179 \"Folge 179\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T16:01:00+03:00",
+          "stop": "2026-12-15T16:18:00+03:00",
+          "title": "Beautiful. Ep.180.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T16:18:00+03:00",
+          "stop": "2026-12-15T16:45:00+03:00",
+          "title": "Forbidden Fruit: Yasak Elma.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T16:45:00+03:00",
+          "stop": "2026-12-15T18:03:00+03:00",
+          "title": "Uomini e donne.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T18:03:00+03:00",
+          "stop": "2026-12-15T18:25:00+03:00",
+          "title": "Tutto per la mia famiglia. S.2,Ep.123 \"*** Titel der Episode noch nicht bekannt ***\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T18:25:00+03:00",
+          "stop": "2026-12-15T18:55:00+03:00",
+          "title": "Amici di Maria.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T18:55:00+03:00",
+          "stop": "2026-12-15T20:43:00+03:00",
+          "title": "Dentro la notizia.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:43:00+03:00",
+          "stop": "2026-12-15T21:54:00+03:00",
+          "title": "Ok, il prezzo è giusto!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T21:54:00+03:00",
+          "stop": "2026-12-15T22:00:00+03:00",
+          "title": "Prima Pagina TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T22:00:00+03:00",
+          "stop": "2026-12-15T22:36:00+03:00",
+          "title": "TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T22:36:00+03:00",
+          "stop": "2026-12-15T23:20:00+03:00",
+          "title": "La ruota della fortuna.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T23:20:00+03:00",
+          "stop": "2026-12-16T02:21:00+03:00",
+          "title": "Eros Ramazzotti: Una storia importante.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "programs": [
+        {
+          "start": "2026-12-16T02:21:00+03:00",
+          "stop": "2026-12-16T02:54:00+03:00",
+          "title": "X-Style.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T02:54:00+03:00",
+          "stop": "2026-12-16T03:31:00+03:00",
+          "title": "TG5.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T03:31:00+03:00",
+          "stop": "2026-12-16T04:29:00+03:00",
+          "title": "Ok, il prezzo è giusto!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T04:29:00+03:00",
+          "stop": "2026-12-16T05:35:00+03:00",
+          "title": "Uomini e donne.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T05:35:00+03:00",
+          "stop": "2026-12-16T06:15:00+03:00",
+          "title": "All American. S.5,Ep.14 \"Spazi vuoti\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T06:15:00+03:00",
+          "stop": "2026-12-16T07:15:00+03:00",
+          "title": "Squadra antimafia. S.7,Ep.5/10 \"L'identità del Broker\".",
           "description": "L",
           "category": null
         }

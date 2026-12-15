@@ -8,66 +8,377 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
+  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
   "available": true,
-  "programmeCount": 8,
+  "programmeCount": 51,
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "programs": [
         {
-          "start": "2026-12-14T00:00:00+03:00",
-          "stop": "2026-12-14T00:30:00+03:00",
-          "title": "Match HL 2026/27: WK15: LIV vs LEE",
+          "start": "2026-12-15T01:00:00+03:00",
+          "stop": "2026-12-15T01:10:00+03:00",
+          "title": "Ben & Son Bola Tepuk",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T00:30:00+03:00",
-          "stop": "2026-12-14T01:00:00+03:00",
-          "title": "Newcastle United 3-0 Liverpool 1993/94",
+          "start": "2026-12-15T01:10:00+03:00",
+          "stop": "2026-12-15T03:20:00+03:00",
+          "title": "PL: Ipswich vs Newcastle",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T01:00:00+03:00",
-          "stop": "2026-12-14T01:30:00+03:00",
-          "title": "Match HL 2026/27: WK15: IPS vs NEW",
+          "start": "2026-12-15T03:20:00+03:00",
+          "stop": "2026-12-15T06:20:00+03:00",
+          "title": "PL: Man City vs Chelsea",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T01:30:00+03:00",
-          "stop": "2026-12-14T02:00:00+03:00",
-          "title": "Match HL 2026/27: WK15: FUL vs BRE",
+          "start": "2026-12-15T06:20:00+03:00",
+          "stop": "2026-12-15T08:30:00+03:00",
+          "title": "PL: Hull vs Tottenham",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T02:00:00+03:00",
-          "stop": "2026-12-14T04:10:00+03:00",
-          "title": "(D) PL: Brighton vs Everton",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T04:10:00+03:00",
-          "stop": "2026-12-14T07:10:00+03:00",
-          "title": "PL: Arsenal vs Bournemouth",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T07:10:00+03:00",
-          "stop": "2026-12-14T08:10:00+03:00",
+          "start": "2026-12-15T08:30:00+03:00",
+          "stop": "2026-12-15T09:30:00+03:00",
           "title": "The Weekend Wrap 2026/27 – Week 14",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T08:10:00+03:00",
-          "stop": "2026-12-14T10:20:00+03:00",
+          "start": "2026-12-15T09:30:00+03:00",
+          "stop": "2026-12-15T10:00:00+03:00",
+          "title": "Match HL 2026/27: WK15: SUN vs NFO",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T10:00:00+03:00",
+          "stop": "2026-12-15T12:10:00+03:00",
+          "title": "PL: Brighton vs Everton",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T12:10:00+03:00",
+          "stop": "2026-12-15T14:40:00+03:00",
+          "title": "Legends Football Match – Game4Hope 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T14:40:00+03:00",
+          "stop": "2026-12-15T15:10:00+03:00",
+          "title": "Match HL 2026/27: WK15: HUL vs TOT",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T15:10:00+03:00",
+          "stop": "2026-12-15T15:40:00+03:00",
+          "title": "PL Extra Time",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T15:40:00+03:00",
+          "stop": "2026-12-15T16:40:00+03:00",
+          "title": "PL Review 2026/27: Week 15",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T16:40:00+03:00",
+          "stop": "2026-12-15T17:10:00+03:00",
+          "title": "Netbusters 2026/27. 15 с.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T17:10:00+03:00",
+          "stop": "2026-12-15T20:10:00+03:00",
+          "title": "PL: Arsenal vs Bournemouth",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:10:00+03:00",
+          "stop": "2026-12-15T22:20:00+03:00",
+          "title": "PL: Coventry vs Aston Villa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T22:20:00+03:00",
+          "stop": "2026-12-15T22:50:00+03:00",
+          "title": "PL Extra Time",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T22:50:00+03:00",
+          "stop": "2026-12-15T23:50:00+03:00",
+          "title": "PL Review 2026/27: Week 15",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T23:50:00+03:00",
+          "stop": "2026-12-16T00:20:00+03:00",
+          "title": "Netbusters 2026/27. 15 с.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "programs": [
+        {
+          "start": "2026-12-16T00:20:00+03:00",
+          "stop": "2026-12-16T00:50:00+03:00",
+          "title": "Match HL 2026/27: WK15: COV vs AVL",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T00:50:00+03:00",
+          "stop": "2026-12-16T01:20:00+03:00",
+          "title": "Match HL 2026/27: WK15: CRY vs MUN",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T01:20:00+03:00",
+          "stop": "2026-12-16T03:30:00+03:00",
+          "title": "PL: Fulham vs Brentford",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T03:30:00+03:00",
+          "stop": "2026-12-16T05:40:00+03:00",
+          "title": "PL: Brighton vs Everton",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T05:40:00+03:00",
+          "stop": "2026-12-16T07:50:00+03:00",
+          "title": "PL: Coventry vs Aston Villa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T07:50:00+03:00",
+          "stop": "2026-12-16T10:00:00+03:00",
+          "title": "PL: Sunderland vs Nottm Forest",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T10:00:00+03:00",
+          "stop": "2026-12-16T12:10:00+03:00",
+          "title": "PL: Hull vs Tottenham",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T12:10:00+03:00",
+          "stop": "2026-12-16T14:50:00+03:00",
+          "title": "Legends Football Match: Game4Ricky",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T14:50:00+03:00",
+          "stop": "2026-12-16T15:20:00+03:00",
+          "title": "The Final Word",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T15:20:00+03:00",
+          "stop": "2026-12-16T16:20:00+03:00",
+          "title": "Generation XG 2026/27. 14 с.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T16:20:00+03:00",
+          "stop": "2026-12-16T17:20:00+03:00",
+          "title": "PL Review 2026/27: Week 15",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T17:20:00+03:00",
+          "stop": "2026-12-16T17:50:00+03:00",
+          "title": "Netbusters 2026/27. 15 с.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T17:50:00+03:00",
+          "stop": "2026-12-16T20:00:00+03:00",
+          "title": "PL: Liverpool vs Leeds",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T20:00:00+03:00",
+          "stop": "2026-12-16T23:00:00+03:00",
+          "title": "PL: Man City vs Chelsea",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T23:00:00+03:00",
+          "stop": "2026-12-16T23:30:00+03:00",
+          "title": "The Final Word",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T23:30:00+03:00",
+          "stop": "2026-12-17T00:30:00+03:00",
+          "title": "Generation XG 2026/27. 14 с.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "programs": [
+        {
+          "start": "2026-12-17T00:30:00+03:00",
+          "stop": "2026-12-17T01:00:00+03:00",
+          "title": "Match HL 2026/27: WK15: HUL vs TOT",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T01:00:00+03:00",
+          "stop": "2026-12-17T03:10:00+03:00",
+          "title": "PL: Sunderland vs Nottm Forest",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T03:10:00+03:00",
+          "stop": "2026-12-17T05:20:00+03:00",
+          "title": "PL: Hull vs Tottenham",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T05:20:00+03:00",
+          "stop": "2026-12-17T06:20:00+03:00",
+          "title": "The Weekend Wrap 2026/27 – Week 14",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T06:20:00+03:00",
+          "stop": "2026-12-17T08:30:00+03:00",
+          "title": "PL: Ipswich vs Newcastle",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T08:30:00+03:00",
+          "stop": "2026-12-17T09:30:00+03:00",
+          "title": "Generation XG 2026/27. 14 с.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T09:30:00+03:00",
+          "stop": "2026-12-17T10:00:00+03:00",
+          "title": "PL Extra Time",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T10:00:00+03:00",
+          "stop": "2026-12-17T10:30:00+03:00",
+          "title": "PL Rewind: Martin Keown: My Arsenal Years",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T10:30:00+03:00",
+          "stop": "2026-12-17T13:20:00+03:00",
+          "title": "PL: Arsenal vs Bournemouth",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T13:20:00+03:00",
+          "stop": "2026-12-17T15:30:00+03:00",
+          "title": "PL: Coventry vs Aston Villa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T15:30:00+03:00",
+          "stop": "2026-12-17T16:00:00+03:00",
+          "title": "APL Stories: Premier League Hall Of Fame",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T16:00:00+03:00",
+          "stop": "2026-12-17T17:00:00+03:00",
+          "title": "PL Moments: Emmanuel Petit",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T17:00:00+03:00",
+          "stop": "2026-12-17T19:10:00+03:00",
           "title": "PL: Crystal Palace vs Man Utd",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T19:10:00+03:00",
+          "stop": "2026-12-17T19:40:00+03:00",
+          "title": "PL Rewind: Theo Walcott: My Premier League Years",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T19:40:00+03:00",
+          "stop": "2026-12-17T20:10:00+03:00",
+          "title": "PL Rewind: Kasper Schmeichel: My Premier League Years",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T20:10:00+03:00",
+          "stop": "2026-12-17T20:40:00+03:00",
+          "title": "APL Stories: Premier League Hall Of Fame",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T20:40:00+03:00",
+          "stop": "2026-12-17T22:50:00+03:00",
+          "title": "PL: Brighton vs Everton",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T22:50:00+03:00",
+          "stop": "2026-12-18T01:00:00+03:00",
+          "title": "PL: Fulham vs Brentford",
           "description": "L",
           "category": null
         }

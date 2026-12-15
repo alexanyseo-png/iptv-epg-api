@@ -8,162 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
+  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
   "available": true,
-  "programmeCount": 74,
+  "programmeCount": 84,
   "days": [
-    {
-      "date": "2026-12-14",
-      "programs": [
-        {
-          "start": "2026-12-14T07:00:00+03:00",
-          "stop": "2026-12-14T07:30:00+03:00",
-          "title": "Adventskreuzfahrt - Ahoi auf dem Rhein.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T07:30:00+03:00",
-          "stop": "2026-12-14T11:00:00+03:00",
-          "title": "ARD-Morgenmagazin.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T11:00:00+03:00",
-          "stop": "2026-12-14T11:05:00+03:00",
-          "title": "Tagesschau.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T11:05:00+03:00",
-          "stop": "2026-12-14T12:30:00+03:00",
-          "title": "Volle Kanne - Service täglich.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T12:30:00+03:00",
-          "stop": "2026-12-14T13:15:00+03:00",
-          "title": "Notruf Hafenkante. S: 14 / Ep: 7.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T13:15:00+03:00",
-          "stop": "2026-12-14T14:00:00+03:00",
-          "title": "SOKO Wismar. S: 9 / Ep: 8.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T14:00:00+03:00",
-          "stop": "2026-12-14T16:00:00+03:00",
-          "title": "ZDF-Mittagsmagazin - mit ZDFheute.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T16:00:00+03:00",
-          "stop": "2026-12-14T16:15:00+03:00",
-          "title": "heute - in Deutschland.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T16:15:00+03:00",
-          "stop": "2026-12-14T17:00:00+03:00",
-          "title": "Die Küchenschlacht - Nelson Müller sucht den Spitzenkoch.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T17:00:00+03:00",
-          "stop": "2026-12-14T17:05:00+03:00",
-          "title": "ZDFheute.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T17:05:00+03:00",
-          "stop": "2026-12-14T18:00:00+03:00",
-          "title": "Bares für Rares - Die Trödel-Show mit Horst Lichter.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T18:00:00+03:00",
-          "stop": "2026-12-14T18:10:00+03:00",
-          "title": "heute - in Europa.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T18:10:00+03:00",
-          "stop": "2026-12-14T19:00:00+03:00",
-          "title": "Die Rosenheim-Cops. S: 14 / Ep: 4.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T19:00:00+03:00",
-          "stop": "2026-12-14T19:10:00+03:00",
-          "title": "heute.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T19:10:00+03:00",
-          "stop": "2026-12-14T20:00:00+03:00",
-          "title": "hallo deutschland.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T20:00:00+03:00",
-          "stop": "2026-12-14T21:00:00+03:00",
-          "title": "SOKO Potsdam. S: 1 / Ep: 6.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T21:00:00+03:00",
-          "stop": "2026-12-14T21:20:00+03:00",
-          "title": "heute.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T21:20:00+03:00",
-          "stop": "2026-12-14T21:25:00+03:00",
-          "title": "Wetter.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T21:25:00+03:00",
-          "stop": "2026-12-14T22:15:00+03:00",
-          "title": "WISO.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T22:15:00+03:00",
-          "stop": "2026-12-14T23:45:00+03:00",
-          "title": "SOKO Potsdam. S: 9 / Ep: 1.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-14T23:45:00+03:00",
-          "stop": "2026-12-15T00:15:00+03:00",
-          "title": "heute journal - Wetter.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-15",
       "programs": [
@@ -338,7 +186,7 @@
         {
           "start": "2026-12-15T22:15:00+03:00",
           "stop": "2026-12-16T00:15:00+03:00",
-          "title": "▶️ Handball-EM der Frauen Kroatien - Deutschland Hauptrunde, 3. Spieltag - Hauptrunde, 3. Spieltag: Kroatien - Deutschland.",
+          "title": "▶️ Handball-EM der Frauen - Kroatien - Deutschland.",
           "description": "L",
           "category": null
         }
@@ -350,7 +198,7 @@
         {
           "start": "2026-12-16T00:15:00+03:00",
           "stop": "2026-12-16T01:00:00+03:00",
-          "title": "▶️ Die Anstalt - Politsatire mit Max Uthoff, Maike Kühl und Claus von Wagner.",
+          "title": "▶️ Die Anstalt.",
           "description": "L",
           "category": null
         },
@@ -518,7 +366,7 @@
         {
           "start": "2026-12-16T19:40:00+03:00",
           "stop": "2026-12-16T21:45:00+03:00",
-          "title": "▶️ Handball-EM der Frauen Niederlande - Deutschland Hauptrunde, 4. Spieltag - Hauptrunde, 4. Spieltag: Niederlande - Deutschland.",
+          "title": "▶️ Handball-EM der Frauen - Niederlande - Deutschland.",
           "description": "L",
           "category": null
         },
@@ -539,6 +387,228 @@
         {
           "start": "2026-12-16T23:45:00+03:00",
           "stop": "2026-12-17T00:15:00+03:00",
+          "title": "heute journal - mit Gebärdensprache.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "programs": [
+        {
+          "start": "2026-12-17T00:15:00+03:00",
+          "stop": "2026-12-17T00:45:00+03:00",
+          "title": "auslandsjournal - ZDF-Korrespondenten berichten aus aller Welt.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T00:45:00+03:00",
+          "stop": "2026-12-17T01:15:00+03:00",
+          "title": "Die Spur. S: 5 / Ep: 29.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T01:15:00+03:00",
+          "stop": "2026-12-17T02:30:00+03:00",
+          "title": "Markus Lanz.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T02:30:00+03:00",
+          "stop": "2026-12-17T02:45:00+03:00",
+          "title": "heute journal update.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T02:45:00+03:00",
+          "stop": "2026-12-17T03:30:00+03:00",
+          "title": "The True Story of Robbie Williams. S: 1 / Ep: 36.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T03:30:00+03:00",
+          "stop": "2026-12-17T04:15:00+03:00",
+          "title": "The True Story of Beyoncé. S: 1 / Ep: 28.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T04:15:00+03:00",
+          "stop": "2026-12-17T05:00:00+03:00",
+          "title": "The True Story of Ed Sheeran. S: 1 / Ep: 37.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T05:00:00+03:00",
+          "stop": "2026-12-17T05:40:00+03:00",
+          "title": "The True Story of Ariana Grande. S: 1 / Ep: 38.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T05:40:00+03:00",
+          "stop": "2026-12-17T06:10:00+03:00",
+          "title": "The True Story of Sabrina Carpenter. S: 1 / Ep: 33.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T06:10:00+03:00",
+          "stop": "2026-12-17T06:55:00+03:00",
+          "title": "The True Story of Billie Eilish. S: 1 / Ep: 31.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T06:55:00+03:00",
+          "stop": "2026-12-17T07:30:00+03:00",
+          "title": "hallo deutschland.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T07:30:00+03:00",
+          "stop": "2026-12-17T11:00:00+03:00",
+          "title": "ARD-Morgenmagazin.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T11:00:00+03:00",
+          "stop": "2026-12-17T11:05:00+03:00",
+          "title": "Tagesschau.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T11:05:00+03:00",
+          "stop": "2026-12-17T12:30:00+03:00",
+          "title": "Volle Kanne - Service täglich.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T12:30:00+03:00",
+          "stop": "2026-12-17T13:15:00+03:00",
+          "title": "Notruf Hafenkante. S: 14 / Ep: 10.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T13:15:00+03:00",
+          "stop": "2026-12-17T14:00:00+03:00",
+          "title": "SOKO Wismar. S: 9 / Ep: 12.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T14:00:00+03:00",
+          "stop": "2026-12-17T16:00:00+03:00",
+          "title": "ZDF-Mittagsmagazin - mit ZDFheute.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T16:00:00+03:00",
+          "stop": "2026-12-17T16:15:00+03:00",
+          "title": "heute - in Deutschland.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T16:15:00+03:00",
+          "stop": "2026-12-17T17:00:00+03:00",
+          "title": "Die Küchenschlacht - Nelson Müller sucht den Spitzenkoch.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T17:00:00+03:00",
+          "stop": "2026-12-17T17:05:00+03:00",
+          "title": "ZDFheute.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T17:05:00+03:00",
+          "stop": "2026-12-17T18:00:00+03:00",
+          "title": "Bares für Rares - Die Trödel-Show mit Horst Lichter.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T18:00:00+03:00",
+          "stop": "2026-12-17T18:10:00+03:00",
+          "title": "heute - in Europa.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T18:10:00+03:00",
+          "stop": "2026-12-17T19:00:00+03:00",
+          "title": "Die Rosenheim-Cops. S: 14 / Ep: 7.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T19:00:00+03:00",
+          "stop": "2026-12-17T19:10:00+03:00",
+          "title": "heute.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T19:10:00+03:00",
+          "stop": "2026-12-17T20:00:00+03:00",
+          "title": "hallo deutschland.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T20:00:00+03:00",
+          "stop": "2026-12-17T21:00:00+03:00",
+          "title": "SOKO Stuttgart. S: 18 / Ep: 12.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:00:00+03:00",
+          "stop": "2026-12-17T21:20:00+03:00",
+          "title": "heute.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:20:00+03:00",
+          "stop": "2026-12-17T21:25:00+03:00",
+          "title": "Wetter.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:25:00+03:00",
+          "stop": "2026-12-17T22:15:00+03:00",
+          "title": "Notruf Hafenkante. S: 21 / Ep: 13.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T22:15:00+03:00",
+          "stop": "2026-12-17T23:45:00+03:00",
+          "title": "Die Bergretter. S: 18 / Ep: 7.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T23:45:00+03:00",
+          "stop": "2026-12-18T00:15:00+03:00",
           "title": "heute journal - mit Gebärdensprache.",
           "description": "L",
           "category": null

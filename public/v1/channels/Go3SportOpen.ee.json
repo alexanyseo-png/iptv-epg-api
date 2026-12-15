@@ -8,38 +8,272 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
+  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
   "available": true,
-  "programmeCount": 4,
+  "programmeCount": 36,
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "programs": [
         {
-          "start": "2026-12-14T00:45:00+03:00",
-          "stop": "2026-12-14T03:25:00+03:00",
-          "title": "UFC. Charles Oliveira-Diego Lopes (UFC), 2026",
+          "start": "2026-12-15T01:00:00+03:00",
+          "stop": "2026-12-15T02:50:00+03:00",
+          "title": "Basketball: ACB league. Breogán – Real Madrid (Liga Endesa), 2026",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T03:25:00+03:00",
-          "stop": "2026-12-14T06:05:00+03:00",
+          "start": "2026-12-15T02:50:00+03:00",
+          "stop": "2026-12-15T06:00:00+03:00",
+          "title": "Basketball: ACB league. Coruña – Baskonia (Liga Endesa), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T06:00:00+03:00",
+          "stop": "2026-12-15T08:00:00+03:00",
+          "title": "Tennis: Next Gen ATP Finals. Singles Final (Tennis: Next Gen ATP Finals), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T08:00:00+03:00",
+          "stop": "2026-12-15T10:00:00+03:00",
+          "title": "Ice Hockey: NHL. Penguins – Lightning (National Hockey League), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T10:00:00+03:00",
+          "stop": "2026-12-15T12:00:00+03:00",
+          "title": "Football: Serie A. Inter – Torino (Calcio: Campionato Italiano Serie A), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T12:00:00+03:00",
+          "stop": "2026-12-15T14:00:00+03:00",
+          "title": "Football: Serie A. Juventus – Monza (Calcio: Campionato Italiano Serie A), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T14:00:00+03:00",
+          "stop": "2026-12-15T16:00:00+03:00",
+          "title": "Football: LaLiga. Espanyol – Celta (LaLiga), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T16:00:00+03:00",
+          "stop": "2026-12-15T16:50:00+03:00",
+          "title": "Bosbsleigh & Skeleton IBSF. Innsbruck 2 Bobsleigh 4-Man Heat 1 (Bobsleigh: IBSF Men's World Cup in Innsbruck), Austrija, 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T16:50:00+03:00",
+          "stop": "2026-12-15T17:45:00+03:00",
+          "title": "Bosbsleigh & Skeleton IBSF. Innsbruck 2 Bobsleigh 4-Man Heat 2 (Bobsleigh: IBSF Men's World Cup in Innsbruck), Austrija, 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T17:45:00+03:00",
+          "stop": "2026-12-15T20:00:00+03:00",
+          "title": "BASKET: NBA. Raptors – Thunder (NBA Basketball), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:00:00+03:00",
+          "stop": "2026-12-15T22:15:00+03:00",
+          "title": "BASKET: NBA. 76ers – Magic (NBA Basketball), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T22:15:00+03:00",
+          "stop": "2026-12-16T00:45:00+03:00",
+          "title": "Basketball: EuroLeague. Valencia – Dubai (Basketball: EuroLeague), 2026",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "programs": [
+        {
+          "start": "2026-12-16T00:45:00+03:00",
+          "stop": "2026-12-16T02:55:00+03:00",
+          "title": "Basketball: EuroLeague. Maccabi – Zalgiris Kaunas (Basketball: EuroLeague), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T02:55:00+03:00",
+          "stop": "2026-12-16T06:00:00+03:00",
+          "title": "Football: Serie A. Lazio – Roma (Calcio: Campionato Italiano Serie A), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T06:00:00+03:00",
+          "stop": "2026-12-16T08:00:00+03:00",
+          "title": "Football: LaLiga. Atlético Madrid – Valencia (LaLiga), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T08:00:00+03:00",
+          "stop": "2026-12-16T10:05:00+03:00",
+          "title": "Football: LaLiga. Málaga – Barcelona (LaLiga), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T10:05:00+03:00",
+          "stop": "2026-12-16T12:05:00+03:00",
+          "title": "Football: Serie A. Napoli – Milan (Calcio: Campionato Italiano Serie A), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T12:05:00+03:00",
+          "stop": "2026-12-16T14:05:00+03:00",
           "title": "Football: Bundesliga. Hoffenheim – Bayern (1. Bundesliga), 2026",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T06:05:00+03:00",
-          "stop": "2026-12-14T08:00:00+03:00",
-          "title": "Football: Bundesliga. Bremen – Leverkusen (1. Bundesliga), 2026",
+          "start": "2026-12-16T14:05:00+03:00",
+          "stop": "2026-12-16T16:10:00+03:00",
+          "title": "Ice Hockey: NHL. Sabres – Senators (National Hockey League), 2026",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T08:00:00+03:00",
-          "stop": "2026-12-14T09:55:00+03:00",
-          "title": "Football: LaLiga. Atlético Madrid – Valencia (LaLiga), 2026",
+          "start": "2026-12-16T16:10:00+03:00",
+          "stop": "2026-12-16T18:15:00+03:00",
+          "title": "Basketball: EuroLeague. Anadolu Efes – Partizan (Basketball: EuroLeague), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T18:15:00+03:00",
+          "stop": "2026-12-16T20:20:00+03:00",
+          "title": "Basketball: EuroLeague. Paris – Olympiacos (Basketball: EuroLeague), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T20:20:00+03:00",
+          "stop": "2026-12-16T22:30:00+03:00",
+          "title": "Basketball: Eurocup. Cedevita – Riga Zelli (Basketball: EuroCup), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T22:30:00+03:00",
+          "stop": "2026-12-17T00:45:00+03:00",
+          "title": "BASKET: NBA. Spurs – Cavaliers (NBA Basketball), 2026",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "programs": [
+        {
+          "start": "2026-12-17T00:45:00+03:00",
+          "stop": "2026-12-17T03:00:00+03:00",
+          "title": "Basketball: ACB league. Coruña – Baskonia (Liga Endesa), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T03:00:00+03:00",
+          "stop": "2026-12-17T05:00:00+03:00",
+          "title": "Basketball: NCAA. Alabama – South Florida (NCAA Men's Division I Basketball), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T05:00:00+03:00",
+          "stop": "2026-12-17T07:00:00+03:00",
+          "title": "Basketball: NCAA. Long Island University – Louisville (NCAA Men's Division I Basketball), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T07:00:00+03:00",
+          "stop": "2026-12-17T07:30:00+03:00",
+          "title": "Basketball: NBA on Fire (NBA on Fire), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T07:30:00+03:00",
+          "stop": "2026-12-17T08:00:00+03:00",
+          "title": "Motorsport: Fastzone Magazines (Fastzone Magazine), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T08:00:00+03:00",
+          "stop": "2026-12-17T09:05:00+03:00",
+          "title": "Cycling: Saitama Criterium (Cycling: Saitama Criterium), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T09:05:00+03:00",
+          "stop": "2026-12-17T11:05:00+03:00",
+          "title": "Basketball: Eurocup. Cluj-Napoca – Siauliai (Basketball: EuroCup), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T11:05:00+03:00",
+          "stop": "2026-12-17T13:05:00+03:00",
+          "title": "Basketball: Eurocup. Bourg – Neptunas (Basketball: EuroCup), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T13:05:00+03:00",
+          "stop": "2026-12-17T15:10:00+03:00",
+          "title": "Basketball: EuroLeague. Real Madrid – FC Bayern (Basketball: EuroLeague), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T15:10:00+03:00",
+          "stop": "2026-12-17T17:15:00+03:00",
+          "title": "Basketball: EuroLeague. Baskonia – FC Barcelona (Basketball: EuroLeague), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T17:15:00+03:00",
+          "stop": "2026-12-17T19:30:00+03:00",
+          "title": "BASKET: NBA. Wizards – Celtics (NBA Basketball), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T19:30:00+03:00",
+          "stop": "2026-12-17T21:45:00+03:00",
+          "title": "BASKET: NBA. Lakers – Timberwolves (NBA Basketball), 2026",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:45:00+03:00",
+          "stop": "2026-12-18T00:15:00+03:00",
+          "title": "Basketball: EuroLeague. Fenerbahce – Maccabi (Basketball: EuroLeague), 2026",
           "description": "L",
           "category": null
         }

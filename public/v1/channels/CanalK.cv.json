@@ -8,52 +8,447 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-14T14:16:16.882810+00:00",
+  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
   "available": true,
-  "programmeCount": 6,
+  "programmeCount": 61,
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "programs": [
         {
-          "start": "2026-12-14T00:30:00+03:00",
-          "stop": "2026-12-14T01:40:00+03:00",
-          "title": "Król 1 ┊ 1",
+          "start": "2026-12-15T00:00:00+03:00",
+          "stop": "2026-12-15T01:00:00+03:00",
+          "title": "Czarne stokrotki ┊ 3",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T01:40:00+03:00",
-          "stop": "2026-12-14T02:35:00+03:00",
-          "title": "Eksperyment: Odsiadka ┊ 1",
+          "start": "2026-12-15T01:00:00+03:00",
+          "stop": "2026-12-15T02:00:00+03:00",
+          "title": "Czarne stokrotki ┊ 4",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T02:35:00+03:00",
-          "stop": "2026-12-14T03:25:00+03:00",
-          "title": "Żmijowisko ┊ 7",
+          "start": "2026-12-15T02:00:00+03:00",
+          "stop": "2026-12-15T02:55:00+03:00",
+          "title": "Minuta ciszy 1 ┊ 4",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T03:25:00+03:00",
-          "stop": "2026-12-14T04:10:00+03:00",
-          "title": "Pokonani 1 ┊ 7",
+          "start": "2026-12-15T02:55:00+03:00",
+          "stop": "2026-12-15T03:40:00+03:00",
+          "title": "Polityka ┊ 3",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T04:10:00+03:00",
-          "stop": "2026-12-14T04:56:00+03:00",
-          "title": "Pokonani 1 ┊ 8",
+          "start": "2026-12-15T03:40:00+03:00",
+          "stop": "2026-12-15T04:21:00+03:00",
+          "title": "Polityka ┊ 4",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-14T04:56:00+03:00",
-          "stop": "2026-12-14T09:00:00+03:00",
+          "start": "2026-12-15T04:21:00+03:00",
+          "stop": "2026-12-15T09:00:00+03:00",
           "title": "Zakończenie programu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:00:00+03:00",
+          "stop": "2026-12-15T09:25:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – wstęp do meczu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T09:25:00+03:00",
+          "stop": "2026-12-15T11:30:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – mecz: Wisła Kraków – GKS Katowice",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T11:30:00+03:00",
+          "stop": "2026-12-15T12:50:00+03:00",
+          "title": "Jej Wysokość Premier League",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T12:50:00+03:00",
+          "stop": "2026-12-15T13:50:00+03:00",
+          "title": "Ekstraklasa po godzinach",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T13:50:00+03:00",
+          "stop": "2026-12-15T14:45:00+03:00",
+          "title": "Wszystkie kolory świata 6 ┊ 6 – Peloponez, autentyczna Grecja",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T14:45:00+03:00",
+          "stop": "2026-12-15T15:40:00+03:00",
+          "title": "Wszystkie kolory świata 6 ┊ 7 – RPA, Prowincja Przylądkowa Zachodnia",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T15:40:00+03:00",
+          "stop": "2026-12-15T16:30:00+03:00",
+          "title": "Plaża pingwinów ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T16:30:00+03:00",
+          "stop": "2026-12-15T17:25:00+03:00",
+          "title": "Plaża pingwinów ┊ 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T17:25:00+03:00",
+          "stop": "2026-12-15T19:35:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – mecz: Widzew Łódź – Pogoń Szczecin",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T19:35:00+03:00",
+          "stop": "2026-12-15T20:25:00+03:00",
+          "title": "W rytmie wolności ┊ 7 – Metallica",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T20:25:00+03:00",
+          "stop": "2026-12-15T21:10:00+03:00",
+          "title": "W rytmie wolności ┊ 8 – Stevie Wonder",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T21:10:00+03:00",
+          "stop": "2026-12-15T21:40:00+03:00",
+          "title": "The Office PL 3 ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T21:40:00+03:00",
+          "stop": "2026-12-15T22:10:00+03:00",
+          "title": "The Office PL 3 ┊ 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T22:10:00+03:00",
+          "stop": "2026-12-15T23:00:00+03:00",
+          "title": "Pieniądze i krew ┊ 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-15T23:00:00+03:00",
+          "stop": "2026-12-16T00:05:00+03:00",
+          "title": "Pieniądze i krew ┊ 4",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "programs": [
+        {
+          "start": "2026-12-16T00:05:00+03:00",
+          "stop": "2026-12-16T00:50:00+03:00",
+          "title": "Apollo w ogniu: Apollo Has Fallen ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T00:50:00+03:00",
+          "stop": "2026-12-16T01:20:00+03:00",
+          "title": "Emigracja XD ┊ 2 – Emigracja",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T01:20:00+03:00",
+          "stop": "2026-12-16T02:05:00+03:00",
+          "title": "Powrót ┊ 5",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T02:05:00+03:00",
+          "stop": "2026-12-16T02:50:00+03:00",
+          "title": "Powrót ┊ 6",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T02:50:00+03:00",
+          "stop": "2026-12-16T04:50:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T04:50:00+03:00",
+          "stop": "2026-12-16T09:00:00+03:00",
+          "title": "Zakończenie programu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T09:00:00+03:00",
+          "stop": "2026-12-16T09:25:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – wstęp do meczu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T09:25:00+03:00",
+          "stop": "2026-12-16T11:35:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – mecz: Górnik Zabrze – Wisła Kraków",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T11:35:00+03:00",
+          "stop": "2026-12-16T12:00:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – wstęp do meczu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T12:00:00+03:00",
+          "stop": "2026-12-16T14:10:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – mecz: Pogoń Szczecin – Wisła Kraków",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T14:10:00+03:00",
+          "stop": "2026-12-16T15:35:00+03:00",
+          "title": "Wysoki Pressing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T15:35:00+03:00",
+          "stop": "2026-12-16T16:30:00+03:00",
+          "title": "Dynastia lampartów. Rana władca Parku Jhalana",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T16:30:00+03:00",
+          "stop": "2026-12-16T17:25:00+03:00",
+          "title": "Nowa Kaledonia: dzika wyspa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T17:25:00+03:00",
+          "stop": "2026-12-16T18:20:00+03:00",
+          "title": "Majorka dzika i nieznana",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T18:20:00+03:00",
+          "stop": "2026-12-16T19:40:00+03:00",
+          "title": "MTV Unplugged. Natalia Kukulska",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T19:40:00+03:00",
+          "stop": "2026-12-16T20:05:00+03:00",
+          "title": "M jak mięso 6 ┊ 1 – Mięsa miękkie",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T20:05:00+03:00",
+          "stop": "2026-12-16T20:30:00+03:00",
+          "title": "M jak mięso 6 ┊ 2 – Zupy",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T20:30:00+03:00",
+          "stop": "2026-12-16T20:55:00+03:00",
+          "title": "M jak mięso 6 ┊ 3 – Indyk",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T20:55:00+03:00",
+          "stop": "2026-12-16T21:25:00+03:00",
+          "title": "M jak mięso 6 ┊ 4 – Mięsa z kością",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T21:25:00+03:00",
+          "stop": "2026-12-16T21:55:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – wstęp do meczu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T21:55:00+03:00",
+          "stop": "2026-12-16T23:55:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – mecz: Jagiellonia Białystok – Pogoń Szczecin",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-16T23:55:00+03:00",
+          "stop": "2026-12-17T00:45:00+03:00",
+          "title": "Klangor 2 ┊ 1",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "programs": [
+        {
+          "start": "2026-12-17T00:45:00+03:00",
+          "stop": "2026-12-17T01:40:00+03:00",
+          "title": "Klangor 2 ┊ 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T01:40:00+03:00",
+          "stop": "2026-12-17T02:25:00+03:00",
+          "title": "Paryż w ogniu. Paris Has Fallen ┊ 7",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T02:25:00+03:00",
+          "stop": "2026-12-17T03:10:00+03:00",
+          "title": "Paryż w ogniu. Paris Has Fallen ┊ 8",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T03:10:00+03:00",
+          "stop": "2026-12-17T03:58:00+03:00",
+          "title": "Blizna ┊ 7",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T03:58:00+03:00",
+          "stop": "2026-12-17T09:00:00+03:00",
+          "title": "Zakończenie programu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T09:00:00+03:00",
+          "stop": "2026-12-17T09:25:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – wstęp do meczu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T09:25:00+03:00",
+          "stop": "2026-12-17T11:40:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – mecz: Motor Lublin – Legia Warszawa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T11:40:00+03:00",
+          "stop": "2026-12-17T12:10:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – wstęp do meczu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T12:10:00+03:00",
+          "stop": "2026-12-17T14:20:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – mecz: Jagiellonia Białystok – Śląsk Wrocław",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T14:20:00+03:00",
+          "stop": "2026-12-17T14:50:00+03:00",
+          "title": "Wszystko, czego nie zdążyliśmy powiedzieć ┊ 7",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T14:50:00+03:00",
+          "stop": "2026-12-17T15:25:00+03:00",
+          "title": "Wszystko, czego nie zdążyliśmy powiedzieć ┊ 8",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T15:25:00+03:00",
+          "stop": "2026-12-17T16:00:00+03:00",
+          "title": "Wszystko, czego nie zdążyliśmy powiedzieć ┊ 9",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T16:00:00+03:00",
+          "stop": "2026-12-17T17:30:00+03:00",
+          "title": "Wysoki Pressing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T17:30:00+03:00",
+          "stop": "2026-12-17T18:25:00+03:00",
+          "title": "Papua Zachodnia: ostatni raj na Ziemi",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T18:25:00+03:00",
+          "stop": "2026-12-17T20:10:00+03:00",
+          "title": "Kiler",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T20:10:00+03:00",
+          "stop": "2026-12-17T21:25:00+03:00",
+          "title": "MTV Unplugged. Krzysztof Zalewski",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:25:00+03:00",
+          "stop": "2026-12-17T21:55:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – wstęp do meczu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-17T21:55:00+03:00",
+          "stop": "2026-12-18T00:00:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa – mecz: Wisła Płock – Lech Poznań",
           "description": "L",
           "category": null
         }
