@@ -8,50 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
+  "generatedAt": "2026-12-16T08:38:03.729587+00:00",
   "available": true,
-  "programmeCount": 15,
+  "programmeCount": 11,
   "days": [
-    {
-      "date": "2026-12-15",
-      "programs": [
-        {
-          "start": "2026-12-15T00:00:00+03:00",
-          "stop": "2026-12-15T11:00:00+03:00",
-          "title": "Горячие хиты!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T11:00:00+03:00",
-          "stop": "2026-12-15T11:30:00+03:00",
-          "title": "Горячая десятка.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T11:30:00+03:00",
-          "stop": "2026-12-15T14:00:00+03:00",
-          "title": "Горячие хиты!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T14:00:00+03:00",
-          "stop": "2026-12-15T14:30:00+03:00",
-          "title": "Лайм Тайм.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T14:30:00+03:00",
-          "stop": "2026-12-16T00:00:00+03:00",
-          "title": "Горячие хиты!",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "programs": [
@@ -126,6 +86,18 @@
         {
           "start": "2026-12-17T14:30:00+03:00",
           "stop": "2026-12-18T00:00:00+03:00",
+          "title": "Горячие хиты!",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "programs": [
+        {
+          "start": "2026-12-18T00:00:00+03:00",
+          "stop": "2026-12-18T01:00:00+03:00",
           "title": "Горячие хиты!",
           "description": "L",
           "category": null

@@ -8,106 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
+  "generatedAt": "2026-12-16T08:38:03.729587+00:00",
   "available": true,
-  "programmeCount": 39,
+  "programmeCount": 40,
   "days": [
-    {
-      "date": "2026-12-15",
-      "programs": [
-        {
-          "start": "2026-12-15T00:35:00+03:00",
-          "stop": "2026-12-15T01:05:00+03:00",
-          "title": "Bundesliga speciál (9)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T01:05:00+03:00",
-          "stop": "2026-12-15T03:00:00+03:00",
-          "title": "Werder Brémy – Bayer Leverkusen",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T03:00:00+03:00",
-          "stop": "2026-12-15T09:00:00+03:00",
-          "title": "1. FC Magdeburg – 1. FC Norimberk",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T09:00:00+03:00",
-          "stop": "2026-12-15T11:00:00+03:00",
-          "title": "AJ Auxerre – Toulouse FC",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T11:00:00+03:00",
-          "stop": "2026-12-15T11:30:00+03:00",
-          "title": "Magazín Ligy mistrů UEFA (15)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T11:30:00+03:00",
-          "stop": "2026-12-15T12:30:00+03:00",
-          "title": "Bundesliga Highlights (13)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T12:30:00+03:00",
-          "stop": "2026-12-15T13:00:00+03:00",
-          "title": "EFL Highlights (21)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T13:00:00+03:00",
-          "stop": "2026-12-15T15:00:00+03:00",
-          "title": "Eintracht Braunschweig – Karlsruher SC",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T15:00:00+03:00",
-          "stop": "2026-12-15T17:00:00+03:00",
-          "title": "Levante UD – Deportivo Alavés",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T17:00:00+03:00",
-          "stop": "2026-12-15T19:00:00+03:00",
-          "title": "Villarreal CF – Rayo Vallecano",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T19:00:00+03:00",
-          "stop": "2026-12-15T21:00:00+03:00",
-          "title": "OGC Nice – RC Lens",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T21:00:00+03:00",
-          "stop": "2026-12-15T23:00:00+03:00",
-          "title": "Hamburger SV – Schalke 04",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T23:00:00+03:00",
-          "stop": "2026-12-16T01:00:00+03:00",
-          "title": "Borussia Dortmund – FC Augsburg",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "programs": [
@@ -295,6 +199,109 @@
           "start": "2026-12-17T22:55:00+03:00",
           "stop": "2026-12-18T01:10:00+03:00",
           "title": "Crewe Alexandra – Salford City",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "programs": [
+        {
+          "start": "2026-12-18T01:10:00+03:00",
+          "stop": "2026-12-18T03:00:00+03:00",
+          "title": "1. FC Magdeburg – 1. FC Norimberk",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T03:00:00+03:00",
+          "stop": "2026-12-18T09:00:00+03:00",
+          "title": "Hamburger SV – Schalke 04",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T09:00:00+03:00",
+          "stop": "2026-12-18T11:00:00+03:00",
+          "title": "Crewe Alexandra – Salford City",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T11:00:00+03:00",
+          "stop": "2026-12-18T11:30:00+03:00",
+          "title": "Ve skluzu (144)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T11:30:00+03:00",
+          "stop": "2026-12-18T12:00:00+03:00",
+          "title": "EFL Highlights (21)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T12:00:00+03:00",
+          "stop": "2026-12-18T13:00:00+03:00",
+          "title": "Bundesliga Highlights (13)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T13:00:00+03:00",
+          "stop": "2026-12-18T15:00:00+03:00",
+          "title": "Hamburger SV – Schalke 04",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T15:00:00+03:00",
+          "stop": "2026-12-18T16:50:00+03:00",
+          "title": "Deportivo A Coruna – Athletic Bilbao",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T16:50:00+03:00",
+          "stop": "2026-12-18T18:45:00+03:00",
+          "title": "Crystal Palace – Sunderland AFC",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T18:45:00+03:00",
+          "stop": "2026-12-18T19:15:00+03:00",
+          "title": "EFL Highlights (21)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T19:15:00+03:00",
+          "stop": "2026-12-18T20:50:00+03:00",
+          "title": "TIKI-TAKA (333)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T20:50:00+03:00",
+          "stop": "2026-12-18T21:50:00+03:00",
+          "title": "Bundesliga Highlights (13)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T21:50:00+03:00",
+          "stop": "2026-12-18T22:20:00+03:00",
+          "title": "Bundesliga Weekly (17)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T22:20:00+03:00",
+          "stop": "2026-12-19T00:35:00+03:00",
+          "title": "Bayern Mnichov – Werder Brémy",
           "description": "L",
           "category": null
         }

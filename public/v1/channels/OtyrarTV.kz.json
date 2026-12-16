@@ -8,50 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
+  "generatedAt": "2026-12-16T08:38:03.729587+00:00",
   "available": true,
-  "programmeCount": 13,
+  "programmeCount": 12,
   "days": [
-    {
-      "date": "2026-12-15",
-      "programs": [
-        {
-          "start": "2026-12-15T04:40:00+03:00",
-          "stop": "2026-12-15T07:45:00+03:00",
-          "title": "Новости.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T07:45:00+03:00",
-          "stop": "2026-12-15T11:55:00+03:00",
-          "title": "Специальный репортаж.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T11:55:00+03:00",
-          "stop": "2026-12-15T14:35:00+03:00",
-          "title": "Дневные новости.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T14:35:00+03:00",
-          "stop": "2026-12-15T20:30:00+03:00",
-          "title": "Дневные новости.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T20:30:00+03:00",
-          "stop": "2026-12-16T04:40:00+03:00",
-          "title": "Новости.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "programs": [
@@ -112,6 +72,39 @@
         {
           "start": "2026-12-17T20:30:00+03:00",
           "stop": "2026-12-18T04:40:00+03:00",
+          "title": "Новости.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "programs": [
+        {
+          "start": "2026-12-18T04:40:00+03:00",
+          "stop": "2026-12-18T11:55:00+03:00",
+          "title": "Новости.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T11:55:00+03:00",
+          "stop": "2026-12-18T14:45:00+03:00",
+          "title": "Дневные новости.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T14:45:00+03:00",
+          "stop": "2026-12-18T20:30:00+03:00",
+          "title": "Дневные новости.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T20:30:00+03:00",
+          "stop": "2026-12-19T05:00:00+03:00",
           "title": "Новости.",
           "description": "L",
           "category": null

@@ -8,29 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
+  "generatedAt": "2026-12-16T08:38:03.729587+00:00",
   "available": true,
-  "programmeCount": 7,
+  "programmeCount": 15,
   "days": [
-    {
-      "date": "2026-12-15",
-      "programs": [
-        {
-          "start": "2026-12-15T00:00:00+03:00",
-          "stop": "2026-12-15T22:00:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T22:00:00+03:00",
-          "stop": "2026-12-16T00:30:00+03:00",
-          "title": "EuroLeague. Fenerbahce – Hapoel TA",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "programs": [
@@ -71,6 +52,81 @@
           "start": "2026-12-17T22:50:00+03:00",
           "stop": "2026-12-18T01:00:00+03:00",
           "title": "Futbols: Copa Del Rey. Real Avila – Real Madrid",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "programs": [
+        {
+          "start": "2026-12-18T01:00:00+03:00",
+          "stop": "2026-12-18T15:30:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T15:30:00+03:00",
+          "stop": "2026-12-18T16:20:00+03:00",
+          "title": "Bobslejs un Skeletons. Kortīna. Bobslejs. Monobobs. 1. brauciens (S)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T16:20:00+03:00",
+          "stop": "2026-12-18T17:00:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T17:00:00+03:00",
+          "stop": "2026-12-18T17:50:00+03:00",
+          "title": "Bobslejs un Skeletons. Kortīna. Bobslejs. Monobobs. 2. brauciens (S)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T17:50:00+03:00",
+          "stop": "2026-12-18T19:00:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T19:00:00+03:00",
+          "stop": "2026-12-18T20:10:00+03:00",
+          "title": "Bobslejs un Skeletons. Kortīna. Skeletons. 1. brauciens (S)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T20:10:00+03:00",
+          "stop": "2026-12-18T20:45:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T20:45:00+03:00",
+          "stop": "2026-12-18T21:35:00+03:00",
+          "title": "Bobslejs un Skeletons. Kortīna. Skeletons. 2. brauciens (S)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T21:35:00+03:00",
+          "stop": "2026-12-18T21:40:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T21:40:00+03:00",
+          "stop": "2026-12-19T00:15:00+03:00",
+          "title": "Hokejs: Šveices Nacionālā līga. ZSC Lions – Bern",
           "description": "L",
           "category": null
         }

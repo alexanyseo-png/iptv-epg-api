@@ -8,78 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
+  "generatedAt": "2026-12-16T08:38:03.729587+00:00",
   "available": true,
-  "programmeCount": 27,
+  "programmeCount": 25,
   "days": [
-    {
-      "date": "2026-12-15",
-      "programs": [
-        {
-          "start": "2026-12-15T01:05:00+03:00",
-          "stop": "2026-12-15T02:30:00+03:00",
-          "title": "х/ф Семь ужинов",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T02:30:00+03:00",
-          "stop": "2026-12-15T03:50:00+03:00",
-          "title": "х/ф Друзья друзей",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T03:50:00+03:00",
-          "stop": "2026-12-15T05:20:00+03:00",
-          "title": "х/ф Спасите Колю!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T05:20:00+03:00",
-          "stop": "2026-12-15T05:55:00+03:00",
-          "title": "м/ф Смешарики",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T05:55:00+03:00",
-          "stop": "2026-12-15T07:25:00+03:00",
-          "title": "м/ф Кролецып и Сурок Времени",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T07:25:00+03:00",
-          "stop": "2026-12-15T08:50:00+03:00",
-          "title": "м/ф Кощей. Тайна живой воды",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T08:50:00+03:00",
-          "stop": "2026-12-15T14:40:00+03:00",
-          "title": "т/с Убойная сила",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T14:40:00+03:00",
-          "stop": "2026-12-15T22:00:00+03:00",
-          "title": "т/с Ментовские войны",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-15T22:00:00+03:00",
-          "stop": "2026-12-16T01:00:00+03:00",
-          "title": "т/с Участок",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "programs": [
@@ -211,6 +143,60 @@
           "start": "2026-12-17T22:00:00+03:00",
           "stop": "2026-12-18T01:05:00+03:00",
           "title": "т/с Участок",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "programs": [
+        {
+          "start": "2026-12-18T01:05:00+03:00",
+          "stop": "2026-12-18T02:30:00+03:00",
+          "title": "х/ф Оливье",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T02:30:00+03:00",
+          "stop": "2026-12-18T04:15:00+03:00",
+          "title": "х/ф Молодой человек",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T04:15:00+03:00",
+          "stop": "2026-12-18T05:30:00+03:00",
+          "title": "х/ф Маруся Фореva!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T05:30:00+03:00",
+          "stop": "2026-12-18T06:15:00+03:00",
+          "title": "м/ф Смешарики",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T06:15:00+03:00",
+          "stop": "2026-12-18T07:50:00+03:00",
+          "title": "м/ф Зверогонщики",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T07:50:00+03:00",
+          "stop": "2026-12-18T10:00:00+03:00",
+          "title": "х/ф Черная молния",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T10:00:00+03:00",
+          "stop": "2026-12-19T00:50:00+03:00",
+          "title": "т/с Мажор",
           "description": "L",
           "category": null
         }

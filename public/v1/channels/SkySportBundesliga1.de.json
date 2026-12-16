@@ -8,22 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
+  "generatedAt": "2026-12-16T08:38:03.729587+00:00",
   "available": true,
-  "programmeCount": 3,
+  "programmeCount": 5,
   "days": [
-    {
-      "date": "2026-12-15",
-      "programs": [
-        {
-          "start": "2026-12-15T08:00:00+03:00",
-          "stop": "2026-12-16T08:00:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "programs": [
@@ -43,6 +31,32 @@
           "start": "2026-12-17T08:00:00+03:00",
           "stop": "2026-12-18T08:00:00+03:00",
           "title": "Sendepause",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "programs": [
+        {
+          "start": "2026-12-18T08:00:00+03:00",
+          "stop": "2026-12-18T21:10:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T21:10:00+03:00",
+          "stop": "2026-12-18T21:30:00+03:00",
+          "title": "⋗ Bundesliga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T21:30:00+03:00",
+          "stop": "2026-12-19T01:15:00+03:00",
+          "title": "⋗ BL: FC Bayern München – Werder Bremen, Flutlicht-Freitag, 14. Spieltag",
           "description": "L",
           "category": null
         }

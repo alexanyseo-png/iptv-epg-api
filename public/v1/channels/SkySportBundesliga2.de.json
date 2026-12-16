@@ -8,22 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-15T13:59:28.241770+00:00",
+  "generatedAt": "2026-12-16T08:38:03.729587+00:00",
   "available": true,
-  "programmeCount": 3,
+  "programmeCount": 7,
   "days": [
-    {
-      "date": "2026-12-15",
-      "programs": [
-        {
-          "start": "2026-12-15T08:00:00+03:00",
-          "stop": "2026-12-16T08:00:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "programs": [
@@ -42,6 +30,46 @@
         {
           "start": "2026-12-17T08:00:00+03:00",
           "stop": "2026-12-18T08:00:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "programs": [
+        {
+          "start": "2026-12-18T08:00:00+03:00",
+          "stop": "2026-12-18T19:40:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T19:40:00+03:00",
+          "stop": "2026-12-18T20:00:00+03:00",
+          "title": "⋗ 2. Bundesliga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T20:00:00+03:00",
+          "stop": "2026-12-18T22:30:00+03:00",
+          "title": "⋗ 2. BL: Freitags-Konferenz, 16. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T22:30:00+03:00",
+          "stop": "2026-12-18T23:15:00+03:00",
+          "title": "⋗ 2. BL Alle Spiele, alle Tore: Die Highlight-Show, 16. Spieltag, Freitag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T23:15:00+03:00",
+          "stop": "2026-12-19T08:00:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null
