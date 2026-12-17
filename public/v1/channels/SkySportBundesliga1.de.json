@@ -8,22 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-16T08:38:03.729587+00:00",
+  "generatedAt": "2026-12-17T05:57:52.751166+00:00",
   "available": true,
-  "programmeCount": 5,
+  "programmeCount": 12,
   "days": [
-    {
-      "date": "2026-12-16",
-      "programs": [
-        {
-          "start": "2026-12-16T08:00:00+03:00",
-          "stop": "2026-12-17T08:00:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-17",
       "programs": [
@@ -57,6 +45,67 @@
           "start": "2026-12-18T21:30:00+03:00",
           "stop": "2026-12-19T01:15:00+03:00",
           "title": "⋗ BL: FC Bayern München – Werder Bremen, Flutlicht-Freitag, 14. Spieltag",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "programs": [
+        {
+          "start": "2026-12-19T01:15:00+03:00",
+          "stop": "2026-12-19T08:00:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T08:00:00+03:00",
+          "stop": "2026-12-19T15:40:00+03:00",
+          "title": "Sendepause",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T15:40:00+03:00",
+          "stop": "2026-12-19T16:00:00+03:00",
+          "title": "⋗ Bundesliga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T16:00:00+03:00",
+          "stop": "2026-12-19T17:00:00+03:00",
+          "title": "⋗ BL: NEO.bet Countdown, 14. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T17:00:00+03:00",
+          "stop": "2026-12-19T17:15:00+03:00",
+          "title": "⋗ BL: B04 – SGE: NEO.bet Countdown, 14. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T17:15:00+03:00",
+          "stop": "2026-12-19T19:45:00+03:00",
+          "title": "⋗ BL: Bayer Leverkusen – Eintracht Frankfurt, 14. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T19:45:00+03:00",
+          "stop": "2026-12-19T23:15:00+03:00",
+          "title": "⋗ BL: RB Leipzig – Borussia Dortmund, tipico Topspiel der Woche, 14. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T23:15:00+03:00",
+          "stop": "2026-12-20T08:00:00+03:00",
+          "title": "Sendepause",
           "description": "L",
           "category": null
         }

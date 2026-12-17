@@ -8,106 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-16T08:38:03.729587+00:00",
+  "generatedAt": "2026-12-17T05:57:52.751166+00:00",
   "available": true,
-  "programmeCount": 26,
+  "programmeCount": 27,
   "days": [
-    {
-      "date": "2026-12-16",
-      "programs": [
-        {
-          "start": "2026-12-16T00:55:00+03:00",
-          "stop": "2026-12-16T03:00:00+03:00",
-          "title": "Сёстры.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T03:00:00+03:00",
-          "stop": "2026-12-16T04:45:00+03:00",
-          "title": "Модель.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T04:45:00+03:00",
-          "stop": "2026-12-16T06:25:00+03:00",
-          "title": "Кукольник.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T06:25:00+03:00",
-          "stop": "2026-12-16T08:30:00+03:00",
-          "title": "Жмурки.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T08:30:00+03:00",
-          "stop": "2026-12-16T10:05:00+03:00",
-          "title": "Трофей.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T10:05:00+03:00",
-          "stop": "2026-12-16T12:10:00+03:00",
-          "title": "Лучшие в аду.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T12:10:00+03:00",
-          "stop": "2026-12-16T13:50:00+03:00",
-          "title": "Водитель-олигарх.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T13:50:00+03:00",
-          "stop": "2026-12-16T15:50:00+03:00",
-          "title": "Сердцеед.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T15:50:00+03:00",
-          "stop": "2026-12-16T17:35:00+03:00",
-          "title": "Коммерсант.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T17:35:00+03:00",
-          "stop": "2026-12-16T19:30:00+03:00",
-          "title": "Шальная императрица.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T19:30:00+03:00",
-          "stop": "2026-12-16T21:20:00+03:00",
-          "title": "Колбаса.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T21:20:00+03:00",
-          "stop": "2026-12-16T23:10:00+03:00",
-          "title": "Человек ниоткуда.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-16T23:10:00+03:00",
-          "stop": "2026-12-17T01:00:00+03:00",
-          "title": "Человек, который смеётся.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-17",
       "programs": [
@@ -202,8 +106,111 @@
       "programs": [
         {
           "start": "2026-12-18T01:25:00+03:00",
-          "stop": "2026-12-18T02:25:00+03:00",
+          "stop": "2026-12-18T03:00:00+03:00",
           "title": "Кукольник.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T03:00:00+03:00",
+          "stop": "2026-12-18T04:40:00+03:00",
+          "title": "Небо измеряется милями.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T04:40:00+03:00",
+          "stop": "2026-12-18T06:20:00+03:00",
+          "title": "Водитель-олигарх.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T06:20:00+03:00",
+          "stop": "2026-12-18T08:30:00+03:00",
+          "title": "Гагарин. Первый в космосе.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T08:30:00+03:00",
+          "stop": "2026-12-18T10:25:00+03:00",
+          "title": "Сердцеед.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T10:25:00+03:00",
+          "stop": "2026-12-18T12:15:00+03:00",
+          "title": "Коммерсант.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T12:15:00+03:00",
+          "stop": "2026-12-18T14:05:00+03:00",
+          "title": "Стрельцов.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T14:05:00+03:00",
+          "stop": "2026-12-18T15:55:00+03:00",
+          "title": "Шальная императрица.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T15:55:00+03:00",
+          "stop": "2026-12-18T17:35:00+03:00",
+          "title": "Домовёнок Кузя 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T17:35:00+03:00",
+          "stop": "2026-12-18T19:30:00+03:00",
+          "title": "Каруза.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T19:30:00+03:00",
+          "stop": "2026-12-18T21:15:00+03:00",
+          "title": "Горыныч.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T21:15:00+03:00",
+          "stop": "2026-12-18T22:45:00+03:00",
+          "title": "Брат во всём.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-18T22:45:00+03:00",
+          "stop": "2026-12-19T00:20:00+03:00",
+          "title": "Трофей.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "programs": [
+        {
+          "start": "2026-12-19T00:20:00+03:00",
+          "stop": "2026-12-19T02:05:00+03:00",
+          "title": "Грозный папа.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T02:05:00+03:00",
+          "stop": "2026-12-19T03:05:00+03:00",
+          "title": "Мой дикий друг.",
           "description": "L",
           "category": null
         }
