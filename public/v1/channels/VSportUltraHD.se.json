@@ -8,36 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-17T05:57:52.751166+00:00",
+  "generatedAt": "2026-12-18T05:28:58.106465+00:00",
   "available": true,
   "programmeCount": 9,
   "days": [
-    {
-      "date": "2026-12-17",
-      "programs": [
-        {
-          "start": "2026-12-17T12:00:00+03:00",
-          "stop": "2026-12-17T20:30:00+03:00",
-          "title": "RedBull TV",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T20:30:00+03:00",
-          "stop": "2026-12-17T23:00:00+03:00",
-          "title": "Valioliiga: Hull – Tottenham",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T23:00:00+03:00",
-          "stop": "2026-12-18T01:30:00+03:00",
-          "title": "Valioliiga: Brentford – Manchester City",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-18",
       "programs": [
@@ -85,6 +59,32 @@
           "start": "2026-12-19T23:00:00+03:00",
           "stop": "2026-12-20T02:00:00+03:00",
           "title": "Formula 1: Abu Dhabin GP – Osakilpailu",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "programs": [
+        {
+          "start": "2026-12-20T12:00:00+03:00",
+          "stop": "2026-12-20T19:25:00+03:00",
+          "title": "RedBull TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T19:25:00+03:00",
+          "stop": "2026-12-20T22:30:00+03:00",
+          "title": "Valioliiga: Arsenal – Manchester United",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T23:00:00+03:00",
+          "stop": "2026-12-21T01:30:00+03:00",
+          "title": "Valioliiga: Manchester City – Chelsea",
           "description": "L",
           "category": null
         }

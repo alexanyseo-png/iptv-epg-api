@@ -8,50 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-17T05:57:52.751166+00:00",
+  "generatedAt": "2026-12-18T05:28:58.106465+00:00",
   "available": true,
-  "programmeCount": 10,
+  "programmeCount": 9,
   "days": [
-    {
-      "date": "2026-12-17",
-      "programs": [
-        {
-          "start": "2026-12-17T00:20:00+03:00",
-          "stop": "2026-12-17T09:00:00+03:00",
-          "title": "т/с Последний мент",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T09:00:00+03:00",
-          "stop": "2026-12-17T12:40:00+03:00",
-          "title": "т/с Каменская",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T12:40:00+03:00",
-          "stop": "2026-12-17T19:00:00+03:00",
-          "title": "т/с Улицы разбитых фонарей",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T19:00:00+03:00",
-          "stop": "2026-12-17T22:45:00+03:00",
-          "title": "т/с Триггер",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T22:45:00+03:00",
-          "stop": "2026-12-18T00:25:00+03:00",
-          "title": "х/ф Северное сияние",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-18",
       "programs": [
@@ -92,6 +52,39 @@
           "start": "2026-12-19T20:50:00+03:00",
           "stop": "2026-12-20T00:55:00+03:00",
           "title": "т/с Ялта-45",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "programs": [
+        {
+          "start": "2026-12-20T00:55:00+03:00",
+          "stop": "2026-12-20T10:00:00+03:00",
+          "title": "т/с Анна-детективъ",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T10:00:00+03:00",
+          "stop": "2026-12-20T21:00:00+03:00",
+          "title": "т/с Русские горки",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T21:00:00+03:00",
+          "stop": "2026-12-20T23:25:00+03:00",
+          "title": "х/ф Время первых",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T23:25:00+03:00",
+          "stop": "2026-12-21T01:05:00+03:00",
+          "title": "х/ф Чемпионы",
           "description": "L",
           "category": null
         }

@@ -8,78 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-17T05:57:52.751166+00:00",
+  "generatedAt": "2026-12-18T05:28:58.106465+00:00",
   "available": true,
   "programmeCount": 18,
   "days": [
-    {
-      "date": "2026-12-17",
-      "programs": [
-        {
-          "start": "2026-12-17T01:55:00+03:00",
-          "stop": "2026-12-17T05:15:00+03:00",
-          "title": "Три брата.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T05:15:00+03:00",
-          "stop": "2026-12-17T07:35:00+03:00",
-          "title": "Яд любви.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T07:35:00+03:00",
-          "stop": "2026-12-17T11:05:00+03:00",
-          "title": "Ганг, твои воды замутились.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T11:05:00+03:00",
-          "stop": "2026-12-17T13:15:00+03:00",
-          "title": "Доктор Г.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T13:15:00+03:00",
-          "stop": "2026-12-17T15:35:00+03:00",
-          "title": "Фотография 8x10.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T15:35:00+03:00",
-          "stop": "2026-12-17T18:10:00+03:00",
-          "title": "Во имя любви.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T18:10:00+03:00",
-          "stop": "2026-12-17T20:00:00+03:00",
-          "title": "Принцесса специй.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T20:00:00+03:00",
-          "stop": "2026-12-17T22:25:00+03:00",
-          "title": "Испытание любовью.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-17T22:25:00+03:00",
-          "stop": "2026-12-18T00:55:00+03:00",
-          "title": "Супербабушка.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-18",
       "programs": [
@@ -146,8 +78,76 @@
       "programs": [
         {
           "start": "2026-12-19T01:20:00+03:00",
-          "stop": "2026-12-19T02:20:00+03:00",
+          "stop": "2026-12-19T04:25:00+03:00",
           "title": "Гонка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T04:25:00+03:00",
+          "stop": "2026-12-19T06:50:00+03:00",
+          "title": "Фотография 8x10.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T06:50:00+03:00",
+          "stop": "2026-12-19T09:20:00+03:00",
+          "title": "Супербабушка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T09:20:00+03:00",
+          "stop": "2026-12-19T12:25:00+03:00",
+          "title": "Игрок-420.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T12:25:00+03:00",
+          "stop": "2026-12-19T15:20:00+03:00",
+          "title": "Семья.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T15:20:00+03:00",
+          "stop": "2026-12-19T17:10:00+03:00",
+          "title": "Принцесса специй.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T17:10:00+03:00",
+          "stop": "2026-12-19T20:00:00+03:00",
+          "title": "Противостояние.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T20:00:00+03:00",
+          "stop": "2026-12-19T22:25:00+03:00",
+          "title": "Испытание любовью.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T22:25:00+03:00",
+          "stop": "2026-12-20T01:20:00+03:00",
+          "title": "Гонка.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "programs": [
+        {
+          "start": "2026-12-20T01:20:00+03:00",
+          "stop": "2026-12-20T02:20:00+03:00",
+          "title": "Приди, любовь моя.",
           "description": "L",
           "category": null
         }
