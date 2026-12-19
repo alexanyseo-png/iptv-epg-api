@@ -8,85 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-18T05:28:58.106465+00:00",
+  "generatedAt": "2026-12-19T05:19:19.930206+00:00",
   "available": true,
-  "programmeCount": 31,
+  "programmeCount": 30,
   "days": [
-    {
-      "date": "2026-12-18",
-      "programs": [
-        {
-          "start": "2026-12-18T01:30:00+03:00",
-          "stop": "2026-12-18T02:00:00+03:00",
-          "title": "Best Hits",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T02:00:00+03:00",
-          "stop": "2026-12-18T05:00:00+03:00",
-          "title": "Best Hits",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T05:00:00+03:00",
-          "stop": "2026-12-18T09:00:00+03:00",
-          "title": "Best Polish",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T09:00:00+03:00",
-          "stop": "2026-12-18T11:00:00+03:00",
-          "title": "Best Hits",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T11:00:00+03:00",
-          "stop": "2026-12-18T13:00:00+03:00",
-          "title": "Best 80's",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T13:00:00+03:00",
-          "stop": "2026-12-18T14:00:00+03:00",
-          "title": "Best 90's",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T14:00:00+03:00",
-          "stop": "2026-12-18T15:00:00+03:00",
-          "title": "Best Ballads",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T15:00:00+03:00",
-          "stop": "2026-12-18T16:00:00+03:00",
-          "title": "Best 90's",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T16:00:00+03:00",
-          "stop": "2026-12-18T17:00:00+03:00",
-          "title": "Best 00's",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T17:00:00+03:00",
-          "stop": "2026-12-19T01:30:00+03:00",
-          "title": "Top 1000 Lata osiemdziesiąte ┊ 10",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-19",
       "programs": [
@@ -239,6 +164,74 @@
           "start": "2026-12-20T23:00:00+03:00",
           "stop": "2026-12-21T00:00:00+03:00",
           "title": "Best of Modern Talking",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "programs": [
+        {
+          "start": "2026-12-21T00:00:00+03:00",
+          "stop": "2026-12-21T01:00:00+03:00",
+          "title": "Best of Rammstein",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T01:00:00+03:00",
+          "stop": "2026-12-21T02:00:00+03:00",
+          "title": "Best of Linkin Park",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T02:00:00+03:00",
+          "stop": "2026-12-21T05:00:00+03:00",
+          "title": "Best Hits",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T05:00:00+03:00",
+          "stop": "2026-12-21T09:00:00+03:00",
+          "title": "Best Polish",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T09:00:00+03:00",
+          "stop": "2026-12-21T11:00:00+03:00",
+          "title": "Best Hits",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T11:00:00+03:00",
+          "stop": "2026-12-21T13:00:00+03:00",
+          "title": "Best 80's",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T13:00:00+03:00",
+          "stop": "2026-12-21T14:00:00+03:00",
+          "title": "Best 90's",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T14:00:00+03:00",
+          "stop": "2026-12-21T15:00:00+03:00",
+          "title": "Best Ballads",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T15:00:00+03:00",
+          "stop": "2026-12-21T16:00:00+03:00",
+          "title": "Best 80's",
           "description": "L",
           "category": null
         }

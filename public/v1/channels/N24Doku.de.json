@@ -8,258 +8,43 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-18T05:28:58.106465+00:00",
+  "generatedAt": "2026-12-19T05:19:19.930206+00:00",
   "available": true,
-  "programmeCount": 93,
+  "programmeCount": 96,
   "days": [
-    {
-      "date": "2026-12-18",
-      "programs": [
-        {
-          "start": "2026-12-18T00:05:00+03:00",
-          "stop": "2026-12-18T01:05:00+03:00",
-          "title": "Mayday - Alarm im Cockpit. S: 22 / Ep: 3.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T01:05:00+03:00",
-          "stop": "2026-12-18T02:05:00+03:00",
-          "title": "Lost Places. S: 6 / Ep: 9.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T02:05:00+03:00",
-          "stop": "2026-12-18T03:00:00+03:00",
-          "title": "Lost Places. S: 10 / Ep: 5.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T03:00:00+03:00",
-          "stop": "2026-12-18T03:50:00+03:00",
-          "title": "Lost Places. S: 6 / Ep: 9.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T03:50:00+03:00",
-          "stop": "2026-12-18T04:35:00+03:00",
-          "title": "Lost Places. S: 10 / Ep: 6.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T04:35:00+03:00",
-          "stop": "2026-12-18T05:15:00+03:00",
-          "title": "Mayday - Alarm im Cockpit. S: 21 / Ep: 10.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T05:15:00+03:00",
-          "stop": "2026-12-18T06:00:00+03:00",
-          "title": "Mayday - Alarm im Cockpit. S: 22 / Ep: 3.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T06:00:00+03:00",
-          "stop": "2026-12-18T06:45:00+03:00",
-          "title": "Lost Places. S: 6 / Ep: 9.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T06:45:00+03:00",
-          "stop": "2026-12-18T07:30:00+03:00",
-          "title": "Lost Places. S: 10 / Ep: 5.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T07:30:00+03:00",
-          "stop": "2026-12-18T08:15:00+03:00",
-          "title": "Lost Places. S: 6 / Ep: 9.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T08:15:00+03:00",
-          "stop": "2026-12-18T09:05:00+03:00",
-          "title": "Lost Places. S: 10 / Ep: 6.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T09:05:00+03:00",
-          "stop": "2026-12-18T09:55:00+03:00",
-          "title": "Airport Security USA. S: 1 / Ep: 9.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T09:55:00+03:00",
-          "stop": "2026-12-18T10:50:00+03:00",
-          "title": "Airport Security USA. S: 1 / Ep: 10.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T10:50:00+03:00",
-          "stop": "2026-12-18T11:45:00+03:00",
-          "title": "Mayday - Alarm im Cockpit. S: 21 / Ep: 10.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T11:45:00+03:00",
-          "stop": "2026-12-18T12:35:00+03:00",
-          "title": "Mayday - Alarm im Cockpit. S: 22 / Ep: 3.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T12:35:00+03:00",
-          "stop": "2026-12-18T13:20:00+03:00",
-          "title": "Lost Places. S: 10 / Ep: 1.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T13:20:00+03:00",
-          "stop": "2026-12-18T14:15:00+03:00",
-          "title": "Lost Places. S: 10 / Ep: 5.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T14:15:00+03:00",
-          "stop": "2026-12-18T15:10:00+03:00",
-          "title": "Lost Places. S: 10 / Ep: 2.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T15:10:00+03:00",
-          "stop": "2026-12-18T16:05:00+03:00",
-          "title": "Lost Places. S: 10 / Ep: 6.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T16:05:00+03:00",
-          "stop": "2026-12-18T17:00:00+03:00",
-          "title": "East Harbour Heroes. S: 1 / Ep: 5.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T17:00:00+03:00",
-          "stop": "2026-12-18T17:55:00+03:00",
-          "title": "East Harbour Heroes. S: 1 / Ep: 6.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T17:55:00+03:00",
-          "stop": "2026-12-18T18:50:00+03:00",
-          "title": "Der Nord-Ostsee-Kanal - Nadelöhr für Riesenschiffe.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T18:50:00+03:00",
-          "stop": "2026-12-18T19:45:00+03:00",
-          "title": "Riesenbaustelle Fehmarnbelt - Europas Mega-Tunnel entsteht (1).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T19:45:00+03:00",
-          "stop": "2026-12-18T20:30:00+03:00",
-          "title": "Riesenbaustelle Fehmarnbelt - Europas Mega-Tunnel entsteht (2).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T20:30:00+03:00",
-          "stop": "2026-12-18T21:00:00+03:00",
-          "title": "Border Patrol Neuseeland. S: 10 / Ep: 3.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T21:00:00+03:00",
-          "stop": "2026-12-18T21:25:00+03:00",
-          "title": "Border Patrol Neuseeland. S: 10 / Ep: 4.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T21:25:00+03:00",
-          "stop": "2026-12-18T21:50:00+03:00",
-          "title": "Border Patrol Neuseeland. S: 10 / Ep: 5.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T21:50:00+03:00",
-          "stop": "2026-12-18T22:15:00+03:00",
-          "title": "Border Patrol Neuseeland. S: 10 / Ep: 6.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T22:15:00+03:00",
-          "stop": "2026-12-18T22:45:00+03:00",
-          "title": "Border Patrol Neuseeland. S: 10 / Ep: 7.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T22:45:00+03:00",
-          "stop": "2026-12-18T23:10:00+03:00",
-          "title": "Border Patrol Neuseeland. S: 10 / Ep: 8.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-18T23:10:00+03:00",
-          "stop": "2026-12-19T00:05:00+03:00",
-          "title": "DOKU Border Patrol USA - Einsatz an Mexikos Grenze S02E01. S: 2 / Ep: 1.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-19",
       "programs": [
         {
           "start": "2026-12-19T00:05:00+03:00",
-          "stop": "2026-12-19T01:05:00+03:00",
+          "stop": "2026-12-19T00:55:00+03:00",
           "title": "Border Patrol USA - Einsatz an Mexikos Grenze: Folge 12. S: 2 / Ep: 2.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-19T01:05:00+03:00",
-          "stop": "2026-12-19T02:05:00+03:00",
+          "start": "2026-12-19T00:55:00+03:00",
+          "stop": "2026-12-19T01:50:00+03:00",
           "title": "Border Patrol USA - Einsatz an Mexikos Grenze: Folge 13. S: 2 / Ep: 3.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-19T02:05:00+03:00",
-          "stop": "2026-12-19T03:00:00+03:00",
+          "start": "2026-12-19T01:50:00+03:00",
+          "stop": "2026-12-19T02:45:00+03:00",
           "title": "Border Patrol USA - Einsatz an Mexikos Grenze: Folge 14. S: 2 / Ep: 4.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-19T03:00:00+03:00",
+          "start": "2026-12-19T02:45:00+03:00",
+          "stop": "2026-12-19T03:05:00+03:00",
+          "title": "Border Patrol Neuseeland. S: 11 / Ep: 7.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T03:05:00+03:00",
           "stop": "2026-12-19T03:45:00+03:00",
           "title": "Abgefahren - Die spektakulärsten Dashcam Clips (1.5). S: 1 / Ep: 5.",
           "description": "L",
@@ -274,13 +59,13 @@
         },
         {
           "start": "2026-12-19T04:30:00+03:00",
-          "stop": "2026-12-19T05:15:00+03:00",
+          "stop": "2026-12-19T05:10:00+03:00",
           "title": "DOKU Border Patrol USA - Einsatz an Mexikos Grenze S02E01. S: 2 / Ep: 1.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-19T05:15:00+03:00",
+          "start": "2026-12-19T05:10:00+03:00",
           "stop": "2026-12-19T05:55:00+03:00",
           "title": "Border Patrol USA - Einsatz an Mexikos Grenze: Folge 12. S: 2 / Ep: 2.",
           "description": "L",
@@ -288,20 +73,27 @@
         },
         {
           "start": "2026-12-19T05:55:00+03:00",
-          "stop": "2026-12-19T06:45:00+03:00",
+          "stop": "2026-12-19T06:35:00+03:00",
           "title": "Border Patrol USA - Einsatz an Mexikos Grenze: Folge 13. S: 2 / Ep: 3.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-19T06:45:00+03:00",
-          "stop": "2026-12-19T07:30:00+03:00",
+          "start": "2026-12-19T06:35:00+03:00",
+          "stop": "2026-12-19T07:00:00+03:00",
+          "title": "Border Patrol Neuseeland. S: 11 / Ep: 7.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-19T07:00:00+03:00",
+          "stop": "2026-12-19T07:40:00+03:00",
           "title": "Border Patrol USA - Einsatz an Mexikos Grenze: Folge 14. S: 2 / Ep: 4.",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-19T07:30:00+03:00",
+          "start": "2026-12-19T07:40:00+03:00",
           "stop": "2026-12-19T08:15:00+03:00",
           "title": "Lost Places. S: 9 / Ep: 7.",
           "description": "L",
@@ -310,7 +102,7 @@
         {
           "start": "2026-12-19T08:15:00+03:00",
           "stop": "2026-12-19T09:05:00+03:00",
-          "title": "Lost Places. S: 9 / Ep: 8.",
+          "title": "Lost Places - Folge 86. S: 9 / Ep: 8.",
           "description": "L",
           "category": null
         },
@@ -539,7 +331,7 @@
         {
           "start": "2026-12-20T09:05:00+03:00",
           "stop": "2026-12-20T10:00:00+03:00",
-          "title": "Mayday - Alarm im Cockpit. S: 21 / Ep: 10.",
+          "title": "Mayday. S: 21 / Ep: 10.",
           "description": "L",
           "category": null
         },
@@ -673,6 +465,235 @@
           "start": "2026-12-20T23:10:00+03:00",
           "stop": "2026-12-21T00:05:00+03:00",
           "title": "Lost Places. S: 10 / Ep: 9.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "programs": [
+        {
+          "start": "2026-12-21T00:05:00+03:00",
+          "stop": "2026-12-21T01:05:00+03:00",
+          "title": "Lost Places Folge 100. S: 10 / Ep: 10.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T01:05:00+03:00",
+          "stop": "2026-12-21T02:05:00+03:00",
+          "title": "Geschichte in Farbe. S: 1 / Ep: 1.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T02:05:00+03:00",
+          "stop": "2026-12-21T03:00:00+03:00",
+          "title": "Geschichte in Farbe. S: 1 / Ep: 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T03:00:00+03:00",
+          "stop": "2026-12-21T03:45:00+03:00",
+          "title": "Hitlerjugend - Vom Sportplatz an die Front. S: 1 / Ep: 1.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T03:45:00+03:00",
+          "stop": "2026-12-21T04:30:00+03:00",
+          "title": "Hitlerjugend - Vom Sportplatz an die Front. S: 1 / Ep: 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T04:30:00+03:00",
+          "stop": "2026-12-21T05:10:00+03:00",
+          "title": "Lost Places. S: 10 / Ep: 9.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T05:10:00+03:00",
+          "stop": "2026-12-21T05:55:00+03:00",
+          "title": "Lost Places Folge 100. S: 10 / Ep: 10.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T05:55:00+03:00",
+          "stop": "2026-12-21T06:40:00+03:00",
+          "title": "Geschichte in Farbe. S: 1 / Ep: 1.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T06:40:00+03:00",
+          "stop": "2026-12-21T07:30:00+03:00",
+          "title": "Geschichte in Farbe. S: 1 / Ep: 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T07:30:00+03:00",
+          "stop": "2026-12-21T08:15:00+03:00",
+          "title": "Hitlerjugend - Vom Sportplatz an die Front. S: 1 / Ep: 1.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T08:15:00+03:00",
+          "stop": "2026-12-21T09:05:00+03:00",
+          "title": "Hitlers Komplizen. S: 1 / Ep: 6.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T09:05:00+03:00",
+          "stop": "2026-12-21T09:30:00+03:00",
+          "title": "Border Patrol Neuseeland. S: 10 / Ep: 9.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T09:30:00+03:00",
+          "stop": "2026-12-21T09:55:00+03:00",
+          "title": "Border Patrol Neuseeland. S: 10 / Ep: 10.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T09:55:00+03:00",
+          "stop": "2026-12-21T10:25:00+03:00",
+          "title": "Border Patrol Neuseeland. S: 11 / Ep: 1.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T10:25:00+03:00",
+          "stop": "2026-12-21T10:55:00+03:00",
+          "title": "Border Patrol Neuseeland. S: 11 / Ep: 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T10:55:00+03:00",
+          "stop": "2026-12-21T11:50:00+03:00",
+          "title": "Lost Places. S: 10 / Ep: 3.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T11:50:00+03:00",
+          "stop": "2026-12-21T12:30:00+03:00",
+          "title": "Lost Places. S: 10 / Ep: 7.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T12:30:00+03:00",
+          "stop": "2026-12-21T13:20:00+03:00",
+          "title": "Lost Places. S: 10 / Ep: 4.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T13:20:00+03:00",
+          "stop": "2026-12-21T14:15:00+03:00",
+          "title": "Lost Places. S: 10 / Ep: 8.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T14:15:00+03:00",
+          "stop": "2026-12-21T15:10:00+03:00",
+          "title": "Lost Places. S: 10 / Ep: 9.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T15:10:00+03:00",
+          "stop": "2026-12-21T16:05:00+03:00",
+          "title": "Lost Places Folge 100. S: 10 / Ep: 10.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T16:05:00+03:00",
+          "stop": "2026-12-21T17:00:00+03:00",
+          "title": "Mayday. S: 21 / Ep: 10.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T17:00:00+03:00",
+          "stop": "2026-12-21T17:55:00+03:00",
+          "title": "Mayday. S: 22 / Ep: 3.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T17:55:00+03:00",
+          "stop": "2026-12-21T18:50:00+03:00",
+          "title": "Die Flugzeugbauer - Hightech-Flieger am Fließband.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T18:50:00+03:00",
+          "stop": "2026-12-21T19:45:00+03:00",
+          "title": "Hightech und Handarbeit - Der Bau eines Kreuzfahrtschiffes.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T19:45:00+03:00",
+          "stop": "2026-12-21T20:25:00+03:00",
+          "title": "Der Freizeitpark - Schuften für den großen Spaß.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T20:25:00+03:00",
+          "stop": "2026-12-21T20:50:00+03:00",
+          "title": "Border Patrol Südamerika. S: 1 / Ep: 1.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T20:50:00+03:00",
+          "stop": "2026-12-21T21:20:00+03:00",
+          "title": "Border Patrol Südamerika. S: 1 / Ep: 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T21:20:00+03:00",
+          "stop": "2026-12-21T21:45:00+03:00",
+          "title": "Border Patrol Südamerika. S: 1 / Ep: 3.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T21:45:00+03:00",
+          "stop": "2026-12-21T22:15:00+03:00",
+          "title": "Border Patrol Südamerika. S: 1 / Ep: 4.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T22:15:00+03:00",
+          "stop": "2026-12-21T23:10:00+03:00",
+          "title": "Geheime Nazi-Expeditionen.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T23:10:00+03:00",
+          "stop": "2026-12-22T00:05:00+03:00",
+          "title": "Ein Mann. Ein Motor. Eine Legende. - AMG.",
           "description": "L",
           "category": null
         }
