@@ -8,67 +8,20 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-19T05:19:19.930206+00:00",
+  "generatedAt": "2026-12-20T05:09:01.406815+00:00",
   "available": true,
   "programmeCount": 10,
   "days": [
     {
-      "date": "2026-12-19",
-      "programs": [
-        {
-          "start": "2026-12-19T03:00:00+03:00",
-          "stop": "2026-12-19T04:00:00+03:00",
-          "title": "Пой со мной.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T04:00:00+03:00",
-          "stop": "2026-12-19T11:00:00+03:00",
-          "title": "Лови ритм.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T11:00:00+03:00",
-          "stop": "2026-12-19T15:00:00+03:00",
-          "title": "100% хит.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T15:00:00+03:00",
-          "stop": "2026-12-19T16:00:00+03:00",
-          "title": "Горячая премьера.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T16:00:00+03:00",
-          "stop": "2026-12-19T22:00:00+03:00",
-          "title": "100% Хит.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T22:00:00+03:00",
-          "stop": "2026-12-19T23:00:00+03:00",
-          "title": "Лучшее из нового.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T23:00:00+03:00",
-          "stop": "2026-12-20T03:00:00+03:00",
-          "title": "Крутой Хит.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
-    {
       "date": "2026-12-20",
       "programs": [
+        {
+          "start": "2026-12-20T00:00:00+03:00",
+          "stop": "2026-12-20T03:00:00+03:00",
+          "title": "Крутой хит.",
+          "description": "L",
+          "category": null
+        },
         {
           "start": "2026-12-20T03:00:00+03:00",
           "stop": "2026-12-20T04:00:00+03:00",
@@ -85,8 +38,55 @@
         },
         {
           "start": "2026-12-20T11:00:00+03:00",
-          "stop": "2026-12-20T12:00:00+03:00",
+          "stop": "2026-12-20T15:00:00+03:00",
           "title": "100% хит.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T15:00:00+03:00",
+          "stop": "2026-12-20T16:00:00+03:00",
+          "title": "Горячая премьера.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T16:00:00+03:00",
+          "stop": "2026-12-20T22:00:00+03:00",
+          "title": "100% Хит.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T22:00:00+03:00",
+          "stop": "2026-12-20T23:00:00+03:00",
+          "title": "Лучшее из нового.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T23:00:00+03:00",
+          "stop": "2026-12-21T03:00:00+03:00",
+          "title": "Крутой Хит.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "programs": [
+        {
+          "start": "2026-12-21T03:00:00+03:00",
+          "stop": "2026-12-21T04:00:00+03:00",
+          "title": "Пой со мной.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-21T04:00:00+03:00",
+          "stop": "2026-12-21T05:00:00+03:00",
+          "title": "Лови ритм.",
           "description": "L",
           "category": null
         }

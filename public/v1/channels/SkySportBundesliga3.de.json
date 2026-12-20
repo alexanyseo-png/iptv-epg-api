@@ -8,65 +8,49 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-19T05:19:19.930206+00:00",
+  "generatedAt": "2026-12-20T05:09:01.406815+00:00",
   "available": true,
-  "programmeCount": 8,
+  "programmeCount": 5,
   "days": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "programs": [
         {
-          "start": "2026-12-19T00:30:00+03:00",
-          "stop": "2026-12-19T08:00:00+03:00",
+          "start": "2026-12-20T08:00:00+03:00",
+          "stop": "2026-12-20T14:30:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-19T08:00:00+03:00",
-          "stop": "2026-12-19T14:10:00+03:00",
-          "title": "Sendepause",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T14:10:00+03:00",
-          "stop": "2026-12-19T14:30:00+03:00",
+          "start": "2026-12-20T14:30:00+03:00",
+          "stop": "2026-12-20T15:00:00+03:00",
           "title": "⋗ 2. Bundesliga",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-19T14:30:00+03:00",
-          "stop": "2026-12-19T17:00:00+03:00",
-          "title": "⋗ 2. BL: FC St. Pauli – Hertha BSC, 16. Spieltag",
+          "start": "2026-12-20T15:00:00+03:00",
+          "stop": "2026-12-20T17:30:00+03:00",
+          "title": "⋗ 2. BL: 1. FC Heidenheim – Eintracht Braunschweig, 16. Spieltag",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-19T17:00:00+03:00",
-          "stop": "2026-12-19T17:15:00+03:00",
-          "title": "⋗ BL: ELV – HSV: NEO.bet Countdown, 14. Spieltag",
+          "start": "2026-12-20T17:30:00+03:00",
+          "stop": "2026-12-21T08:00:00+03:00",
+          "title": "Sendepause",
           "description": "L",
           "category": null
-        },
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "programs": [
         {
-          "start": "2026-12-19T17:15:00+03:00",
-          "stop": "2026-12-19T19:45:00+03:00",
-          "title": "⋗ BL: SV Elversberg – Hamburger SV, 14. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T19:45:00+03:00",
-          "stop": "2026-12-19T23:15:00+03:00",
-          "title": "⋗ BL: Tactical Feed: RBL – BVB, 14. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T23:15:00+03:00",
-          "stop": "2026-12-20T08:00:00+03:00",
+          "start": "2026-12-21T08:00:00+03:00",
+          "stop": "2026-12-22T08:00:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null

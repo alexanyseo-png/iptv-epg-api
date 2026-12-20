@@ -8,65 +8,56 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-19T05:19:19.930206+00:00",
+  "generatedAt": "2026-12-20T05:09:01.406815+00:00",
   "available": true,
-  "programmeCount": 8,
+  "programmeCount": 6,
   "days": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "programs": [
         {
-          "start": "2026-12-19T01:15:00+03:00",
-          "stop": "2026-12-19T08:00:00+03:00",
+          "start": "2026-12-20T08:00:00+03:00",
+          "stop": "2026-12-20T14:30:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-19T08:00:00+03:00",
-          "stop": "2026-12-19T15:40:00+03:00",
+          "start": "2026-12-20T14:30:00+03:00",
+          "stop": "2026-12-20T15:00:00+03:00",
+          "title": "⋗ 2. Bundesliga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T15:00:00+03:00",
+          "stop": "2026-12-20T17:30:00+03:00",
+          "title": "⋗ 2. BL: Sonntags-Konferenz, 16. Spieltag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T17:30:00+03:00",
+          "stop": "2026-12-20T18:45:00+03:00",
+          "title": "⋗ 2. BL Alle Spiele, alle Tore: Die Highlight-Show, 16. Spieltag, Sonntag",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-20T18:45:00+03:00",
+          "stop": "2026-12-21T08:00:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null
-        },
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "programs": [
         {
-          "start": "2026-12-19T15:40:00+03:00",
-          "stop": "2026-12-19T16:00:00+03:00",
-          "title": "⋗ Bundesliga",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T16:00:00+03:00",
-          "stop": "2026-12-19T17:00:00+03:00",
-          "title": "⋗ BL: NEO.bet Countdown, 14. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T17:00:00+03:00",
-          "stop": "2026-12-19T17:15:00+03:00",
-          "title": "⋗ BL: B04 – SGE: NEO.bet Countdown, 14. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T17:15:00+03:00",
-          "stop": "2026-12-19T19:45:00+03:00",
-          "title": "⋗ BL: Bayer Leverkusen – Eintracht Frankfurt, 14. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T19:45:00+03:00",
-          "stop": "2026-12-19T23:15:00+03:00",
-          "title": "⋗ BL: RB Leipzig – Borussia Dortmund, tipico Topspiel der Woche, 14. Spieltag",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-19T23:15:00+03:00",
-          "stop": "2026-12-20T08:00:00+03:00",
+          "start": "2026-12-21T08:00:00+03:00",
+          "stop": "2026-12-22T08:00:00+03:00",
           "title": "Sendepause",
           "description": "L",
           "category": null
