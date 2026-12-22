@@ -8,50 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-22T00:41:21.330889+00:00",
+  "generatedAt": "2026-12-22T23:11:50.279273+00:00",
   "available": true,
-  "programmeCount": 10,
+  "programmeCount": 6,
   "days": [
-    {
-      "date": "2026-12-22",
-      "programs": [
-        {
-          "start": "2026-12-22T00:00:00+03:00",
-          "stop": "2026-12-22T03:00:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-22T03:00:00+03:00",
-          "stop": "2026-12-22T05:00:00+03:00",
-          "title": "NCAA. Lafayette – Richmond",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-22T05:00:00+03:00",
-          "stop": "2026-12-22T19:50:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-22T19:50:00+03:00",
-          "stop": "2026-12-22T22:00:00+03:00",
-          "title": "Eurocup. Lietkabelis – Botevgrad",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-22T22:00:00+03:00",
-          "stop": "2026-12-23T00:00:00+03:00",
-          "title": "Перерыв в программе",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-23",
       "programs": [
@@ -65,7 +25,7 @@
         {
           "start": "2026-12-23T18:45:00+03:00",
           "stop": "2026-12-23T21:15:00+03:00",
-          "title": "Basketbols: Eirolīga. Dubai – Panathinaikos",
+          "title": "EuroLeague. Dubai – Panathinaikos",
           "description": "L",
           "category": null
         },
@@ -79,7 +39,7 @@
         {
           "start": "2026-12-23T21:40:00+03:00",
           "stop": "2026-12-24T00:15:00+03:00",
-          "title": "Hokejs: Šveices Nacionālā līga. Bern – FR Gotteron",
+          "title": "Switzerland National League. Bern – FR Gotteron",
           "description": "L",
           "category": null
         }
@@ -91,6 +51,18 @@
         {
           "start": "2026-12-24T00:15:00+03:00",
           "stop": "2026-12-25T00:00:00+03:00",
+          "title": "Перерыв в программе",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "programs": [
+        {
+          "start": "2026-12-25T00:00:00+03:00",
+          "stop": "2026-12-26T00:00:00+03:00",
           "title": "Перерыв в программе",
           "description": "L",
           "category": null
