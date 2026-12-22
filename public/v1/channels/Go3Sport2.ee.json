@@ -8,80 +8,272 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-21T05:46:19.936196+00:00",
+  "generatedAt": "2026-12-22T00:41:21.330889+00:00",
   "available": true,
-  "programmeCount": 10,
+  "programmeCount": 36,
   "days": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "programs": [
         {
-          "start": "2026-12-21T00:45:00+03:00",
-          "stop": "2026-12-21T01:35:00+03:00",
-          "title": "IBSF bobsleja Pasaules kauss: Cortina d'Ampezzo. Divnieki. 1. brauciens (S)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T01:35:00+03:00",
-          "stop": "2026-12-21T02:30:00+03:00",
-          "title": "IBSF bobsleja Pasaules kauss: Cortina d'Ampezzo. Divnieki. 2. brauciens (S)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T02:30:00+03:00",
-          "stop": "2026-12-21T03:20:00+03:00",
-          "title": "IBSF bobsleja Pasaules kauss: Cortina d'Ampezzo. Četrinieki. 2. brauciens (V)",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T03:20:00+03:00",
-          "stop": "2026-12-21T06:00:00+03:00",
+          "start": "2026-12-22T00:30:00+03:00",
+          "stop": "2026-12-22T02:25:00+03:00",
           "title": "Basketball – NCAA. Houston – Florida State",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T06:00:00+03:00",
-          "stop": "2026-12-21T08:00:00+03:00",
-          "title": "Futbols: La Liga. Deportivo – Real Madrid",
+          "start": "2026-12-22T02:25:00+03:00",
+          "stop": "2026-12-22T05:45:00+03:00",
+          "title": "MMA: ONE Championship",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T08:00:00+03:00",
-          "stop": "2026-12-21T10:00:00+03:00",
-          "title": "Basketbols: Eirolīga. Olympiacos – Partizan",
+          "start": "2026-12-22T05:45:00+03:00",
+          "stop": "2026-12-22T08:00:00+03:00",
+          "title": "Basketbols. NBA. Trail Blazers – Hornets",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T10:00:00+03:00",
-          "stop": "2026-12-21T12:00:00+03:00",
+          "start": "2026-12-22T08:00:00+03:00",
+          "stop": "2026-12-22T10:20:00+03:00",
+          "title": "Basketbols. NBA. Rockets – Raptors",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T10:20:00+03:00",
+          "stop": "2026-12-22T12:15:00+03:00",
+          "title": "Basketball – NCAA. Florida A&M – Florida",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T12:15:00+03:00",
+          "stop": "2026-12-22T14:10:00+03:00",
+          "title": "Basketball – NCAA. Lafayette – Richmond",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T14:10:00+03:00",
+          "stop": "2026-12-22T15:30:00+03:00",
+          "title": "IBSF skeletona Pasaules kauss: Cortina d'Ampezzo. Komandas sacīkstes",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T15:30:00+03:00",
+          "stop": "2026-12-22T17:30:00+03:00",
+          "title": "Hokejs: Šveices Nacionālā līga. Ambri-Piotta – ZSC Lions",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T17:30:00+03:00",
+          "stop": "2026-12-22T19:50:00+03:00",
+          "title": "Basketbols. NBA. Knicks – Cavaliers",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T19:50:00+03:00",
+          "stop": "2026-12-22T22:00:00+03:00",
+          "title": "Basketbols. FIBA Čempionu līga. Sabah – Rytas Vilnius",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T22:00:00+03:00",
+          "stop": "2026-12-23T00:15:00+03:00",
+          "title": "Basketbols: Eirolīga. FC Bayern – Olympiacos",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "programs": [
+        {
+          "start": "2026-12-23T00:15:00+03:00",
+          "stop": "2026-12-23T02:15:00+03:00",
+          "title": "Basketbols. ULEB Eirokauss. Lietkabelis – Botevgrad",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T02:15:00+03:00",
+          "stop": "2026-12-23T04:15:00+03:00",
+          "title": "Basketbols. ULEB Eirokauss. Neptunas – Buducnost",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T04:15:00+03:00",
+          "stop": "2026-12-23T06:30:00+03:00",
+          "title": "Basketbols: Eirolīga. Besiktas – Fenerbahce",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T06:30:00+03:00",
+          "stop": "2026-12-23T09:00:00+03:00",
+          "title": "Basketbols. NBA. Mavericks – Warriors",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T09:00:00+03:00",
+          "stop": "2026-12-23T11:05:00+03:00",
+          "title": "Hokejs: NHL. Floridas «Panthers» – Kalgari «Flames»",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T11:05:00+03:00",
+          "stop": "2026-12-23T13:05:00+03:00",
           "title": "Futbols. Bundeslīga. Freiburg – Stuttgart",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T12:00:00+03:00",
-          "stop": "2026-12-21T13:54:00+03:00",
-          "title": "Futbols: La Liga. Celta – Atletico Madrid",
+          "start": "2026-12-23T13:05:00+03:00",
+          "stop": "2026-12-23T15:10:00+03:00",
+          "title": "Basketbols: Eirolīga. Virtus – Real Madrid",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T13:54:00+03:00",
-          "stop": "2026-12-21T15:50:00+03:00",
-          "title": "Basketbols: ACB līga. Bilbao Basket – Barcelona",
+          "start": "2026-12-23T15:10:00+03:00",
+          "stop": "2026-12-23T17:05:00+03:00",
+          "title": "Basketball – NCAA. Indiana State – Kansas",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T15:50:00+03:00",
-          "stop": "2026-12-21T17:45:00+03:00",
-          "title": "Basketbols: ACB līga. R13 Zaragoza – Real Madrid 20/12/26",
+          "start": "2026-12-23T17:05:00+03:00",
+          "stop": "2026-12-23T19:20:00+03:00",
+          "title": "Basketbols. NBA. Pistons – Thunder",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T19:20:00+03:00",
+          "stop": "2026-12-23T21:45:00+03:00",
+          "title": "Basketbols. ULEB Eirokauss. Siauliai – Turk Telekom",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T21:45:00+03:00",
+          "stop": "2026-12-24T00:15:00+03:00",
+          "title": "Basketbols: Eirolīga. Crvena Zvezda – Baskonia",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "programs": [
+        {
+          "start": "2026-12-24T00:15:00+03:00",
+          "stop": "2026-12-24T01:25:00+03:00",
+          "title": "IBSF skeletona Pasaules kauss: Cortina d'Ampezzo. 1. brauciens (V)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T01:25:00+03:00",
+          "stop": "2026-12-24T02:15:00+03:00",
+          "title": "IBSF skeletona Pasaules kauss: Cortina d'Ampezzo. 2. brauciens (V)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T02:15:00+03:00",
+          "stop": "2026-12-24T03:30:00+03:00",
+          "title": "IBSF skeletona Pasaules kauss: Cortina d'Ampezzo. Komandas sacīkstes",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T03:30:00+03:00",
+          "stop": "2026-12-24T06:00:00+03:00",
+          "title": "Basketbols. NBA. Kings – Heat",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T06:00:00+03:00",
+          "stop": "2026-12-24T08:00:00+03:00",
+          "title": "Basketbols: Eirolīga. FC Bayern – Olympiacos",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T08:00:00+03:00",
+          "stop": "2026-12-24T09:55:00+03:00",
+          "title": "Basketball – NCAA. Illinois – Missouri",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T09:55:00+03:00",
+          "stop": "2026-12-24T11:50:00+03:00",
+          "title": "Basketball – NCAA. Lafayette – Richmond",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T11:50:00+03:00",
+          "stop": "2026-12-24T13:50:00+03:00",
+          "title": "Basketbols. NBA. Pistons – Thunder",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T13:50:00+03:00",
+          "stop": "2026-12-24T15:50:00+03:00",
+          "title": "Basketbols. NBA. Mavericks – Warriors",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T15:50:00+03:00",
+          "stop": "2026-12-24T17:50:00+03:00",
+          "title": "Basketbols. ULEB Eirokauss. Neptunas – Buducnost",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T17:50:00+03:00",
+          "stop": "2026-12-24T19:50:00+03:00",
+          "title": "Basketbols. ULEB Eirokauss. «Rīgas Zeļļi» – Jeruzālemes «Hapoel»",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T19:50:00+03:00",
+          "stop": "2026-12-24T21:50:00+03:00",
+          "title": "Basketbols: Eirolīga",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T21:50:00+03:00",
+          "stop": "2026-12-24T23:50:00+03:00",
+          "title": "Basketbols: Eirolīga. FC Bayern – Olympiacos",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T23:50:00+03:00",
+          "stop": "2026-12-25T01:50:00+03:00",
+          "title": "Basketbols. NBA. Kings – Heat",
           "description": "L",
           "category": null
         }

@@ -8,65 +8,306 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-21T05:46:19.936196+00:00",
+  "generatedAt": "2026-12-22T00:41:21.330889+00:00",
   "available": true,
-  "programmeCount": 8,
+  "programmeCount": 41,
   "days": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "programs": [
         {
-          "start": "2026-12-21T02:30:00+03:00",
-          "stop": "2026-12-21T06:10:00+03:00",
-          "title": "Бокс голыми кулаками. BKB 34 в Лондоне, Великобритания",
+          "start": "2026-12-22T00:15:00+03:00",
+          "stop": "2026-12-22T02:00:00+03:00",
+          "title": "Бокс. Underground Boxing Night 2023 ┊ 1",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T06:10:00+03:00",
-          "stop": "2026-12-21T07:20:00+03:00",
+          "start": "2026-12-22T02:00:00+03:00",
+          "stop": "2026-12-22T04:25:00+03:00",
+          "title": "Смешанные единоборства. Centurion FC 22 в Сан-Паулу, Бразилия",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T04:25:00+03:00",
+          "stop": "2026-12-22T05:10:00+03:00",
+          "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T05:10:00+03:00",
+          "stop": "2026-12-22T06:35:00+03:00",
           "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 3",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T07:20:00+03:00",
-          "stop": "2026-12-21T07:35:00+03:00",
-          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 90",
+          "start": "2026-12-22T06:35:00+03:00",
+          "stop": "2026-12-22T07:25:00+03:00",
+          "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 2",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T07:35:00+03:00",
-          "stop": "2026-12-21T07:45:00+03:00",
-          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 92",
+          "start": "2026-12-22T07:25:00+03:00",
+          "stop": "2026-12-22T08:00:00+03:00",
+          "title": "UK Wrestling Showdown ┊ 21",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T07:45:00+03:00",
-          "stop": "2026-12-21T08:00:00+03:00",
-          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 93",
+          "start": "2026-12-22T08:00:00+03:00",
+          "stop": "2026-12-22T12:10:00+03:00",
+          "title": "Бокс. ESPN Africa Boxing 22",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T08:00:00+03:00",
-          "stop": "2026-12-21T10:10:00+03:00",
-          "title": "Кикбоксинг. Colosseum Tournament 36 в Ботошани, Румыния",
+          "start": "2026-12-22T12:10:00+03:00",
+          "stop": "2026-12-22T14:00:00+03:00",
+          "title": "Кикбоксинг. Enfusion Talents 112 Дордрехте, Нидерланды",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T10:10:00+03:00",
-          "stop": "2026-12-21T13:05:00+03:00",
+          "start": "2026-12-22T14:00:00+03:00",
+          "stop": "2026-12-22T17:15:00+03:00",
+          "title": "Кикбоксинг. WGP Kickboxing Brazil 3 ┊ 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T17:15:00+03:00",
+          "stop": "2026-12-22T17:30:00+03:00",
+          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 95",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T17:30:00+03:00",
+          "stop": "2026-12-22T19:15:00+03:00",
+          "title": "Кикбоксинг. ECE 12 в Алкмаре, Нидерланды",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T19:15:00+03:00",
+          "stop": "2026-12-22T21:00:00+03:00",
+          "title": "Бокс. Underground Boxing Night 2023 ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T21:00:00+03:00",
+          "stop": "2026-12-23T00:10:00+03:00",
+          "title": "Боевые искусства. Mix Fight Gala 42 во Франкфурте, Германия",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "programs": [
+        {
+          "start": "2026-12-23T00:10:00+03:00",
+          "stop": "2026-12-23T02:55:00+03:00",
+          "title": "Смешанные единоборства. Lux Fight League 031 в Мехико, Мексика",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T02:55:00+03:00",
+          "stop": "2026-12-23T05:50:00+03:00",
           "title": "Кикбоксинг. King of Kings Hero's в Хендеке, Турция. Мировой Гран-при ┊ 1",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T13:05:00+03:00",
-          "stop": "2026-12-21T17:15:00+03:00",
+          "start": "2026-12-23T05:50:00+03:00",
+          "stop": "2026-12-23T06:00:00+03:00",
+          "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T06:00:00+03:00",
+          "stop": "2026-12-23T06:50:00+03:00",
+          "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 5",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T06:50:00+03:00",
+          "stop": "2026-12-23T07:25:00+03:00",
+          "title": "UK Wrestling Showdown ┊ 20",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T07:25:00+03:00",
+          "stop": "2026-12-23T07:35:00+03:00",
+          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 92",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T07:35:00+03:00",
+          "stop": "2026-12-23T07:50:00+03:00",
+          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 93",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T07:50:00+03:00",
+          "stop": "2026-12-23T08:00:00+03:00",
+          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 94",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T08:00:00+03:00",
+          "stop": "2026-12-23T11:10:00+03:00",
+          "title": "Боевые искусства. Mix Fight Gala 42 во Франкфурте, Германия",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T11:10:00+03:00",
+          "stop": "2026-12-23T14:25:00+03:00",
+          "title": "Кикбоксинг. WGP Kickboxing Brazil 3 ┊ 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T14:25:00+03:00",
+          "stop": "2026-12-23T17:05:00+03:00",
+          "title": "Бокс. LNK Boxing Night 6 в Риге, Латвия",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T17:05:00+03:00",
+          "stop": "2026-12-23T18:50:00+03:00",
+          "title": "Бокс. Underground Boxing Night 2023 ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T18:50:00+03:00",
+          "stop": "2026-12-23T21:00:00+03:00",
+          "title": "Кикбоксинг. Colosseum Tournament 36 в Ботошани, Румыния",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T21:00:00+03:00",
+          "stop": "2026-12-23T22:55:00+03:00",
+          "title": "Кикбоксинг. King of Kings World Series в Хельсинки, Финляндия",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T22:55:00+03:00",
+          "stop": "2026-12-24T00:55:00+03:00",
+          "title": "Кикбоксинг. King of Kings World Series в Вильнюсе, Литва",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "programs": [
+        {
+          "start": "2026-12-24T00:55:00+03:00",
+          "stop": "2026-12-24T05:00:00+03:00",
+          "title": "Бокс голыми кулаками. BKB 34 в Лондоне, Великобритания",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T05:00:00+03:00",
+          "stop": "2026-12-24T05:50:00+03:00",
+          "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T05:50:00+03:00",
+          "stop": "2026-12-24T06:35:00+03:00",
+          "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 5",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T06:35:00+03:00",
+          "stop": "2026-12-24T07:15:00+03:00",
+          "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T07:15:00+03:00",
+          "stop": "2026-12-24T07:50:00+03:00",
+          "title": "UK Wrestling Showdown ┊ 22",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T07:50:00+03:00",
+          "stop": "2026-12-24T08:00:00+03:00",
+          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 96",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T08:00:00+03:00",
+          "stop": "2026-12-24T10:15:00+03:00",
+          "title": "Кикбоксинг. King of Kings Hero's в Никосии, Кипр. Мировой Гран-при ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T10:15:00+03:00",
+          "stop": "2026-12-24T12:00:00+03:00",
+          "title": "Бокс. Underground Boxing Night 2023 ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T12:00:00+03:00",
+          "stop": "2026-12-24T14:10:00+03:00",
+          "title": "Кикбоксинг. Colosseum Tournament 36 в Ботошани, Румыния",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T14:10:00+03:00",
+          "stop": "2026-12-24T15:55:00+03:00",
+          "title": "Кикбоксинг. ECE 12 в Алкмаре, Нидерланды",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T15:55:00+03:00",
+          "stop": "2026-12-24T17:45:00+03:00",
+          "title": "Кикбоксинг. Enfusion Talents 112 Дордрехте, Нидерланды",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T17:45:00+03:00",
+          "stop": "2026-12-24T21:00:00+03:00",
+          "title": "Кикбоксинг. WGP Kickboxing Brazil 3 ┊ 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T21:00:00+03:00",
+          "stop": "2026-12-25T01:10:00+03:00",
           "title": "Бокс. ESPN Africa Boxing 22",
           "description": "L",
           "category": null

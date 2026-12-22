@@ -8,113 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-21T05:46:19.936196+00:00",
+  "generatedAt": "2026-12-22T00:41:21.330889+00:00",
   "available": true,
-  "programmeCount": 42,
+  "programmeCount": 33,
   "days": [
-    {
-      "date": "2026-12-21",
-      "programs": [
-        {
-          "start": "2026-12-21T00:00:00+03:00",
-          "stop": "2026-12-21T01:00:00+03:00",
-          "title": "DELUXE 2000.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T01:00:00+03:00",
-          "stop": "2026-12-21T02:00:00+03:00",
-          "title": "Jukebox.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T02:00:00+03:00",
-          "stop": "2026-12-21T03:00:00+03:00",
-          "title": "LOVE HITS ONLY.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T03:00:00+03:00",
-          "stop": "2026-12-21T05:00:00+03:00",
-          "title": "SEXY HITS ONLY.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T05:00:00+03:00",
-          "stop": "2026-12-21T08:00:00+03:00",
-          "title": "GOOD NIGHT DELUXE.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T08:00:00+03:00",
-          "stop": "2026-12-21T10:00:00+03:00",
-          "title": "MORNING SHOW.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T10:00:00+03:00",
-          "stop": "2026-12-21T12:00:00+03:00",
-          "title": "YOU DELUXE.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T12:00:00+03:00",
-          "stop": "2026-12-21T13:00:00+03:00",
-          "title": "COUNTDOWN DELUXE.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T13:00:00+03:00",
-          "stop": "2026-12-21T16:00:00+03:00",
-          "title": "HITS ONLY.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T16:00:00+03:00",
-          "stop": "2026-12-21T18:00:00+03:00",
-          "title": "TOP 25.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T18:00:00+03:00",
-          "stop": "2026-12-21T19:00:00+03:00",
-          "title": "UPDATE DELUXE CLASSICS.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T19:00:00+03:00",
-          "stop": "2026-12-21T21:00:00+03:00",
-          "title": "YOU DELUXE.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T21:00:00+03:00",
-          "stop": "2026-12-21T22:00:00+03:00",
-          "title": "COUNTDOWN DELUXE.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T22:00:00+03:00",
-          "stop": "2026-12-22T00:00:00+03:00",
-          "title": "ALBUM CHARTS TOP 25.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-22",
       "programs": [
@@ -316,6 +213,46 @@
           "start": "2026-12-23T22:00:00+03:00",
           "stop": "2026-12-24T00:00:00+03:00",
           "title": "RETRO CHARTS.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "programs": [
+        {
+          "start": "2026-12-24T00:00:00+03:00",
+          "stop": "2026-12-24T01:00:00+03:00",
+          "title": "80S EXTREME.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T01:00:00+03:00",
+          "stop": "2026-12-24T02:00:00+03:00",
+          "title": "ROCK DELUXE.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T02:00:00+03:00",
+          "stop": "2026-12-24T03:00:00+03:00",
+          "title": "ROCK DELUXE.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T03:00:00+03:00",
+          "stop": "2026-12-24T20:00:00+03:00",
+          "title": "XMAS HITS ONLY.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T20:00:00+03:00",
+          "stop": "2026-12-25T00:00:00+03:00",
+          "title": "FIREPLACE.",
           "description": "L",
           "category": null
         }

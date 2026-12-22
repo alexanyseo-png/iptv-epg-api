@@ -8,94 +8,335 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-21T05:46:19.936196+00:00",
+  "generatedAt": "2026-12-22T00:41:21.330889+00:00",
   "available": true,
-  "programmeCount": 12,
+  "programmeCount": 45,
   "days": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "programs": [
         {
-          "start": "2026-12-21T00:20:00+03:00",
-          "stop": "2026-12-21T02:25:00+03:00",
+          "start": "2026-12-22T00:20:00+03:00",
+          "stop": "2026-12-22T02:15:00+03:00",
+          "title": "Hartes Deutschland – Leben im Brennpunkt 4 ┊ 4 – Frankfurt",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T02:15:00+03:00",
+          "stop": "2026-12-22T03:25:00+03:00",
+          "title": "Der Promihof 2 ┊ 16",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T03:25:00+03:00",
+          "stop": "2026-12-22T04:25:00+03:00",
+          "title": "Der Promihof 2 ┊ 17",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T04:25:00+03:00",
+          "stop": "2026-12-22T05:20:00+03:00",
+          "title": "Der Promihof 2 ┊ 18",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T05:20:00+03:00",
+          "stop": "2026-12-22T07:35:00+03:00",
+          "title": "Hartes Deutschland – Leben im Brennpunkt 8 ┊ 4 – Ruhrgebiet",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T07:35:00+03:00",
+          "stop": "2026-12-22T08:25:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 13 ┊ 5 – Sükrü bei Tina",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T08:25:00+03:00",
+          "stop": "2026-12-22T09:25:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 5 ┊ 1 – Unser Keller platzt aus allen Nähten! Antoine bei Astrid – Teil 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T09:25:00+03:00",
+          "stop": "2026-12-22T10:25:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 5 ┊ 2 – Antoine bei Astrid – Teil 2 Mein Mann hat wahre Kunst gesammelt! Mir wird das alles zu viel! – Teil 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T10:25:00+03:00",
+          "stop": "2026-12-22T11:25:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 9 ┊ 19 – Sükrü bei Karin",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T11:25:00+03:00",
+          "stop": "2026-12-22T12:25:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 13 ┊ 8 – Mauro bei Norbert",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T12:25:00+03:00",
+          "stop": "2026-12-22T13:25:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 13 ┊ 9 – Otto bei Michael und Verena",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T13:25:00+03:00",
+          "stop": "2026-12-22T15:25:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 20 ┊ 18 – Sükrü, Mauro und Otto bei Michael",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T15:25:00+03:00",
+          "stop": "2026-12-22T16:20:00+03:00",
+          "title": "Der Promi-Trödeltrupp ┊ 4 – Olivia Jones: Zu viel Glitzer, zu wenig Platz!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T16:20:00+03:00",
+          "stop": "2026-12-22T18:20:00+03:00",
+          "title": "Hartz und herzlich 6 ┊ 7 – Rückkehr nach Krefeld",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T18:20:00+03:00",
+          "stop": "2026-12-22T20:15:00+03:00",
+          "title": "Hartz und herzlich 6 ┊ 8 – Rückkehr nach Krefeld",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T20:15:00+03:00",
+          "stop": "2026-12-22T22:15:00+03:00",
+          "title": "Hartz und herzlich 6 ┊ 9 – Rückkehr nach Krefeld",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T22:15:00+03:00",
+          "stop": "2026-12-23T00:15:00+03:00",
+          "title": "Armes Deutschland – Stempeln oder abrackern? 12 ┊ 3 – Carola zurück auf der Straße",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "programs": [
+        {
+          "start": "2026-12-23T00:15:00+03:00",
+          "stop": "2026-12-23T02:15:00+03:00",
+          "title": "Hartz und herzlich 8 ┊ 11 – Kassel",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T02:15:00+03:00",
+          "stop": "2026-12-23T04:00:00+03:00",
+          "title": "Hartz und herzlich 8 ┊ 12 – Kassel",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T04:00:00+03:00",
+          "stop": "2026-12-23T05:40:00+03:00",
+          "title": "Armes Deutschland – Stempeln oder abrackern? 12 ┊ 3 – Carola zurück auf der Straße",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T05:40:00+03:00",
+          "stop": "2026-12-23T07:30:00+03:00",
+          "title": "Hartz und herzlich 8 ┊ 11 – Kassel",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T07:30:00+03:00",
+          "stop": "2026-12-23T08:25:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 13 ┊ 6 – Sükrü bei Heidi",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T08:25:00+03:00",
+          "stop": "2026-12-23T09:20:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 5 ┊ 3 – Mein Mann hat wahre Kunst gesammelt! Mir wird das alles zu viel! – Teil 2 Ich muss mit meiner Vergangenheit abschließen! – Teil 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T09:20:00+03:00",
+          "stop": "2026-12-23T10:20:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 5 ┊ 4 – Ich muss mit meiner Vergangenheit abschließen! – Teil 2 Ich erwarte mir einen Verkaufserlös in Höhe von 15 000 Euro!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T10:20:00+03:00",
+          "stop": "2026-12-23T11:20:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 9 ┊ 20 – Mauro bei Bruno, Lilly, Ute und Christian",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T11:20:00+03:00",
+          "stop": "2026-12-23T12:20:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 13 ┊ 10 – Andreas bei Hans-Jürgen",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T12:20:00+03:00",
+          "stop": "2026-12-23T13:20:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 13 ┊ 11 – Mauro bei Peter",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T13:20:00+03:00",
+          "stop": "2026-12-23T14:20:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 13 ┊ 12 – Mauro bei Björn",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T14:20:00+03:00",
+          "stop": "2026-12-23T15:20:00+03:00",
+          "title": "Der Trödeltrupp – Das Geld liegt im Keller 13 ┊ 13 – Sükrü bei Sascha",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T15:20:00+03:00",
+          "stop": "2026-12-23T16:15:00+03:00",
+          "title": "Der Promi-Trödeltrupp ┊ 9 – Otto und Joey Kelly: Trödeln bis ans Limit",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T16:15:00+03:00",
+          "stop": "2026-12-23T18:15:00+03:00",
+          "title": "Hartz und herzlich 6 ┊ 13 – Das Wiedersehen",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T18:15:00+03:00",
+          "stop": "2026-12-23T20:15:00+03:00",
+          "title": "Hartz und herzlich 6 ┊ 14 – Das Wiedersehen",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T20:15:00+03:00",
+          "stop": "2026-12-23T22:15:00+03:00",
+          "title": "Hartz und herzlich 6 ┊ 15 – Das Wiedersehen",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T22:15:00+03:00",
+          "stop": "2026-12-24T00:00:00+03:00",
+          "title": "The Expendables",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "programs": [
+        {
+          "start": "2026-12-24T00:00:00+03:00",
+          "stop": "2026-12-24T01:45:00+03:00",
+          "title": "Bad Santa 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T01:45:00+03:00",
+          "stop": "2026-12-24T03:35:00+03:00",
+          "title": "There's Something In the Barn",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T03:35:00+03:00",
+          "stop": "2026-12-24T05:20:00+03:00",
           "title": "Das Erwachen der Jägerin",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T02:25:00+03:00",
-          "stop": "2026-12-21T04:10:00+03:00",
-          "title": "The One: Die einzige Überlebende",
+          "start": "2026-12-24T05:20:00+03:00",
+          "stop": "2026-12-24T07:50:00+03:00",
+          "title": "The Binge",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T04:10:00+03:00",
-          "stop": "2026-12-21T06:05:00+03:00",
-          "title": "Total Recall",
+          "start": "2026-12-24T07:50:00+03:00",
+          "stop": "2026-12-24T11:45:00+03:00",
+          "title": "Heidi ┊ 1",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T06:05:00+03:00",
-          "stop": "2026-12-21T07:45:00+03:00",
-          "title": "Bad Moms 2",
+          "start": "2026-12-24T11:45:00+03:00",
+          "stop": "2026-12-24T14:05:00+03:00",
+          "title": "Bridget Jones' Baby",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T07:45:00+03:00",
-          "stop": "2026-12-21T08:30:00+03:00",
-          "title": "Der Trödeltrupp – Das Geld liegt im Keller 13 ┊ 4 – Andreas bei Rudolph und Claudia",
+          "start": "2026-12-24T14:05:00+03:00",
+          "stop": "2026-12-24T16:20:00+03:00",
+          "title": "Candy Cane Lane – Eine Weihnachtsgeschichte",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T08:30:00+03:00",
-          "stop": "2026-12-21T09:30:00+03:00",
-          "title": "Der Trödeltrupp – Das Geld liegt im Keller 4 ┊ 21 – Antoine bei Thomas und Dina",
+          "start": "2026-12-24T16:20:00+03:00",
+          "stop": "2026-12-24T18:05:00+03:00",
+          "title": "Der Kindergarten Daddy",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T09:30:00+03:00",
-          "stop": "2026-12-21T10:30:00+03:00",
-          "title": "Der Trödeltrupp – Das Geld liegt im Keller 4 ┊ 30 – Mein Mann steckt in jeder Ecke!",
+          "start": "2026-12-24T18:05:00+03:00",
+          "stop": "2026-12-24T20:25:00+03:00",
+          "title": "E.T. – Der Außerirdische",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T10:30:00+03:00",
-          "stop": "2026-12-21T11:25:00+03:00",
-          "title": "Der Trödeltrupp – Das Geld liegt im Keller 9 ┊ 18 – Sükrü bei Michaela",
+          "start": "2026-12-24T20:25:00+03:00",
+          "stop": "2026-12-24T22:15:00+03:00",
+          "title": "Das letzte Einhorn",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T11:25:00+03:00",
-          "stop": "2026-12-21T12:25:00+03:00",
-          "title": "Der Trödeltrupp – Das Geld liegt im Keller 11 ┊ 59 – Mauro bei Tristan",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T12:25:00+03:00",
-          "stop": "2026-12-21T13:25:00+03:00",
-          "title": "Der Trödeltrupp – Das Geld liegt im Keller 11 ┊ 60 – Mauro bei Thomas",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T13:25:00+03:00",
-          "stop": "2026-12-21T15:25:00+03:00",
-          "title": "Der Trödeltrupp – Das Geld liegt im Keller 20 ┊ 17 – Sükrü, Mauro und Otto bei Rudi",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-21T15:25:00+03:00",
-          "stop": "2026-12-21T16:20:00+03:00",
-          "title": "Der Promi-Trödeltrupp ┊ 5 – Sükrü bringt Roberto Blancos Schätze unter den Hammer",
+          "start": "2026-12-24T22:15:00+03:00",
+          "stop": "2026-12-25T01:00:00+03:00",
+          "title": "Illuminati",
           "description": "L",
           "category": null
         }

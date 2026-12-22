@@ -8,80 +8,384 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-21T05:46:19.936196+00:00",
+  "generatedAt": "2026-12-22T00:41:21.330889+00:00",
   "available": true,
-  "programmeCount": 10,
+  "programmeCount": 52,
   "days": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "programs": [
         {
-          "start": "2026-12-21T00:30:00+03:00",
-          "stop": "2026-12-21T01:40:00+03:00",
-          "title": "Król 1 ┊ 2",
+          "start": "2026-12-22T00:55:00+03:00",
+          "stop": "2026-12-22T01:55:00+03:00",
+          "title": "Czarne stokrotki ┊ 6",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T01:40:00+03:00",
-          "stop": "2026-12-21T02:35:00+03:00",
-          "title": "Eksperyment: Odsiadka ┊ 2",
+          "start": "2026-12-22T01:55:00+03:00",
+          "stop": "2026-12-22T02:55:00+03:00",
+          "title": "Minuta ciszy 1 ┊ 5",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T02:35:00+03:00",
-          "stop": "2026-12-21T03:20:00+03:00",
-          "title": "Pętla 1 ┊ 1",
+          "start": "2026-12-22T02:55:00+03:00",
+          "stop": "2026-12-22T03:40:00+03:00",
+          "title": "Pętla 1 ┊ 3",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T03:20:00+03:00",
-          "stop": "2026-12-21T04:02:00+03:00",
-          "title": "Pętla 1 ┊ 2",
+          "start": "2026-12-22T03:40:00+03:00",
+          "stop": "2026-12-22T04:20:00+03:00",
+          "title": "Pętla 1 ┊ 4",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T04:02:00+03:00",
-          "stop": "2026-12-21T09:00:00+03:00",
+          "start": "2026-12-22T04:20:00+03:00",
+          "stop": "2026-12-22T09:00:00+03:00",
           "title": "Zakończenie programu",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T09:00:00+03:00",
-          "stop": "2026-12-21T11:10:00+03:00",
+          "start": "2026-12-22T09:00:00+03:00",
+          "stop": "2026-12-22T11:15:00+03:00",
           "title": "Piłka nożna: Ekstraklasa",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T11:10:00+03:00",
-          "stop": "2026-12-21T13:15:00+03:00",
+          "start": "2026-12-22T11:15:00+03:00",
+          "stop": "2026-12-22T12:40:00+03:00",
+          "title": "Jej Wysokość Premier League",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T12:40:00+03:00",
+          "stop": "2026-12-22T13:40:00+03:00",
+          "title": "Ekstraklasa po godzinach",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T13:40:00+03:00",
+          "stop": "2026-12-22T14:35:00+03:00",
+          "title": "Wszystkie kolory świata 6 ┊ 8 – Zatoka Tajlandzka, piękno tajskiego wybrzeża",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T14:35:00+03:00",
+          "stop": "2026-12-22T15:30:00+03:00",
+          "title": "Wszystkie kolory świata 7 ┊ 1 – Indie, zapomniane plemiona Odiszy",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T15:30:00+03:00",
+          "stop": "2026-12-22T16:20:00+03:00",
+          "title": "Ash Dykes: Wyprawa wzdłuż Żółtej Rzeki ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T16:20:00+03:00",
+          "stop": "2026-12-22T17:10:00+03:00",
+          "title": "Ash Dykes: Wyprawa wzdłuż Żółtej Rzeki ┊ 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T17:10:00+03:00",
+          "stop": "2026-12-22T18:05:00+03:00",
+          "title": "Ash Dykes: Wyprawa wzdłuż Żółtej Rzeki ┊ 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T18:05:00+03:00",
+          "stop": "2026-12-22T20:10:00+03:00",
           "title": "Piłka nożna: Ekstraklasa",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T13:15:00+03:00",
-          "stop": "2026-12-21T14:25:00+03:00",
-          "title": "Arktyczna przyroda Laponii",
+          "start": "2026-12-22T20:10:00+03:00",
+          "stop": "2026-12-22T21:05:00+03:00",
+          "title": "Kui Buri. Ukryty raj w Tajlandii",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T14:25:00+03:00",
-          "stop": "2026-12-21T15:20:00+03:00",
-          "title": "Mount Everest z góry",
+          "start": "2026-12-22T21:05:00+03:00",
+          "stop": "2026-12-22T21:35:00+03:00",
+          "title": "The Office PL 3 ┊ 3",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-21T15:20:00+03:00",
-          "stop": "2026-12-21T16:15:00+03:00",
-          "title": "Wszystkie kolory świata 5 ┊ 3 – Zachodnia Sumatra",
+          "start": "2026-12-22T21:35:00+03:00",
+          "stop": "2026-12-22T22:10:00+03:00",
+          "title": "The Office PL 3 ┊ 4",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T22:10:00+03:00",
+          "stop": "2026-12-22T23:05:00+03:00",
+          "title": "Pieniądze i krew ┊ 5",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T23:05:00+03:00",
+          "stop": "2026-12-22T23:55:00+03:00",
+          "title": "Pieniądze i krew ┊ 6",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-22T23:55:00+03:00",
+          "stop": "2026-12-23T00:45:00+03:00",
+          "title": "Apollo w ogniu: Apollo Has Fallen ┊ 2",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "programs": [
+        {
+          "start": "2026-12-23T00:45:00+03:00",
+          "stop": "2026-12-23T01:10:00+03:00",
+          "title": "Emigracja XD ┊ 3 – Kamper",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T01:10:00+03:00",
+          "stop": "2026-12-23T02:05:00+03:00",
+          "title": "Rodziny takie jak nasza ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T02:05:00+03:00",
+          "stop": "2026-12-23T02:55:00+03:00",
+          "title": "Rodziny takie jak nasza ┊ 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T02:55:00+03:00",
+          "stop": "2026-12-23T04:55:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T04:55:00+03:00",
+          "stop": "2026-12-23T09:00:00+03:00",
+          "title": "Zakończenie programu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T09:00:00+03:00",
+          "stop": "2026-12-23T11:05:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T11:05:00+03:00",
+          "stop": "2026-12-23T13:15:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T13:15:00+03:00",
+          "stop": "2026-12-23T14:45:00+03:00",
+          "title": "Wysoki Pressing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T14:45:00+03:00",
+          "stop": "2026-12-23T16:00:00+03:00",
+          "title": "MTV Unplugged. Krzysztof Zalewski",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T16:00:00+03:00",
+          "stop": "2026-12-23T16:55:00+03:00",
+          "title": "Życie lwów",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T16:55:00+03:00",
+          "stop": "2026-12-23T18:25:00+03:00",
+          "title": "Wysoki Pressing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T18:25:00+03:00",
+          "stop": "2026-12-23T20:30:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T20:30:00+03:00",
+          "stop": "2026-12-23T22:00:00+03:00",
+          "title": "MTV Unplugged. Natalia Kukulska",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T22:00:00+03:00",
+          "stop": "2026-12-23T22:45:00+03:00",
+          "title": "Small World ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T22:45:00+03:00",
+          "stop": "2026-12-23T23:30:00+03:00",
+          "title": "Small World ┊ 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-23T23:30:00+03:00",
+          "stop": "2026-12-24T00:15:00+03:00",
+          "title": "Small World ┊ 3",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "programs": [
+        {
+          "start": "2026-12-24T00:15:00+03:00",
+          "stop": "2026-12-24T01:05:00+03:00",
+          "title": "Klangor 2 ┊ 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T01:05:00+03:00",
+          "stop": "2026-12-24T02:00:00+03:00",
+          "title": "Klangor 2 ┊ 4",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T02:00:00+03:00",
+          "stop": "2026-12-24T03:05:00+03:00",
+          "title": "Prosta sprawa ┊ 5",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T03:05:00+03:00",
+          "stop": "2026-12-24T03:56:00+03:00",
+          "title": "Blizna ┊ 8",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T03:56:00+03:00",
+          "stop": "2026-12-24T09:00:00+03:00",
+          "title": "Zakończenie programu",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T09:00:00+03:00",
+          "stop": "2026-12-24T11:10:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T11:10:00+03:00",
+          "stop": "2026-12-24T13:15:00+03:00",
+          "title": "Piłka nożna: Ekstraklasa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T13:15:00+03:00",
+          "stop": "2026-12-24T14:50:00+03:00",
+          "title": "LARP. Miłość, trolle i inne questy",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T14:50:00+03:00",
+          "stop": "2026-12-24T16:45:00+03:00",
+          "title": "Kiler-ów 2-óch",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T16:45:00+03:00",
+          "stop": "2026-12-24T18:15:00+03:00",
+          "title": "Wysoki Pressing",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T18:15:00+03:00",
+          "stop": "2026-12-24T19:05:00+03:00",
+          "title": "Spirala kłamstw ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T19:05:00+03:00",
+          "stop": "2026-12-24T19:55:00+03:00",
+          "title": "Spirala kłamstw ┊ 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T19:55:00+03:00",
+          "stop": "2026-12-24T21:25:00+03:00",
+          "title": "MTV Unplugged. Grubson",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T21:25:00+03:00",
+          "stop": "2026-12-24T22:00:00+03:00",
+          "title": "The Office PL 2 ┊ 5 – Wizyta",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T22:00:00+03:00",
+          "stop": "2026-12-24T23:50:00+03:00",
+          "title": "Stroiciel sejfów",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-24T23:50:00+03:00",
+          "stop": "2026-12-25T00:45:00+03:00",
+          "title": "Belfer 1 ┊ 1",
           "description": "L",
           "category": null
         }
