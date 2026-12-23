@@ -8,50 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-22T23:11:50.279273+00:00",
+  "generatedAt": "2026-12-23T23:02:24.348415+00:00",
   "available": true,
-  "programmeCount": 13,
+  "programmeCount": 12,
   "days": [
-    {
-      "date": "2026-12-23",
-      "programs": [
-        {
-          "start": "2026-12-23T01:25:00+03:00",
-          "stop": "2026-12-23T09:00:00+03:00",
-          "title": "т/с Последний мент",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T09:00:00+03:00",
-          "stop": "2026-12-23T12:10:00+03:00",
-          "title": "т/с Ликвидация",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T12:10:00+03:00",
-          "stop": "2026-12-23T18:40:00+03:00",
-          "title": "т/с Агент национальной безопасности",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T18:40:00+03:00",
-          "stop": "2026-12-23T21:50:00+03:00",
-          "title": "т/с Ликвидация",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T21:50:00+03:00",
-          "stop": "2026-12-24T01:15:00+03:00",
-          "title": "т/с Гадалка",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-24",
       "programs": [
@@ -113,6 +73,39 @@
           "start": "2026-12-25T17:00:00+03:00",
           "stop": "2026-12-26T00:50:00+03:00",
           "title": "т/с Агент национальной безопасности. Возвращение",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "programs": [
+        {
+          "start": "2026-12-26T00:50:00+03:00",
+          "stop": "2026-12-26T04:55:00+03:00",
+          "title": "т/с Последний мент",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T04:55:00+03:00",
+          "stop": "2026-12-26T10:00:00+03:00",
+          "title": "т/с Анна-детективъ",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T10:00:00+03:00",
+          "stop": "2026-12-26T21:30:00+03:00",
+          "title": "т/с Серебряный Бор",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T21:30:00+03:00",
+          "stop": "2026-12-27T01:10:00+03:00",
+          "title": "т/с Молчание",
           "description": "L",
           "category": null
         }

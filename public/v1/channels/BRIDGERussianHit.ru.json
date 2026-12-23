@@ -8,50 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-22T23:11:50.279273+00:00",
+  "generatedAt": "2026-12-23T23:02:24.348415+00:00",
   "available": true,
-  "programmeCount": 11,
+  "programmeCount": 12,
   "days": [
-    {
-      "date": "2026-12-23",
-      "programs": [
-        {
-          "start": "2026-12-23T00:00:00+03:00",
-          "stop": "2026-12-23T06:00:00+03:00",
-          "title": "Лучшие Песни.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T06:00:00+03:00",
-          "stop": "2026-12-23T09:00:00+03:00",
-          "title": "Wake Up Call.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T09:00:00+03:00",
-          "stop": "2026-12-23T22:00:00+03:00",
-          "title": "Лучшие Песни.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T22:00:00+03:00",
-          "stop": "2026-12-23T22:35:00+03:00",
-          "title": "Самый русский хит.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T22:35:00+03:00",
-          "stop": "2026-12-24T00:00:00+03:00",
-          "title": "Лучшие Песни.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-24",
       "programs": [
@@ -97,7 +57,54 @@
       "programs": [
         {
           "start": "2026-12-25T00:00:00+03:00",
-          "stop": "2026-12-25T01:00:00+03:00",
+          "stop": "2026-12-25T06:30:00+03:00",
+          "title": "Лучшие Песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T06:30:00+03:00",
+          "stop": "2026-12-25T07:30:00+03:00",
+          "title": "Wake Up Call.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T07:30:00+03:00",
+          "stop": "2026-12-25T20:00:00+03:00",
+          "title": "Лучшие Песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T20:00:00+03:00",
+          "stop": "2026-12-25T20:35:00+03:00",
+          "title": "Самый русский хит.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T20:35:00+03:00",
+          "stop": "2026-12-25T23:00:00+03:00",
+          "title": "Лучшие Песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T23:00:00+03:00",
+          "stop": "2026-12-26T00:00:00+03:00",
+          "title": "Retro dance.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "programs": [
+        {
+          "start": "2026-12-26T00:00:00+03:00",
+          "stop": "2026-12-26T01:00:00+03:00",
           "title": "Лучшие Песни.",
           "description": "L",
           "category": null

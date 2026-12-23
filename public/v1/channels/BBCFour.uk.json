@@ -8,85 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-22T23:11:50.279273+00:00",
+  "generatedAt": "2026-12-23T23:02:24.348415+00:00",
   "available": true,
   "programmeCount": 32,
   "days": [
-    {
-      "date": "2026-12-23",
-      "programs": [
-        {
-          "start": "2026-12-23T00:40:00+03:00",
-          "stop": "2026-12-23T01:15:00+03:00",
-          "title": "dinnerladies. Ep.12 \"Christmas\".",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T01:15:00+03:00",
-          "stop": "2026-12-23T01:30:00+03:00",
-          "title": "Remembers... \"Duncan Preston Remembers... Pat & Margaret\".",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T01:30:00+03:00",
-          "stop": "2026-12-23T02:55:00+03:00",
-          "title": "Screen One. \"Pat and Margaret\".",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T02:55:00+03:00",
-          "stop": "2026-12-23T04:00:00+03:00",
-          "title": "Victoria Wood: A Bafta Tribute.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T04:00:00+03:00",
-          "stop": "2026-12-23T04:55:00+03:00",
-          "title": "Top of the Pops. \"Christmas 1984\".",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T04:55:00+03:00",
-          "stop": "2026-12-23T05:55:00+03:00",
-          "title": "What We Were Watching. \"Christmas 1985\".",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T05:55:00+03:00",
-          "stop": "2026-12-23T06:40:00+03:00",
-          "title": "One Foot in the Grave. \"The Man in the Long Black Coat\".",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T06:40:00+03:00",
-          "stop": "2026-12-23T22:00:00+03:00",
-          "title": "Close.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T22:00:00+03:00",
-          "stop": "2026-12-23T23:00:00+03:00",
-          "title": "Top of the Pops. \"1988 Christmas Special\".",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T23:00:00+03:00",
-          "stop": "2026-12-24T00:00:00+03:00",
-          "title": "Dad's Army. Ep.40 \"Battle of the Giants\".",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-24",
       "programs": [
@@ -246,6 +171,81 @@
           "start": "2026-12-25T23:55:00+03:00",
           "stop": "2026-12-26T00:25:00+03:00",
           "title": "EastEnders: Christmas 1986-2007. \"Christmas Day 1986: Part 2\".",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "programs": [
+        {
+          "start": "2026-12-26T00:25:00+03:00",
+          "stop": "2026-12-26T01:25:00+03:00",
+          "title": "Top of the Pops. \"Christmas 1978\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T01:25:00+03:00",
+          "stop": "2026-12-26T02:25:00+03:00",
+          "title": "Top of the Pops. \"1992 Christmas Special\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T02:25:00+03:00",
+          "stop": "2026-12-26T03:25:00+03:00",
+          "title": "Nigel Kennedy at the BBC.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T03:25:00+03:00",
+          "stop": "2026-12-26T04:25:00+03:00",
+          "title": "Kiri Te Kanawa at Christmas.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T04:25:00+03:00",
+          "stop": "2026-12-26T05:25:00+03:00",
+          "title": "Top of the Pops. \"Christmas 1978\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T05:25:00+03:00",
+          "stop": "2026-12-26T06:25:00+03:00",
+          "title": "Top of the Pops. \"Christmas 1986\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T06:25:00+03:00",
+          "stop": "2026-12-26T22:00:00+03:00",
+          "title": "Close.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T22:00:00+03:00",
+          "stop": "2026-12-26T23:00:00+03:00",
+          "title": "What We Were Watching. \"Christmas 1986\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T23:00:00+03:00",
+          "stop": "2026-12-26T23:35:00+03:00",
+          "title": "Blankety Blank Classic. \"Christmas Special\".",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T23:35:00+03:00",
+          "stop": "2026-12-27T00:10:00+03:00",
+          "title": "The Russ Abbot Christmas Show.",
           "description": "L",
           "category": null
         }

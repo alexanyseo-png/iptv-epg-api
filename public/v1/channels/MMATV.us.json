@@ -8,106 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-22T23:11:50.279273+00:00",
+  "generatedAt": "2026-12-23T23:02:24.348415+00:00",
   "available": true,
-  "programmeCount": 26,
+  "programmeCount": 23,
   "days": [
-    {
-      "date": "2026-12-23",
-      "programs": [
-        {
-          "start": "2026-12-23T00:00:00+03:00",
-          "stop": "2026-12-23T01:35:00+03:00",
-          "title": "MMA Series Classic.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T01:35:00+03:00",
-          "stop": "2026-12-23T04:05:00+03:00",
-          "title": "MMA Series Main Card.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T04:05:00+03:00",
-          "stop": "2026-12-23T05:40:00+03:00",
-          "title": "ММА Series Classic. М.Вологдин.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T05:40:00+03:00",
-          "stop": "2026-12-23T07:30:00+03:00",
-          "title": "MMA Series Classic. И.Фрейманов, В.Колесник.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T07:30:00+03:00",
-          "stop": "2026-12-23T08:00:00+03:00",
-          "title": "Разговоры с Фёдором (С.Харитонов).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T08:00:00+03:00",
-          "stop": "2026-12-23T12:00:00+03:00",
-          "title": "MMA Series. Топ бойцов полусреднего веса.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T12:00:00+03:00",
-          "stop": "2026-12-23T13:55:00+03:00",
-          "title": "MMA Series Names (А.Подмарев).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T13:55:00+03:00",
-          "stop": "2026-12-23T16:00:00+03:00",
-          "title": "MMA Series Names (З. Гаджибабаев).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T16:00:00+03:00",
-          "stop": "2026-12-23T17:40:00+03:00",
-          "title": "MMA Series Names (А.Лебедев).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T17:40:00+03:00",
-          "stop": "2026-12-23T19:30:00+03:00",
-          "title": "MMA Series Names (Г.Мишин).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T19:30:00+03:00",
-          "stop": "2026-12-23T20:00:00+03:00",
-          "title": "Разговоры с Фёдором (С.Харитонов).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T20:00:00+03:00",
-          "stop": "2026-12-23T21:35:00+03:00",
-          "title": "MMA series. Хай Кик Party. М.Саидов, И.Варварский, В.Руденко.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-23T21:35:00+03:00",
-          "stop": "2026-12-24T00:00:00+03:00",
-          "title": "MMA Series. Вокаут Party. С.Хатиев, С.Бобрышев, Д.Гонсалвес, М.Сантос.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-24",
       "programs": [
@@ -202,8 +106,83 @@
         },
         {
           "start": "2026-12-25T01:35:00+03:00",
-          "stop": "2026-12-25T02:35:00+03:00",
+          "stop": "2026-12-25T03:40:00+03:00",
           "title": "MMA Series Names (Г.Мишин).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T03:40:00+03:00",
+          "stop": "2026-12-25T04:10:00+03:00",
+          "title": "Разговоры с Фёдором (С.Харитонов).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T04:10:00+03:00",
+          "stop": "2026-12-25T05:35:00+03:00",
+          "title": "MMA series. Хай Кик Party. М.Саидов, И.Варварский, В.Руденко.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T05:35:00+03:00",
+          "stop": "2026-12-25T08:00:00+03:00",
+          "title": "MMA Series. Вокаут Party. С.Хатиев, С.Бобрышев, Д.Гонсалвес, М.Сантос.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T08:00:00+03:00",
+          "stop": "2026-12-25T11:55:00+03:00",
+          "title": "MMA Series Classic.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T11:55:00+03:00",
+          "stop": "2026-12-25T16:05:00+03:00",
+          "title": "MMA Series. Топ бойцов полусреднего веса. Д.Гонсалвес, Е.Табаровский, А.Сантос.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T16:05:00+03:00",
+          "stop": "2026-12-25T20:00:00+03:00",
+          "title": "MMA Series. Виктори Party. С.Дьяконов, В.Руденко, С.Бобрышев.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T20:00:00+03:00",
+          "stop": "2026-12-25T22:50:00+03:00",
+          "title": "MMA Series Gold. Лучшие турниры: MMA Серия-72: Все звёзды. С.Харитонов vs Т.Кардосо.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T22:50:00+03:00",
+          "stop": "2026-12-25T23:20:00+03:00",
+          "title": "Разговоры с Фёдором (С.Харитонов).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-25T23:20:00+03:00",
+          "stop": "2026-12-26T00:00:00+03:00",
+          "title": "MMA Series Names (Т.Кардосо).",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "programs": [
+        {
+          "start": "2026-12-26T00:00:00+03:00",
+          "stop": "2026-12-26T01:00:00+03:00",
+          "title": "MMA Series Classic.",
           "description": "L",
           "category": null
         }
