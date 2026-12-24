@@ -8,92 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-23T23:02:24.348415+00:00",
+  "generatedAt": "2026-12-24T22:59:19.365742+00:00",
   "available": true,
   "programmeCount": 23,
   "days": [
-    {
-      "date": "2026-12-24",
-      "programs": [
-        {
-          "start": "2026-12-24T00:00:00+03:00",
-          "stop": "2026-12-24T01:30:00+03:00",
-          "title": "MMA Series Classic.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-24T01:30:00+03:00",
-          "stop": "2026-12-24T04:05:00+03:00",
-          "title": "MMA Series Main Card.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-24T04:05:00+03:00",
-          "stop": "2026-12-24T05:55:00+03:00",
-          "title": "MMA Series Names (А.Подмарев).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-24T05:55:00+03:00",
-          "stop": "2026-12-24T08:00:00+03:00",
-          "title": "MMA Series Names (З. Гаджибабаев).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-24T08:00:00+03:00",
-          "stop": "2026-12-24T11:10:00+03:00",
-          "title": "MMA Series Gold. Лучшие турниры: MMA Серия-70. C.Бобрышев vs Б.Курбонов.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-24T11:10:00+03:00",
-          "stop": "2026-12-24T12:05:00+03:00",
-          "title": "MMA Series Names (Т.Кардосо).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-24T12:05:00+03:00",
-          "stop": "2026-12-24T13:30:00+03:00",
-          "title": "MMA series. Хай Кик Party. М.Саидов, И.Варварский, В.Руденко.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-24T13:30:00+03:00",
-          "stop": "2026-12-24T15:30:00+03:00",
-          "title": "MMA Series. Вокаут Party. С.Хатиев, С.Бобрышев, Д.Гонсалвес, М.Сантос.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-24T15:30:00+03:00",
-          "stop": "2026-12-24T16:00:00+03:00",
-          "title": "Разговоры с Фёдором (С.Харитонов).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-24T16:00:00+03:00",
-          "stop": "2026-12-24T20:00:00+03:00",
-          "title": "MMA Series Classic.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-24T20:00:00+03:00",
-          "stop": "2026-12-25T00:00:00+03:00",
-          "title": "MMA Series. Топ бойцов полусреднего веса. Д.Гонсалвес, Е.Табаровский, А.Сантос.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-25",
       "programs": [
@@ -181,8 +99,90 @@
       "programs": [
         {
           "start": "2026-12-26T00:00:00+03:00",
-          "stop": "2026-12-26T01:00:00+03:00",
+          "stop": "2026-12-26T03:55:00+03:00",
           "title": "MMA Series Classic.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T03:55:00+03:00",
+          "stop": "2026-12-26T08:00:00+03:00",
+          "title": "MMA Series. Топ бойцов полусреднего веса. Д.Гонсалвес, Е.Табаровский, А.Сантос.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T08:00:00+03:00",
+          "stop": "2026-12-26T08:30:00+03:00",
+          "title": "Разговоры с Фёдором (С.Харитонов).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T08:30:00+03:00",
+          "stop": "2026-12-26T10:05:00+03:00",
+          "title": "ММА Series Classic. М.Вологдин.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T10:05:00+03:00",
+          "stop": "2026-12-26T12:00:00+03:00",
+          "title": "MMA Series Classic. И.Фрейманов, В.Колесник.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T12:00:00+03:00",
+          "stop": "2026-12-26T14:50:00+03:00",
+          "title": "MMA Series Gold. Лучшие турниры: MMA Серия-72: Все звёзды. С.Харитонов vs Т.Кардосо.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T14:50:00+03:00",
+          "stop": "2026-12-26T15:20:00+03:00",
+          "title": "Разговоры с Фёдором (С.Харитонов).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T15:20:00+03:00",
+          "stop": "2026-12-26T19:00:00+03:00",
+          "title": "MMA Series Names (С.Бобрышев).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T19:00:00+03:00",
+          "stop": "2026-12-26T21:50:00+03:00",
+          "title": "ММА Серия - 89: Elite Fights. Д.Гонсалвес vs С.Бобрышев.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T21:50:00+03:00",
+          "stop": "2026-12-26T22:20:00+03:00",
+          "title": "Клетка Виктории Ицеховской (MMA Серия - 89: Elite Fights).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-26T22:20:00+03:00",
+          "stop": "2026-12-27T00:00:00+03:00",
+          "title": "MMA Series Names (Д.Гонсалвеc).",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "programs": [
+        {
+          "start": "2026-12-27T00:00:00+03:00",
+          "stop": "2026-12-27T01:00:00+03:00",
+          "title": "MMA Series Gold. Лучшие турниры: MMA Серия-70. C.Бобрышев vs Б.Курбонов.",
           "description": "L",
           "category": null
         }
