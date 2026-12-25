@@ -8,99 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-24T22:59:19.365742+00:00",
+  "generatedAt": "2026-12-25T22:59:11.694092+00:00",
   "available": true,
-  "programmeCount": 37,
+  "programmeCount": 27,
   "days": [
-    {
-      "date": "2026-12-25",
-      "programs": [
-        {
-          "start": "2026-12-25T00:00:00+03:00",
-          "stop": "2026-12-25T01:00:00+03:00",
-          "title": "Бог Есть!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T01:00:00+03:00",
-          "stop": "2026-12-25T02:00:00+03:00",
-          "title": "Вечер Z",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T02:00:00+03:00",
-          "stop": "2026-12-25T05:00:00+03:00",
-          "title": "Ночь Live",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T05:00:00+03:00",
-          "stop": "2026-12-25T07:00:00+03:00",
-          "title": "На заре",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T07:00:00+03:00",
-          "stop": "2026-12-25T11:00:00+03:00",
-          "title": "Формула смысла",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T11:00:00+03:00",
-          "stop": "2026-12-25T14:00:00+03:00",
-          "title": "Гаспарян",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T14:00:00+03:00",
-          "stop": "2026-12-25T16:00:00+03:00",
-          "title": "АК-81",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T16:00:00+03:00",
-          "stop": "2026-12-25T19:00:00+03:00",
-          "title": "Лабиринт Карнаухова",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T19:00:00+03:00",
-          "stop": "2026-12-25T21:00:00+03:00",
-          "title": "Мардан",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T21:00:00+03:00",
-          "stop": "2026-12-25T21:45:00+03:00",
-          "title": "NewsRoom",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T21:45:00+03:00",
-          "stop": "2026-12-25T22:00:00+03:00",
-          "title": "Разборы Рыбаря",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T22:00:00+03:00",
-          "stop": "2026-12-26T01:00:00+03:00",
-          "title": "Есть нюанс с Андреем Бочаровым",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-26",
       "programs": [
@@ -281,6 +192,25 @@
           "start": "2026-12-27T23:00:00+03:00",
           "stop": "2026-12-28T00:00:00+03:00",
           "title": "ГАРные новости",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "programs": [
+        {
+          "start": "2026-12-28T00:00:00+03:00",
+          "stop": "2026-12-28T00:15:00+03:00",
+          "title": "Разборы Рыбаря",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T00:15:00+03:00",
+          "stop": "2026-12-28T05:00:00+03:00",
+          "title": "Соловьев LIVE",
           "description": "L",
           "category": null
         }

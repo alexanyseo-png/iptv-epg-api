@@ -8,106 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-24T22:59:19.365742+00:00",
+  "generatedAt": "2026-12-25T22:59:11.694092+00:00",
   "available": true,
-  "programmeCount": 45,
+  "programmeCount": 48,
   "days": [
-    {
-      "date": "2026-12-25",
-      "programs": [
-        {
-          "start": "2026-12-25T01:00:00+03:00",
-          "stop": "2026-12-25T03:10:00+03:00",
-          "title": "PL: Brentford vs Newcastle",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T03:10:00+03:00",
-          "stop": "2026-12-25T06:40:00+03:00",
-          "title": "PL: Arsenal vs Man Utd",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T06:40:00+03:00",
-          "stop": "2026-12-25T07:10:00+03:00",
-          "title": "APL Stories: Sol Campbell: Premier League Hall Of Fame",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T07:10:00+03:00",
-          "stop": "2026-12-25T09:20:00+03:00",
-          "title": "PL: Leeds vs Fulham",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T09:20:00+03:00",
-          "stop": "2026-12-25T11:30:00+03:00",
-          "title": "PL: Sunderland vs Crystal Palace",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T11:30:00+03:00",
-          "stop": "2026-12-25T13:40:00+03:00",
-          "title": "PL: Man City vs Hull",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T13:40:00+03:00",
-          "stop": "2026-12-25T14:10:00+03:00",
-          "title": "Match HL 2026/27: WK16: BHA vs IPS",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T14:10:00+03:00",
-          "stop": "2026-12-25T14:40:00+03:00",
-          "title": "APL Stories: Sol Campbell: Premier League Hall Of Fame",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T14:40:00+03:00",
-          "stop": "2026-12-25T15:40:00+03:00",
-          "title": "The Art of…: The Goal Scorer With Alan Shearer",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T15:40:00+03:00",
-          "stop": "2026-12-25T18:40:00+03:00",
-          "title": "PL: Liverpool vs Tottenham",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T18:40:00+03:00",
-          "stop": "2026-12-25T22:10:00+03:00",
-          "title": "PL: Arsenal vs Man Utd",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T22:10:00+03:00",
-          "stop": "2026-12-25T22:50:00+03:00",
-          "title": "APL Stories: Sol Campbell: Premier League Hall Of Fame",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T22:50:00+03:00",
-          "stop": "2026-12-26T01:00:00+03:00",
-          "title": "PL: Bournemouth vs Coventry",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-26",
       "programs": [
@@ -337,6 +241,123 @@
           "start": "2026-12-27T21:50:00+03:00",
           "stop": "2026-12-28T00:00:00+03:00",
           "title": "⋗ PL: Crystal Palace vs Arsenal",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "programs": [
+        {
+          "start": "2026-12-28T00:00:00+03:00",
+          "stop": "2026-12-28T00:30:00+03:00",
+          "title": "Match HL 2026/27: WK17: AVL vs LEE",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T00:30:00+03:00",
+          "stop": "2026-12-28T01:00:00+03:00",
+          "title": "Match HL 2026/27: WK17: TOT vs BOU",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T01:00:00+03:00",
+          "stop": "2026-12-28T01:30:00+03:00",
+          "title": "Match HL 2026/27: WK17: EVE vs SUN",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T01:30:00+03:00",
+          "stop": "2026-12-28T02:00:00+03:00",
+          "title": "Match HL 2026/27: WK17: FUL vs BHA",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T02:00:00+03:00",
+          "stop": "2026-12-28T02:30:00+03:00",
+          "title": "Match HL 2026/27: WK17: IPS vs BRE",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T02:30:00+03:00",
+          "stop": "2026-12-28T03:00:00+03:00",
+          "title": "Match HL 2026/27: WK17: HUL vs LIV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T03:00:00+03:00",
+          "stop": "2026-12-28T05:10:00+03:00",
+          "title": "(D) PL: Ipswich vs Brentford",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T05:10:00+03:00",
+          "stop": "2026-12-28T07:50:00+03:00",
+          "title": "PL: Coventry vs Chelsea",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T07:50:00+03:00",
+          "stop": "2026-12-28T08:50:00+03:00",
+          "title": "The Weekend Wrap 2026/27 – Week 16",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T08:50:00+03:00",
+          "stop": "2026-12-28T11:00:00+03:00",
+          "title": "PL: Man Utd vs Nottm Forest",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T11:00:00+03:00",
+          "stop": "2026-12-28T13:10:00+03:00",
+          "title": "PL: Crystal Palace vs Arsenal",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T13:10:00+03:00",
+          "stop": "2026-12-28T13:40:00+03:00",
+          "title": "Match HL 2026/27: WK17: COV vs CHE",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T13:40:00+03:00",
+          "stop": "2026-12-28T14:10:00+03:00",
+          "title": "Match HL 2026/27: WK17: MUN vs NFO",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T14:10:00+03:00",
+          "stop": "2026-12-28T14:40:00+03:00",
+          "title": "Match HL 2026/27: WK17: CRY vs ARS",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T14:40:00+03:00",
+          "stop": "2026-12-28T15:40:00+03:00",
+          "title": "PL Review 2026/27: Week 17",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T15:40:00+03:00",
+          "stop": "2026-12-28T17:50:00+03:00",
+          "title": "PL: Hull vs Liverpool",
           "description": "L",
           "category": null
         }

@@ -8,85 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-24T22:59:19.365742+00:00",
+  "generatedAt": "2026-12-25T22:59:11.694092+00:00",
   "available": true,
-  "programmeCount": 33,
+  "programmeCount": 35,
   "days": [
-    {
-      "date": "2026-12-25",
-      "programs": [
-        {
-          "start": "2026-12-25T01:15:00+03:00",
-          "stop": "2026-12-25T04:00:00+03:00",
-          "title": "Kızılcık Şerbeti.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T04:00:00+03:00",
-          "stop": "2026-12-25T06:00:00+03:00",
-          "title": "Aile.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T06:00:00+03:00",
-          "stop": "2026-12-25T09:00:00+03:00",
-          "title": "Sandık Kokusu.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T09:00:00+03:00",
-          "stop": "2026-12-25T10:30:00+03:00",
-          "title": "Menekşe.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T10:30:00+03:00",
-          "stop": "2026-12-25T13:00:00+03:00",
-          "title": "Gelin Evi.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T13:00:00+03:00",
-          "stop": "2026-12-25T14:30:00+03:00",
-          "title": "Bahar.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T14:30:00+03:00",
-          "stop": "2026-12-25T16:25:00+03:00",
-          "title": "Menekşe.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T16:25:00+03:00",
-          "stop": "2026-12-25T18:00:00+03:00",
-          "title": "Show Ana Haber.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T18:00:00+03:00",
-          "stop": "2026-12-25T22:15:00+03:00",
-          "title": "Kızılcık Şerbeti.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T22:15:00+03:00",
-          "stop": "2026-12-26T00:00:00+03:00",
-          "title": "Sandık Kokusu.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-26",
       "programs": [
@@ -253,6 +178,95 @@
           "start": "2026-12-27T23:45:00+03:00",
           "stop": "2026-12-28T01:15:00+03:00",
           "title": "Avanak Abdi.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "programs": [
+        {
+          "start": "2026-12-28T01:15:00+03:00",
+          "stop": "2026-12-28T02:45:00+03:00",
+          "title": "Gerzek Şaban.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T02:45:00+03:00",
+          "stop": "2026-12-28T04:00:00+03:00",
+          "title": "Şaşkın Damat.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T04:00:00+03:00",
+          "stop": "2026-12-28T06:00:00+03:00",
+          "title": "Aile.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T06:00:00+03:00",
+          "stop": "2026-12-28T09:00:00+03:00",
+          "title": "Sandık Kokusu.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T09:00:00+03:00",
+          "stop": "2026-12-28T10:30:00+03:00",
+          "title": "Menekşe.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T10:30:00+03:00",
+          "stop": "2026-12-28T13:00:00+03:00",
+          "title": "Gelin Evi.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T13:00:00+03:00",
+          "stop": "2026-12-28T14:15:00+03:00",
+          "title": "Bahar.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T14:15:00+03:00",
+          "stop": "2026-12-28T16:25:00+03:00",
+          "title": "Menekşe.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T16:25:00+03:00",
+          "stop": "2026-12-28T18:00:00+03:00",
+          "title": "Show Ana Haber.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T18:00:00+03:00",
+          "stop": "2026-12-28T21:45:00+03:00",
+          "title": "Güldür Güldür Show.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T21:45:00+03:00",
+          "stop": "2026-12-28T22:30:00+03:00",
+          "title": "Gece Hattı.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T22:30:00+03:00",
+          "stop": "2026-12-29T01:15:00+03:00",
+          "title": "Sevdan Bir Ateş.",
           "description": "L",
           "category": null
         }

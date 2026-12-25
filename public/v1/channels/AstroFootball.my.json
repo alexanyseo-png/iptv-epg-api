@@ -8,99 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-24T22:59:19.365742+00:00",
+  "generatedAt": "2026-12-25T22:59:11.694092+00:00",
   "available": true,
-  "programmeCount": 43,
+  "programmeCount": 41,
   "days": [
-    {
-      "date": "2026-12-25",
-      "programs": [
-        {
-          "start": "2026-12-25T01:00:00+03:00",
-          "stop": "2026-12-25T03:00:00+03:00",
-          "title": "Dutch: Willem II vs Feyenoord",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T03:00:00+03:00",
-          "stop": "2026-12-25T05:00:00+03:00",
-          "title": "Dutch: Ajax vs Utrecht",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T05:00:00+03:00",
-          "stop": "2026-12-25T07:00:00+03:00",
-          "title": "Serie A: Monza vs Como",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T07:00:00+03:00",
-          "stop": "2026-12-25T09:00:00+03:00",
-          "title": "Serie A: Frosinone vs Inter",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T09:00:00+03:00",
-          "stop": "2026-12-25T11:00:00+03:00",
-          "title": "Serie A: Napoli vs Lecce",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T11:00:00+03:00",
-          "stop": "2026-12-25T13:00:00+03:00",
-          "title": "Serie A: Bologna vs Roma",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T13:00:00+03:00",
-          "stop": "2026-12-25T15:00:00+03:00",
-          "title": "Serie A: Genoa vs Torino",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T15:00:00+03:00",
-          "stop": "2026-12-25T17:00:00+03:00",
-          "title": "Serie A: Lazio vs Atalanta",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T17:00:00+03:00",
-          "stop": "2026-12-25T19:00:00+03:00",
-          "title": "Serie A: Juventus vs Udinese",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T19:00:00+03:00",
-          "stop": "2026-12-25T21:00:00+03:00",
-          "title": "Serie A: Milan vs Parma",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T21:00:00+03:00",
-          "stop": "2026-12-25T23:00:00+03:00",
-          "title": "Serie A: Venezia vs Sassuolo",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-25T23:00:00+03:00",
-          "stop": "2026-12-26T01:00:00+03:00",
-          "title": "Serie A: Fiorentina vs Cagliari",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-26",
       "programs": [
@@ -323,6 +234,81 @@
           "start": "2026-12-27T22:00:00+03:00",
           "stop": "2026-12-28T00:00:00+03:00",
           "title": "FA Cup: Guiseley vs Notts County",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "programs": [
+        {
+          "start": "2026-12-28T00:00:00+03:00",
+          "stop": "2026-12-28T00:30:00+03:00",
+          "title": "Emirates FA Cup: RD2 Preview",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T00:30:00+03:00",
+          "stop": "2026-12-28T01:00:00+03:00",
+          "title": "Emirates FA Cup: RD1 Highlights",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T01:00:00+03:00",
+          "stop": "2026-12-28T03:00:00+03:00",
+          "title": "Serie A: Frosinone vs Lazio",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T03:00:00+03:00",
+          "stop": "2026-12-28T05:00:00+03:00",
+          "title": "Serie A: Lecce vs Inter",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T05:00:00+03:00",
+          "stop": "2026-12-28T07:00:00+03:00",
+          "title": "Serie A: Sassuolo vs Parma",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T07:00:00+03:00",
+          "stop": "2026-12-28T09:00:00+03:00",
+          "title": "Serie A: Milan vs Como",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T09:00:00+03:00",
+          "stop": "2026-12-28T11:00:00+03:00",
+          "title": "Serie A: Roma vs Juventus",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T11:00:00+03:00",
+          "stop": "2026-12-28T12:00:00+03:00",
+          "title": "Dutch League 2026/27: Highlights Rd17",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T12:00:00+03:00",
+          "stop": "2026-12-28T14:00:00+03:00",
+          "title": "Serie A: Fiorentina vs Bologna",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T14:00:00+03:00",
+          "stop": "2026-12-28T16:00:00+03:00",
+          "title": "Serie A: Venezia vs Monza",
           "description": "L",
           "category": null
         }
