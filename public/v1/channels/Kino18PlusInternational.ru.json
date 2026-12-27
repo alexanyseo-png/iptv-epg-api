@@ -8,8 +8,63 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-26T21:55:30.978630+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-27T22:20:51.226080+00:00",
+  "available": true,
+  "programmeCount": 7,
+  "days": [
+    {
+      "date": "2026-12-28",
+      "programs": [
+        {
+          "start": "2026-12-28T00:20:00+03:00",
+          "stop": "2026-12-28T01:24:00+03:00",
+          "title": "х/ф 9 песен",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T01:24:00+03:00",
+          "stop": "2026-12-28T02:38:00+03:00",
+          "title": "х/ф Их кино. Ярмарка секса",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T02:38:00+03:00",
+          "stop": "2026-12-28T04:20:00+03:00",
+          "title": "х/ф Прикоснись ко мне",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T04:20:00+03:00",
+          "stop": "2026-12-28T06:14:00+03:00",
+          "title": "х/ф 29 пальм",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T06:14:00+03:00",
+          "stop": "2026-12-28T06:46:00+03:00",
+          "title": "х/ф Записки Тинто Брасса: Подсматривающий",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T06:46:00+03:00",
+          "stop": "2026-12-28T06:58:00+03:00",
+          "title": "х/ф Тигр",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T06:58:00+03:00",
+          "stop": "2026-12-28T23:00:00+03:00",
+          "title": "х/ф Перерыв",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

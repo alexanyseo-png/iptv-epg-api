@@ -8,64 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-26T21:55:30.978630+00:00",
+  "generatedAt": "2026-12-27T22:20:51.226080+00:00",
   "available": true,
-  "programmeCount": 13,
+  "programmeCount": 7,
   "days": [
-    {
-      "date": "2026-12-27",
-      "programs": [
-        {
-          "start": "2026-12-27T01:00:00+03:00",
-          "stop": "2026-12-27T03:35:00+03:00",
-          "title": "Золотой петушок",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-27T03:35:00+03:00",
-          "stop": "2026-12-27T04:45:00+03:00",
-          "title": "т/с Идиот",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-27T04:45:00+03:00",
-          "stop": "2026-12-27T06:00:00+03:00",
-          "title": "х/ф Денискины рассказы",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-27T06:00:00+03:00",
-          "stop": "2026-12-27T09:40:00+03:00",
-          "title": "х/ф Приключения Тома Сойера и Гекльберри Финна",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-27T09:40:00+03:00",
-          "stop": "2026-12-27T17:30:00+03:00",
-          "title": "х/ф И это всё о нём",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-27T17:30:00+03:00",
-          "stop": "2026-12-27T23:20:00+03:00",
-          "title": "х/ф Мушкетёры 20 лет спустя",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-27T23:20:00+03:00",
-          "stop": "2026-12-28T01:25:00+03:00",
-          "title": "Щелкунчик",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-28",
       "programs": [
@@ -73,6 +19,13 @@
           "start": "2026-12-28T01:25:00+03:00",
           "stop": "2026-12-28T02:20:00+03:00",
           "title": "Цирк нашего детства",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-28T02:20:00+03:00",
+          "stop": "2026-12-28T04:50:00+03:00",
+          "title": "Авторский вечер композитора Дмитрия Покрасса",
           "description": "L",
           "category": null
         },
