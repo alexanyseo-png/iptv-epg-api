@@ -8,73 +8,258 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-27T22:20:51.226080+00:00",
+  "generatedAt": "2026-12-28T22:33:00.686001+00:00",
   "available": true,
-  "programmeCount": 9,
+  "programmeCount": 34,
   "days": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "programs": [
         {
-          "start": "2026-12-28T01:00:00+03:00",
-          "stop": "2026-12-28T02:45:00+03:00",
+          "start": "2026-12-29T01:00:00+03:00",
+          "stop": "2026-12-29T02:45:00+03:00",
+          "title": "Baschet: Steaua-SCM Politehnica Timisoara Baschet masculin Liga Nationala (etapa 12)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-29T02:45:00+03:00",
+          "stop": "2026-12-29T04:30:00+03:00",
+          "title": "Baschet: CS Ramnicu Valcea-CSO Voluntari Baschet masculin Liga Nationala (etapa 12)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-29T04:30:00+03:00",
+          "stop": "2026-12-29T06:15:00+03:00",
+          "title": "La Liga: Barcelona-Atletico Madrid Etapa 23",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-29T06:15:00+03:00",
+          "stop": "2026-12-29T08:00:00+03:00",
+          "title": "Liga Portugal: Porto-Nacional Etapa 16",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-29T08:00:00+03:00",
+          "stop": "2026-12-29T09:45:00+03:00",
+          "title": "Bundesliga: Schalke-Borussia Dortmund Etapa 12",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-29T09:45:00+03:00",
+          "stop": "2026-12-29T11:30:00+03:00",
+          "title": "Serie A: Juventus-Milan Etapa 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-29T11:30:00+03:00",
+          "stop": "2026-12-29T13:15:00+03:00",
+          "title": "La Liga: Barcelona-Racing Santander Etapa 6",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-29T13:15:00+03:00",
+          "stop": "2026-12-29T15:00:00+03:00",
+          "title": "Liga Portugal: Porto-Nacional Etapa 16",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-29T15:00:00+03:00",
+          "stop": "2026-12-29T17:45:00+03:00",
+          "title": "Tenis: WTA Miami Finala",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-29T17:45:00+03:00",
+          "stop": "2026-12-29T20:30:00+03:00",
+          "title": "Tenis: ATP Monte Carlo Finala",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-29T20:30:00+03:00",
+          "stop": "2026-12-30T01:00:00+03:00",
+          "title": "Patinaj artistic: Campionatele Mondiale Praga Men (Short Program)",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "programs": [
+        {
+          "start": "2026-12-30T01:00:00+03:00",
+          "stop": "2026-12-30T02:45:00+03:00",
+          "title": "Baschet: CSM CSU Oradea-CSM Targu Mures Baschet masculin Liga Nationala (etapa 12)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T02:45:00+03:00",
+          "stop": "2026-12-30T04:30:00+03:00",
+          "title": "Anglia Championship: Wrexham-Blackburn Rovers Etapa 24",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T04:30:00+03:00",
+          "stop": "2026-12-30T06:15:00+03:00",
+          "title": "Anglia Championship: Southampton-West Ham United Etapa 24",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T06:15:00+03:00",
+          "stop": "2026-12-30T08:00:00+03:00",
+          "title": "Liga Portugal: Benfica-Sporting Etapa 16",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T08:00:00+03:00",
+          "stop": "2026-12-30T09:45:00+03:00",
+          "title": "Liga Portugal: Porto-Nacional Etapa 16",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T09:45:00+03:00",
+          "stop": "2026-12-30T11:30:00+03:00",
+          "title": "Anglia Championship: Wrexham-Blackburn Rovers Etapa 24",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T11:30:00+03:00",
+          "stop": "2026-12-30T13:15:00+03:00",
+          "title": "Anglia Championship: Southampton-West Ham United Etapa 24",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T13:15:00+03:00",
+          "stop": "2026-12-30T15:00:00+03:00",
+          "title": "Liga Portugal: Benfica-Sporting Etapa 16",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T15:00:00+03:00",
+          "stop": "2026-12-30T18:15:00+03:00",
+          "title": "Tenis: WTA Roma Finala",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T18:15:00+03:00",
+          "stop": "2026-12-30T20:45:00+03:00",
+          "title": "Tenis: ATP Paris Finala",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T20:45:00+03:00",
+          "stop": "2026-12-31T01:00:00+03:00",
+          "title": "Patinaj artistic: Campionatele Mondiale Praga Ice Dance (Rhythm Dance)",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "programs": [
+        {
+          "start": "2026-12-31T01:00:00+03:00",
+          "stop": "2026-12-31T02:45:00+03:00",
+          "title": "Liga Portugal: Benfica-Sporting Etapa 16",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T02:45:00+03:00",
+          "stop": "2026-12-31T04:30:00+03:00",
+          "title": "Serie A: Inter-Napoli Etapa 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T04:30:00+03:00",
+          "stop": "2026-12-31T06:15:00+03:00",
+          "title": "La Liga: Atletico Madrid-Real Madrid Etapa 7",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T06:15:00+03:00",
+          "stop": "2026-12-31T08:00:00+03:00",
+          "title": "Scotia Premiership: Dundee United-Celtic Etapa 21",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T08:00:00+03:00",
+          "stop": "2026-12-31T09:45:00+03:00",
+          "title": "Serie A: Lazio-Roma Etapa 15",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T09:45:00+03:00",
+          "stop": "2026-12-31T11:30:00+03:00",
           "title": "Bundesliga: Bayern Munchen-Borussia Dortmund Etapa 8",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T02:45:00+03:00",
-          "stop": "2026-12-28T04:30:00+03:00",
-          "title": "Serie A: Napoli-Roma Etapa 8",
+          "start": "2026-12-31T11:30:00+03:00",
+          "stop": "2026-12-31T13:15:00+03:00",
+          "title": "La Liga: Barcelona-Real Madrid Etapa 10",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T04:30:00+03:00",
-          "stop": "2026-12-28T06:15:00+03:00",
-          "title": "La Liga: Barcelona-Atletico Madrid Etapa 23",
+          "start": "2026-12-31T13:15:00+03:00",
+          "stop": "2026-12-31T15:00:00+03:00",
+          "title": "Nations League: Romania-Polonia Grupe (etapa 5)",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T06:15:00+03:00",
-          "stop": "2026-12-28T08:00:00+03:00",
-          "title": "Scotia Premiership: Heart of Midlothian-Hibernian Etapa 20",
+          "start": "2026-12-31T15:00:00+03:00",
+          "stop": "2026-12-31T17:00:00+03:00",
+          "title": "Rugby: Africa de Sud-Franta Nations Championship (finala)",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T08:00:00+03:00",
-          "stop": "2026-12-28T09:45:00+03:00",
-          "title": "Bundesliga: Bayern Munchen-Stuttgart Etapa 1",
+          "start": "2026-12-31T17:00:00+03:00",
+          "stop": "2026-12-31T19:30:00+03:00",
+          "title": "Tenis: ATP Finals Torino Finala",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T09:45:00+03:00",
-          "stop": "2026-12-28T11:30:00+03:00",
-          "title": "Serie A: Milan-Inter Etapa 10",
+          "start": "2026-12-31T19:30:00+03:00",
+          "stop": "2026-12-31T22:00:00+03:00",
+          "title": "Tenis: WTA Roma Ziua 5",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T11:30:00+03:00",
-          "stop": "2026-12-28T13:15:00+03:00",
-          "title": "La Liga: Barcelona-Atletico Madrid Etapa 23",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-28T13:15:00+03:00",
-          "stop": "2026-12-28T15:15:00+03:00",
-          "title": "Scotia Premiership: Heart of Midlothian-Hibernian Etapa 20",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-28T15:15:00+03:00",
-          "stop": "2026-12-28T18:15:00+03:00",
-          "title": "Tenis: WTA Indian Wells Finala",
+          "start": "2026-12-31T22:00:00+03:00",
+          "stop": "2027-01-01T01:00:00+03:00",
+          "title": "Patinaj artistic: Campionatele Mondiale Praga Pairs (Short Program)",
           "description": "L",
           "category": null
         }

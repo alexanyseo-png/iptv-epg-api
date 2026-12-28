@@ -8,73 +8,167 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-27T22:20:51.226080+00:00",
+  "generatedAt": "2026-12-28T22:33:00.686001+00:00",
   "available": true,
-  "programmeCount": 9,
+  "programmeCount": 21,
   "days": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "programs": [
         {
-          "start": "2026-12-28T01:10:00+03:00",
-          "stop": "2026-12-28T02:55:00+03:00",
-          "title": "Furia silenciosa",
+          "start": "2026-12-29T01:05:00+03:00",
+          "stop": "2026-12-29T02:50:00+03:00",
+          "title": "Shadow Man",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T02:55:00+03:00",
-          "stop": "2026-12-28T05:00:00+03:00",
-          "title": "Champions League (T26/27): Arsenal – Real Madrid",
+          "start": "2026-12-29T02:50:00+03:00",
+          "stop": "2026-12-29T04:50:00+03:00",
+          "title": "Ciudad Real Madrid",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T05:00:00+03:00",
-          "stop": "2026-12-28T08:05:00+03:00",
-          "title": "Historia que tú hiciste: La Décima: Real Madrid-Atlético de Madrid",
+          "start": "2026-12-29T04:50:00+03:00",
+          "stop": "2026-12-29T07:35:00+03:00",
+          "title": "Historia que tú hiciste: Champions League 15/16: La Undécima: Real Madrid-Atlético de Madrid",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T08:05:00+03:00",
-          "stop": "2026-12-28T10:00:00+03:00",
-          "title": "Historia que tú hiciste: La Decimotercera: Real Madrid-Liverpool",
+          "start": "2026-12-29T07:35:00+03:00",
+          "stop": "2026-12-29T09:40:00+03:00",
+          "title": "Historia que tú hiciste: La Decimocuarta. Final Champions League: Liverpool – Real Madrid",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T10:00:00+03:00",
-          "stop": "2026-12-28T10:15:00+03:00",
-          "title": "Aprende inglés con Vaughan en Realmadrid TV",
+          "start": "2026-12-29T09:40:00+03:00",
+          "stop": "2026-12-29T10:00:00+03:00",
+          "title": "15 minutos: La Duodécima: Juventus-Real Madrid",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T10:15:00+03:00",
-          "stop": "2026-12-28T10:45:00+03:00",
-          "title": "30 minutos (T21/22): La Decimocuarta. Final Champions 21/22. Liverpool-R. Madrid",
+          "start": "2026-12-29T10:00:00+03:00",
+          "stop": "2026-12-29T14:00:00+03:00",
+          "title": "Real Madrid TV",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T10:45:00+03:00",
-          "stop": "2026-12-28T12:35:00+03:00",
-          "title": "Champions League (T26/27): Roma – Real Madrid",
+          "start": "2026-12-29T14:00:00+03:00",
+          "stop": "2026-12-29T18:00:00+03:00",
+          "title": "Real Madrid TV",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T12:35:00+03:00",
-          "stop": "2026-12-28T14:30:00+03:00",
-          "title": "Champions League (T26/27): Real Madrid – Leipzig",
+          "start": "2026-12-29T18:00:00+03:00",
+          "stop": "2026-12-29T22:00:00+03:00",
+          "title": "Real Madrid TV",
           "description": "L",
           "category": null
         },
         {
-          "start": "2026-12-28T14:30:00+03:00",
-          "stop": "2026-12-28T16:30:00+03:00",
-          "title": "Champions League (T26/27): Real Madrid – PSV Eindhoven",
+          "start": "2026-12-29T22:00:00+03:00",
+          "stop": "2026-12-30T02:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "programs": [
+        {
+          "start": "2026-12-30T02:00:00+03:00",
+          "stop": "2026-12-30T06:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T06:00:00+03:00",
+          "stop": "2026-12-30T10:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T10:00:00+03:00",
+          "stop": "2026-12-30T14:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T14:00:00+03:00",
+          "stop": "2026-12-30T18:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T18:00:00+03:00",
+          "stop": "2026-12-30T22:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-30T22:00:00+03:00",
+          "stop": "2026-12-31T02:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "programs": [
+        {
+          "start": "2026-12-31T02:00:00+03:00",
+          "stop": "2026-12-31T06:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T06:00:00+03:00",
+          "stop": "2026-12-31T10:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T10:00:00+03:00",
+          "stop": "2026-12-31T14:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T14:00:00+03:00",
+          "stop": "2026-12-31T18:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T18:00:00+03:00",
+          "stop": "2026-12-31T22:00:00+03:00",
+          "title": "Real Madrid TV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T22:00:00+03:00",
+          "stop": "2027-01-01T02:00:00+03:00",
+          "title": "Real Madrid TV",
           "description": "L",
           "category": null
         }
