@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-28T22:33:00.686001+00:00",
+  "generatedAt": "2026-12-29T20:00:57.192170+00:00",
   "available": true,
-  "programmeCount": 23,
+  "programmeCount": 33,
   "days": [
     {
       "date": "2026-12-29",
@@ -181,8 +181,78 @@
       "programs": [
         {
           "start": "2026-12-31T00:00:00+03:00",
-          "stop": "2026-12-31T01:00:00+03:00",
+          "stop": "2026-12-31T06:00:00+03:00",
           "title": "Sounds Of Trace.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T06:00:00+03:00",
+          "stop": "2026-12-31T12:00:00+03:00",
+          "title": "Urban Vibes.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T12:00:00+03:00",
+          "stop": "2026-12-31T18:00:00+03:00",
+          "title": "Hits Non Stop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T18:00:00+03:00",
+          "stop": "2026-12-31T18:45:00+03:00",
+          "title": "Хит (9-я серия).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T18:45:00+03:00",
+          "stop": "2026-12-31T19:00:00+03:00",
+          "title": "Hits Non Stop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T19:00:00+03:00",
+          "stop": "2026-12-31T20:00:00+03:00",
+          "title": "Focus.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T20:00:00+03:00",
+          "stop": "2026-12-31T20:45:00+03:00",
+          "title": "Top 10 Pop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T20:45:00+03:00",
+          "stop": "2026-12-31T21:00:00+03:00",
+          "title": "Hits Non Stop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T21:00:00+03:00",
+          "stop": "2026-12-31T22:00:00+03:00",
+          "title": "Hits Non Stop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T22:00:00+03:00",
+          "stop": "2026-12-31T23:00:00+03:00",
+          "title": "Stream It.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T23:00:00+03:00",
+          "stop": "2027-01-01T00:00:00+03:00",
+          "title": "Новые.",
           "description": "L",
           "category": null
         }

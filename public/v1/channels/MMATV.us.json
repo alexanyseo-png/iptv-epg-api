@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-28T22:33:00.686001+00:00",
+  "generatedAt": "2026-12-29T20:00:57.192170+00:00",
   "available": true,
-  "programmeCount": 19,
+  "programmeCount": 23,
   "days": [
     {
       "date": "2026-12-29",
@@ -153,8 +153,36 @@
       "programs": [
         {
           "start": "2026-12-31T00:00:00+03:00",
-          "stop": "2026-12-31T01:00:00+03:00",
+          "stop": "2026-12-31T06:30:00+03:00",
           "title": "Топ-100 MMA Series. Места 100-81.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T06:30:00+03:00",
+          "stop": "2026-12-31T13:25:00+03:00",
+          "title": "Топ-100 MMA Series. Места 80-61.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T13:25:00+03:00",
+          "stop": "2026-12-31T17:10:00+03:00",
+          "title": "ТОП-100 MMA Series. Места 60-50.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T17:10:00+03:00",
+          "stop": "2026-12-31T20:50:00+03:00",
+          "title": "ТОP-100 MMA Series. Numbers 50-41.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T20:50:00+03:00",
+          "stop": "2027-01-01T00:50:00+03:00",
+          "title": "ТОP-100 MMA Series. Numbers 40-31.",
           "description": "L",
           "category": null
         }

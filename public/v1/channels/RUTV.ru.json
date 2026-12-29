@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-28T22:33:00.686001+00:00",
+  "generatedAt": "2026-12-29T20:00:57.192170+00:00",
   "available": true,
-  "programmeCount": 24,
+  "programmeCount": 35,
   "days": [
     {
       "date": "2026-12-29",
@@ -183,7 +183,89 @@
         },
         {
           "start": "2026-12-30T22:00:00+03:00",
-          "stop": "2026-12-30T23:00:00+03:00",
+          "stop": "2026-12-31T05:00:00+03:00",
+          "title": "Хит за хитом.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "programs": [
+        {
+          "start": "2026-12-31T05:00:00+03:00",
+          "stop": "2026-12-31T06:00:00+03:00",
+          "title": "Хит за хитом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T06:00:00+03:00",
+          "stop": "2026-12-31T07:00:00+03:00",
+          "title": "Караоке.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T07:00:00+03:00",
+          "stop": "2026-12-31T13:00:00+03:00",
+          "title": "Хит за хитом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T13:00:00+03:00",
+          "stop": "2026-12-31T15:00:00+03:00",
+          "title": "Статус: в сети.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T15:00:00+03:00",
+          "stop": "2026-12-31T16:00:00+03:00",
+          "title": "Караоке.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T16:00:00+03:00",
+          "stop": "2026-12-31T17:00:00+03:00",
+          "title": "Тема.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T17:00:00+03:00",
+          "stop": "2026-12-31T18:00:00+03:00",
+          "title": "Музыка поколений.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T18:00:00+03:00",
+          "stop": "2026-12-31T20:00:00+03:00",
+          "title": "Хит за хитом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T20:00:00+03:00",
+          "stop": "2026-12-31T21:00:00+03:00",
+          "title": "Музыка поколений.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T21:00:00+03:00",
+          "stop": "2026-12-31T22:00:00+03:00",
+          "title": "Караоке.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T22:00:00+03:00",
+          "stop": "2026-12-31T23:00:00+03:00",
           "title": "Хит за хитом.",
           "description": "L",
           "category": null

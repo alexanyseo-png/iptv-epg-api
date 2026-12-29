@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-28T22:33:00.686001+00:00",
+  "generatedAt": "2026-12-29T20:00:57.192170+00:00",
   "available": true,
-  "programmeCount": 27,
+  "programmeCount": 39,
   "days": [
     {
       "date": "2026-12-29",
@@ -209,8 +209,92 @@
       "programs": [
         {
           "start": "2026-12-31T00:30:00+03:00",
-          "stop": "2026-12-31T01:30:00+03:00",
+          "stop": "2026-12-31T02:15:00+03:00",
           "title": "Жизнь короля.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T02:15:00+03:00",
+          "stop": "2026-12-31T04:10:00+03:00",
+          "title": "В баню!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T04:10:00+03:00",
+          "stop": "2026-12-31T06:00:00+03:00",
+          "title": "Мой пёс Руни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T06:00:00+03:00",
+          "stop": "2026-12-31T08:00:00+03:00",
+          "title": "Вне поля зрения.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T08:00:00+03:00",
+          "stop": "2026-12-31T10:00:00+03:00",
+          "title": "В баню!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T10:00:00+03:00",
+          "stop": "2026-12-31T12:00:00+03:00",
+          "title": "Город Бога.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T12:00:00+03:00",
+          "stop": "2026-12-31T13:35:00+03:00",
+          "title": "Ламборгини. Человек-легенда.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T13:35:00+03:00",
+          "stop": "2026-12-31T15:25:00+03:00",
+          "title": "Мистер Чёрч.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T15:25:00+03:00",
+          "stop": "2026-12-31T17:10:00+03:00",
+          "title": "Жизнь короля.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T17:10:00+03:00",
+          "stop": "2026-12-31T19:05:00+03:00",
+          "title": "Мой пёс Руни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T19:05:00+03:00",
+          "stop": "2026-12-31T21:25:00+03:00",
+          "title": "Треугольник печали.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T21:25:00+03:00",
+          "stop": "2026-12-31T23:00:00+03:00",
+          "title": "Просто друзья.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T23:00:00+03:00",
+          "stop": "2027-01-01T00:40:00+03:00",
+          "title": "Мой мальчик.",
           "description": "L",
           "category": null
         }
