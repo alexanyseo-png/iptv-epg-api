@@ -8,8 +8,21 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-29T20:00:57.192170+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "available": true,
+  "programmeCount": 1,
+  "days": [
+    {
+      "date": "2027-01-01",
+      "programs": [
+        {
+          "start": "2027-01-01T00:00:00+03:00",
+          "stop": "2027-01-01T01:30:00+03:00",
+          "title": "Gece Bakışı",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

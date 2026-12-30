@@ -8,90 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-29T20:00:57.192170+00:00",
+  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
   "available": true,
-  "programmeCount": 15,
+  "programmeCount": 12,
   "days": [
-    {
-      "date": "2026-12-29",
-      "programs": [
-        {
-          "start": "2026-12-29T00:00:00+03:00",
-          "stop": "2026-12-29T06:00:00+03:00",
-          "title": "Лучшие Песни.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-29T06:00:00+03:00",
-          "stop": "2026-12-29T09:00:00+03:00",
-          "title": "Wake Up Call.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-29T09:00:00+03:00",
-          "stop": "2026-12-29T15:00:00+03:00",
-          "title": "Лучшие Песни.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-29T15:00:00+03:00",
-          "stop": "2026-12-29T15:35:00+03:00",
-          "title": "Самый русский хит.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-29T15:35:00+03:00",
-          "stop": "2026-12-30T00:00:00+03:00",
-          "title": "Лучшие Песни.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "programs": [
-        {
-          "start": "2026-12-30T00:00:00+03:00",
-          "stop": "2026-12-30T06:00:00+03:00",
-          "title": "Лучшие Песни.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-30T06:00:00+03:00",
-          "stop": "2026-12-30T09:00:00+03:00",
-          "title": "Wake Up Call.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-30T09:00:00+03:00",
-          "stop": "2026-12-30T22:00:00+03:00",
-          "title": "Лучшие Песни.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-30T22:00:00+03:00",
-          "stop": "2026-12-30T22:35:00+03:00",
-          "title": "Самый русский хит.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-30T22:35:00+03:00",
-          "stop": "2026-12-31T00:00:00+03:00",
-          "title": "Лучшие Песни.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2026-12-31",
       "programs": [
@@ -126,6 +46,65 @@
         {
           "start": "2026-12-31T11:35:00+03:00",
           "stop": "2027-01-01T00:00:00+03:00",
+          "title": "Лучшие Песни.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "programs": [
+        {
+          "start": "2027-01-01T00:00:00+03:00",
+          "stop": "2027-01-01T06:30:00+03:00",
+          "title": "Лучшие Песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T06:30:00+03:00",
+          "stop": "2027-01-01T07:30:00+03:00",
+          "title": "Wake Up Call.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T07:30:00+03:00",
+          "stop": "2027-01-01T20:00:00+03:00",
+          "title": "Лучшие Песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T20:00:00+03:00",
+          "stop": "2027-01-01T20:35:00+03:00",
+          "title": "Самый русский хит.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T20:35:00+03:00",
+          "stop": "2027-01-01T23:00:00+03:00",
+          "title": "Лучшие Песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T23:00:00+03:00",
+          "stop": "2027-01-02T00:00:00+03:00",
+          "title": "Retro dance.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "programs": [
+        {
+          "start": "2027-01-02T00:00:00+03:00",
+          "stop": "2027-01-02T01:00:00+03:00",
           "title": "Лучшие Песни.",
           "description": "L",
           "category": null

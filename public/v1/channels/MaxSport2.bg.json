@@ -8,8 +8,98 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-29T20:00:57.192170+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "available": true,
+  "programmeCount": 12,
+  "days": [
+    {
+      "date": "2026-12-31",
+      "programs": [
+        {
+          "start": "2026-12-31T00:00:00+03:00",
+          "stop": "2026-12-31T03:00:00+03:00",
+          "title": "NHL: Ню Йорк Айлъндърс – Вашингтон Кепитълс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T03:00:00+03:00",
+          "stop": "2026-12-31T05:30:00+03:00",
+          "title": "UFC Fight Night: Медич срещу Родригес",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T05:30:00+03:00",
+          "stop": "2026-12-31T08:00:00+03:00",
+          "title": "UFC Fight Night: Гамрот срещу Салкилд",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T08:00:00+03:00",
+          "stop": "2026-12-31T10:00:00+03:00",
+          "title": "NHL: Чикаго Блекхоукс – Филаделфия Флайърс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T10:00:00+03:00",
+          "stop": "2026-12-31T12:00:00+03:00",
+          "title": "Волейбол – Купа Италия",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T12:00:00+03:00",
+          "stop": "2026-12-31T14:00:00+03:00",
+          "title": "Волейбол – Купа Италия",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T14:00:00+03:00",
+          "stop": "2026-12-31T14:30:00+03:00",
+          "title": "Trans World Sport",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T14:30:00+03:00",
+          "stop": "2026-12-31T17:30:00+03:00",
+          "title": "NFL: Питсбърг Стийлърс – Каролина Пантърс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T17:30:00+03:00",
+          "stop": "2026-12-31T19:30:00+03:00",
+          "title": "Евролига: АСВЕЛ – Олимпиакос",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T19:30:00+03:00",
+          "stop": "2026-12-31T20:30:00+03:00",
+          "title": "Скорост на Макс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T20:30:00+03:00",
+          "stop": "2026-12-31T22:30:00+03:00",
+          "title": "NHL: Ню Йорк Айлъндърс – Вашингтон Кепитълс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T22:30:00+03:00",
+          "stop": "2027-01-01T00:30:00+03:00",
+          "title": "Евролига: Анадолу Ефес – Барселона",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

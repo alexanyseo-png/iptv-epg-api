@@ -8,8 +8,395 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-29T20:00:57.192170+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "available": true,
+  "programmeCount": 53,
+  "days": [
+    {
+      "date": "2026-12-31",
+      "programs": [
+        {
+          "start": "2026-12-31T01:15:00+03:00",
+          "stop": "2026-12-31T01:45:00+03:00",
+          "title": "⋗ Postshow",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T01:45:00+03:00",
+          "stop": "2026-12-31T02:50:00+03:00",
+          "title": "The Weekend Wrap 2026/27 – Week 16",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T02:50:00+03:00",
+          "stop": "2026-12-31T05:00:00+03:00",
+          "title": "PL: Hull vs Leeds",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T05:00:00+03:00",
+          "stop": "2026-12-31T07:10:00+03:00",
+          "title": "PL: Aston Villa vs Leeds",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T07:10:00+03:00",
+          "stop": "2026-12-31T08:10:00+03:00",
+          "title": "PL Review 2026/27: Week 17",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T08:10:00+03:00",
+          "stop": "2026-12-31T11:10:00+03:00",
+          "title": "PL: Aston Villa vs Liverpool",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T11:10:00+03:00",
+          "stop": "2026-12-31T13:20:00+03:00",
+          "title": "(D) PL: Man Utd vs Sunderland",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T13:20:00+03:00",
+          "stop": "2026-12-31T15:30:00+03:00",
+          "title": "(D) PL: Fulham vs Arsenal",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T15:30:00+03:00",
+          "stop": "2026-12-31T16:00:00+03:00",
+          "title": "APL Stories: Cesc Fabregas: Premier League Hall Of Fame",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T16:00:00+03:00",
+          "stop": "2026-12-31T16:30:00+03:00",
+          "title": "Match HL 2026/27: WK18: MUN vs SUN",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T16:30:00+03:00",
+          "stop": "2026-12-31T17:00:00+03:00",
+          "title": "Match HL 2026/27: WK18: FUL vs ARS",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T17:00:00+03:00",
+          "stop": "2026-12-31T17:30:00+03:00",
+          "title": "Match HL 2026/27: WK18: NEW vs NFO",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T17:30:00+03:00",
+          "stop": "2026-12-31T19:40:00+03:00",
+          "title": "(D) PL: Newcastle vs Nottm Forest",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T19:40:00+03:00",
+          "stop": "2026-12-31T21:50:00+03:00",
+          "title": "(D) PL: Crystal Palace vs Bournemouth",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T21:50:00+03:00",
+          "stop": "2027-01-01T00:00:00+03:00",
+          "title": "(D) PL: Ipswich vs Chelsea",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "programs": [
+        {
+          "start": "2027-01-01T00:00:00+03:00",
+          "stop": "2027-01-01T00:30:00+03:00",
+          "title": "APL Stories: Cesc Fabregas: Premier League Hall Of Fame",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T00:30:00+03:00",
+          "stop": "2027-01-01T01:00:00+03:00",
+          "title": "Match HL 2026/27: WK18: COV vs BRE",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T01:00:00+03:00",
+          "stop": "2027-01-01T03:10:00+03:00",
+          "title": "(D) PL: Coventry vs Brentford",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T03:10:00+03:00",
+          "stop": "2027-01-01T06:00:00+03:00",
+          "title": "PL: Tottenham vs Bournemouth",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T06:00:00+03:00",
+          "stop": "2027-01-01T07:00:00+03:00",
+          "title": "PL Review 2026/27: Week 18",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T07:00:00+03:00",
+          "stop": "2027-01-01T07:30:00+03:00",
+          "title": "Netbusters 2026/27. 18 с.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T07:30:00+03:00",
+          "stop": "2027-01-01T08:00:00+03:00",
+          "title": "Match HL 2026/27: WK18: CRY vs BOU",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T08:00:00+03:00",
+          "stop": "2027-01-01T08:30:00+03:00",
+          "title": "Match HL 2026/27: WK18: AVL vs LIV",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T08:30:00+03:00",
+          "stop": "2027-01-01T09:00:00+03:00",
+          "title": "Match HL 2026/27: WK18: IPS vs CHE",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T09:00:00+03:00",
+          "stop": "2027-01-01T11:10:00+03:00",
+          "title": "PL: Fulham vs Arsenal",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T11:10:00+03:00",
+          "stop": "2027-01-01T13:20:00+03:00",
+          "title": "PL: Newcastle vs Nottm Forest",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T13:20:00+03:00",
+          "stop": "2027-01-01T13:50:00+03:00",
+          "title": "APL Stories: Cesc Fabregas: Premier League Hall Of Fame",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T13:50:00+03:00",
+          "stop": "2027-01-01T14:50:00+03:00",
+          "title": "PL Review 2026/27: Week 18",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T14:50:00+03:00",
+          "stop": "2027-01-01T15:20:00+03:00",
+          "title": "Netbusters 2026/27. 18 с.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T15:20:00+03:00",
+          "stop": "2027-01-01T18:20:00+03:00",
+          "title": "PL: Aston Villa vs Liverpool",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T18:20:00+03:00",
+          "stop": "2027-01-01T20:30:00+03:00",
+          "title": "PL: Man Utd vs Sunderland",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T20:30:00+03:00",
+          "stop": "2027-01-01T22:50:00+03:00",
+          "title": "PL: Ipswich vs Chelsea",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T22:50:00+03:00",
+          "stop": "2027-01-02T01:00:00+03:00",
+          "title": "⋗ PL: Leeds vs Everton",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "programs": [
+        {
+          "start": "2027-01-02T01:00:00+03:00",
+          "stop": "2027-01-02T03:10:00+03:00",
+          "title": "PL: Crystal Palace vs Bournemouth",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T03:10:00+03:00",
+          "stop": "2027-01-02T03:40:00+03:00",
+          "title": "Fantasy Show 2025/26: Week 18",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T03:40:00+03:00",
+          "stop": "2027-01-02T04:10:00+03:00",
+          "title": "PL Preview 2026/27: Week 17",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T04:10:00+03:00",
+          "stop": "2027-01-02T06:20:00+03:00",
+          "title": "PL: Coventry vs Brentford",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T06:20:00+03:00",
+          "stop": "2027-01-02T08:30:00+03:00",
+          "title": "PL: Leeds vs Everton",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T08:30:00+03:00",
+          "stop": "2027-01-02T09:00:00+03:00",
+          "title": "Fantasy Show 2025/26: Week 18",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T09:00:00+03:00",
+          "stop": "2027-01-02T09:30:00+03:00",
+          "title": "PL Preview 2026/27: Week 17",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T09:30:00+03:00",
+          "stop": "2027-01-02T10:30:00+03:00",
+          "title": "PL Review 2026/27: Week 18",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T10:30:00+03:00",
+          "stop": "2027-01-02T11:00:00+03:00",
+          "title": "Netbusters 2026/27. 18 с.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T11:00:00+03:00",
+          "stop": "2027-01-02T14:00:00+03:00",
+          "title": "PL: Aston Villa vs Liverpool",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T14:00:00+03:00",
+          "stop": "2027-01-02T14:30:00+03:00",
+          "title": "PL Preview 2026/27: Week 17",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T14:30:00+03:00",
+          "stop": "2027-01-02T15:00:00+03:00",
+          "title": "Match HL 2026/27: WK19: LEE vs EVE",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T15:00:00+03:00",
+          "stop": "2027-01-02T15:30:00+03:00",
+          "title": "⋗ Preshow",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T15:30:00+03:00",
+          "stop": "2027-01-02T17:30:00+03:00",
+          "title": "⋗ PL: Brighton vs Man Utd",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T17:30:00+03:00",
+          "stop": "2027-01-02T17:40:00+03:00",
+          "title": "⋗ Postshow",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T17:40:00+03:00",
+          "stop": "2027-01-02T17:50:00+03:00",
+          "title": "Ben & Son Bola Tepuk",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T17:50:00+03:00",
+          "stop": "2027-01-02T20:00:00+03:00",
+          "title": "⋗ PL: Liverpool vs Coventry",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T20:00:00+03:00",
+          "stop": "2027-01-02T20:20:00+03:00",
+          "title": "PL Classic: Malaysia vs Chelsea 2003",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T20:20:00+03:00",
+          "stop": "2027-01-02T22:30:00+03:00",
+          "title": "⋗ PL: Bournemouth vs Aston Villa",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T22:30:00+03:00",
+          "stop": "2027-01-03T00:40:00+03:00",
+          "title": "PL: Leeds vs Everton",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

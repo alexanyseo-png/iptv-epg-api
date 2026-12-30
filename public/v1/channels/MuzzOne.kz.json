@@ -8,8 +8,129 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-29T20:00:57.192170+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "available": true,
+  "programmeCount": 15,
+  "days": [
+    {
+      "date": "2026-12-31",
+      "programs": [
+        {
+          "start": "2026-12-31T05:00:00+03:00",
+          "stop": "2026-12-31T18:00:00+03:00",
+          "title": "HIT SÄLEM",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T18:00:00+03:00",
+          "stop": "2026-12-31T18:30:00+03:00",
+          "title": "K-POP",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T18:30:00+03:00",
+          "stop": "2026-12-31T20:00:00+03:00",
+          "title": "HIT SÄLEM",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T20:00:00+03:00",
+          "stop": "2026-12-31T20:05:00+03:00",
+          "title": "Империя Финансов Анастасия Колемасова",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T20:05:00+03:00",
+          "stop": "2026-12-31T22:00:00+03:00",
+          "title": "HIT SÄLEM",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T22:00:00+03:00",
+          "stop": "2027-01-01T05:00:00+03:00",
+          "title": "ТҮНГІ ТЫНЫС",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "programs": [
+        {
+          "start": "2027-01-01T05:00:00+03:00",
+          "stop": "2027-01-01T18:00:00+03:00",
+          "title": "HIT SÄLEM",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T18:00:00+03:00",
+          "stop": "2027-01-01T18:30:00+03:00",
+          "title": "K-POP",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T18:30:00+03:00",
+          "stop": "2027-01-01T18:35:00+03:00",
+          "title": "JEWELRY ZONE с Павлом Ворошиловым",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T18:35:00+03:00",
+          "stop": "2027-01-01T22:00:00+03:00",
+          "title": "HIT SÄLEM",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T22:00:00+03:00",
+          "stop": "2027-01-02T05:00:00+03:00",
+          "title": "ТҮНГІ ТЫНЫС",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "programs": [
+        {
+          "start": "2027-01-02T05:00:00+03:00",
+          "stop": "2027-01-02T18:00:00+03:00",
+          "title": "HIT SÄLEM",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T18:00:00+03:00",
+          "stop": "2027-01-02T18:30:00+03:00",
+          "title": "K-POP",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T18:30:00+03:00",
+          "stop": "2027-01-02T22:00:00+03:00",
+          "title": "HIT SÄLEM",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T22:00:00+03:00",
+          "stop": "2027-01-03T05:00:00+03:00",
+          "title": "ТҮНГІ ТЫНЫС",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

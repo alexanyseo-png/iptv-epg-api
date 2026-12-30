@@ -8,8 +8,731 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-29T20:00:57.192170+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "available": true,
+  "programmeCount": 101,
+  "days": [
+    {
+      "date": "2026-12-31",
+      "programs": [
+        {
+          "start": "2026-12-31T00:30:00+03:00",
+          "stop": "2026-12-31T01:30:00+03:00",
+          "title": "Narcos. Narkotikų prekeiviai. Meksika",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T01:30:00+03:00",
+          "stop": "2026-12-31T01:45:00+03:00",
+          "title": "Smalsumo genas. Trumpai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T01:45:00+03:00",
+          "stop": "2026-12-31T02:10:00+03:00",
+          "title": "Sodininko kalendorius",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T02:10:00+03:00",
+          "stop": "2026-12-31T03:05:00+03:00",
+          "title": "Ne taip paprasta",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T03:05:00+03:00",
+          "stop": "2026-12-31T04:00:00+03:00",
+          "title": "Tai kur toliau?",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T04:00:00+03:00",
+          "stop": "2026-12-31T04:05:00+03:00",
+          "title": "LRT RADIJO žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T04:05:00+03:00",
+          "stop": "2026-12-31T04:30:00+03:00",
+          "title": "Kas geresnio, kaimyne? (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T04:30:00+03:00",
+          "stop": "2026-12-31T05:00:00+03:00",
+          "title": "Pahonia. Vytis (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T05:00:00+03:00",
+          "stop": "2026-12-31T05:05:00+03:00",
+          "title": "LRT RADIJO žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T05:05:00+03:00",
+          "stop": "2026-12-31T06:00:00+03:00",
+          "title": "Mezgame Lietuvą",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T06:00:00+03:00",
+          "stop": "2026-12-31T06:05:00+03:00",
+          "title": "LRT RADIJO žinios",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T06:05:00+03:00",
+          "stop": "2026-12-31T07:00:00+03:00",
+          "title": "Sudėtingos kelionės",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T07:00:00+03:00",
+          "stop": "2026-12-31T07:02:00+03:00",
+          "title": "Lietuvos Respublikos himnas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T07:02:00+03:00",
+          "stop": "2026-12-31T07:30:00+03:00",
+          "title": "Labas rytas, Lietuva",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T07:30:00+03:00",
+          "stop": "2026-12-31T07:40:00+03:00",
+          "title": "Žinios. Sportas. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T07:40:00+03:00",
+          "stop": "2026-12-31T08:00:00+03:00",
+          "title": "Labas rytas, Lietuva",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T08:00:00+03:00",
+          "stop": "2026-12-31T08:07:00+03:00",
+          "title": "Žinios. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T08:07:00+03:00",
+          "stop": "2026-12-31T08:30:00+03:00",
+          "title": "Labas rytas, Lietuva",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T08:30:00+03:00",
+          "stop": "2026-12-31T08:37:00+03:00",
+          "title": "Žinios. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T08:37:00+03:00",
+          "stop": "2026-12-31T09:00:00+03:00",
+          "title": "Labas rytas, Lietuva",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T09:00:00+03:00",
+          "stop": "2026-12-31T09:07:00+03:00",
+          "title": "Žinios. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T09:07:00+03:00",
+          "stop": "2026-12-31T09:30:00+03:00",
+          "title": "Labas rytas, Lietuva",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T09:30:00+03:00",
+          "stop": "2026-12-31T09:40:00+03:00",
+          "title": "Žinios. Sportas. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T09:40:00+03:00",
+          "stop": "2026-12-31T10:00:00+03:00",
+          "title": "Labas rytas, Lietuva",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T10:00:00+03:00",
+          "stop": "2026-12-31T10:45:00+03:00",
+          "title": "Kelno kriminalinė policija",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T10:45:00+03:00",
+          "stop": "2026-12-31T11:30:00+03:00",
+          "title": "Rozenheimo policija",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T11:30:00+03:00",
+          "stop": "2026-12-31T12:20:00+03:00",
+          "title": "Berlyno vandens kelių policija",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T12:20:00+03:00",
+          "stop": "2026-12-31T13:15:00+03:00",
+          "title": "Tandemas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T13:15:00+03:00",
+          "stop": "2026-12-31T13:45:00+03:00",
+          "title": "Spėk ir atspėk",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T13:45:00+03:00",
+          "stop": "2026-12-31T14:15:00+03:00",
+          "title": "Kas ir kodėl?",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T14:15:00+03:00",
+          "stop": "2026-12-31T15:00:00+03:00",
+          "title": "Sudėtingos kelionės",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T15:00:00+03:00",
+          "stop": "2026-12-31T15:20:00+03:00",
+          "title": "Žinios. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T15:20:00+03:00",
+          "stop": "2026-12-31T16:00:00+03:00",
+          "title": "Laba diena, Lietuva",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T16:00:00+03:00",
+          "stop": "2026-12-31T16:15:00+03:00",
+          "title": "Žinios. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T16:15:00+03:00",
+          "stop": "2026-12-31T17:00:00+03:00",
+          "title": "Laba diena, Lietuva",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T17:00:00+03:00",
+          "stop": "2026-12-31T17:30:00+03:00",
+          "title": "Žinios. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T17:30:00+03:00",
+          "stop": "2026-12-31T18:30:00+03:00",
+          "title": "Pažadas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T18:30:00+03:00",
+          "stop": "2026-12-31T19:00:00+03:00",
+          "title": "Spėk ir atspėk",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T19:00:00+03:00",
+          "stop": "2026-12-31T19:30:00+03:00",
+          "title": "Kas ir kodėl?",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T19:30:00+03:00",
+          "stop": "2026-12-31T20:30:00+03:00",
+          "title": "Svarbi valanda",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T20:30:00+03:00",
+          "stop": "2026-12-31T21:30:00+03:00",
+          "title": "Stonkus tiesiogiai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T21:30:00+03:00",
+          "stop": "2026-12-31T21:52:00+03:00",
+          "title": "Panorama",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T21:52:00+03:00",
+          "stop": "2026-12-31T22:00:00+03:00",
+          "title": "Sportas. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T22:00:00+03:00",
+          "stop": "2027-01-01T00:57:00+03:00",
+          "title": "LRT Naujųjų Metų šou. Mūsų visų balsais",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "programs": [
+        {
+          "start": "2027-01-01T00:57:00+03:00",
+          "stop": "2027-01-01T00:59:00+03:00",
+          "title": "LR Prezidento Gitano Nausėdos naujametinis sveikinimas Lietuvai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T00:59:00+03:00",
+          "stop": "2027-01-01T01:01:00+03:00",
+          "title": "Laikrodis. Himnas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T01:01:00+03:00",
+          "stop": "2027-01-01T01:15:00+03:00",
+          "title": "LRT Naujųjų Metų šou. Mūsų visų balsais",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T01:15:00+03:00",
+          "stop": "2027-01-01T02:40:00+03:00",
+          "title": "Koncertuoja grupė «Žemaitukai»",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T02:40:00+03:00",
+          "stop": "2027-01-01T04:05:00+03:00",
+          "title": "Koncertas «Marijonas Mikutavičius 360 / Vilnius»",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T04:05:00+03:00",
+          "stop": "2027-01-01T05:30:00+03:00",
+          "title": "Koncertas «Hiperbolės» legendos grįžta garsiai»",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T05:30:00+03:00",
+          "stop": "2027-01-01T07:00:00+03:00",
+          "title": "Koncertuoja Jessie J. «Baloise Session 2023»",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T07:00:00+03:00",
+          "stop": "2027-01-01T07:02:00+03:00",
+          "title": "Lietuvos Respublikos himnas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T07:02:00+03:00",
+          "stop": "2027-01-01T08:00:00+03:00",
+          "title": "Stonkus tiesiogiai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T08:00:00+03:00",
+          "stop": "2027-01-01T09:00:00+03:00",
+          "title": "Stilius (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T09:00:00+03:00",
+          "stop": "2027-01-01T10:00:00+03:00",
+          "title": "Gyvūnai žiemą",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T10:00:00+03:00",
+          "stop": "2027-01-01T11:00:00+03:00",
+          "title": "Snieginiai leopardai ir jų draugai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T11:00:00+03:00",
+          "stop": "2027-01-01T11:55:00+03:00",
+          "title": "Davidas Attenborough pristato. Giesmės stebuklas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T11:55:00+03:00",
+          "stop": "2027-01-01T13:30:00+03:00",
+          "title": "Šv. Mišios Pasaulinei taikos dienai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T13:30:00+03:00",
+          "stop": "2027-01-01T16:00:00+03:00",
+          "title": "Vienos filharmonijos orkestro 2027-ųjų naujametis koncertas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T16:00:00+03:00",
+          "stop": "2027-01-01T17:30:00+03:00",
+          "title": "André Rieu kalėdinis koncertas «Auksas ir sidabras»",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T17:30:00+03:00",
+          "stop": "2027-01-01T18:30:00+03:00",
+          "title": "Pažadas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T18:30:00+03:00",
+          "stop": "2027-01-01T19:00:00+03:00",
+          "title": "Spėk ir atspėk",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T19:00:00+03:00",
+          "stop": "2027-01-01T19:30:00+03:00",
+          "title": "Kas ir kodėl?",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T19:30:00+03:00",
+          "stop": "2027-01-01T20:00:00+03:00",
+          "title": "Žinios. Sportas. Orai (su vertimu į gestų k.)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T20:00:00+03:00",
+          "stop": "2027-01-01T21:30:00+03:00",
+          "title": "Edgaras Montvidas ir LVSO: Kalėdų žvaigždė",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T21:30:00+03:00",
+          "stop": "2027-01-01T21:52:00+03:00",
+          "title": "Panorama",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T21:52:00+03:00",
+          "stop": "2027-01-01T22:00:00+03:00",
+          "title": "Sportas. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T22:00:00+03:00",
+          "stop": "2027-01-01T23:15:00+03:00",
+          "title": "Auksinis protas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T23:15:00+03:00",
+          "stop": "2027-01-01T23:18:00+03:00",
+          "title": "3 minutės iki kino",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T23:18:00+03:00",
+          "stop": "2027-01-02T00:45:00+03:00",
+          "title": "Badautojų namelis",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "programs": [
+        {
+          "start": "2027-01-02T00:45:00+03:00",
+          "stop": "2027-01-02T02:15:00+03:00",
+          "title": "Elžbieta. Įvairialypis portretas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T02:15:00+03:00",
+          "stop": "2027-01-02T04:05:00+03:00",
+          "title": "Didieji lūkesčiai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T04:05:00+03:00",
+          "stop": "2027-01-02T05:35:00+03:00",
+          "title": "André Rieu kalėdinis koncertas «Auksas ir sidabras»",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T05:35:00+03:00",
+          "stop": "2027-01-02T06:05:00+03:00",
+          "title": "60 pavojingiausių gyvūnų",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T06:05:00+03:00",
+          "stop": "2027-01-02T07:00:00+03:00",
+          "title": "Istorijos detektyvai (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T07:00:00+03:00",
+          "stop": "2027-01-02T07:02:00+03:00",
+          "title": "Lietuvos Respublikos himnas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T07:02:00+03:00",
+          "stop": "2027-01-02T08:00:00+03:00",
+          "title": "Daiktų istorijos (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T08:00:00+03:00",
+          "stop": "2027-01-02T09:00:00+03:00",
+          "title": "Tai kur toliau?",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T09:00:00+03:00",
+          "stop": "2027-01-02T09:30:00+03:00",
+          "title": "Mano pasas meluoja (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T09:30:00+03:00",
+          "stop": "2027-01-02T10:00:00+03:00",
+          "title": "Marokas. Spalvų šalis",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T10:00:00+03:00",
+          "stop": "2027-01-02T10:30:00+03:00",
+          "title": "Labas rytas, Lietuva (šeštadienio)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T10:30:00+03:00",
+          "stop": "2027-01-02T10:35:00+03:00",
+          "title": "Žinios. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T10:35:00+03:00",
+          "stop": "2027-01-02T11:30:00+03:00",
+          "title": "Labas rytas, Lietuva (šeštadienio)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T11:30:00+03:00",
+          "stop": "2027-01-02T11:35:00+03:00",
+          "title": "Žinios. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T11:35:00+03:00",
+          "stop": "2027-01-02T12:30:00+03:00",
+          "title": "Labas rytas, Lietuva (šeštadienio)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T12:30:00+03:00",
+          "stop": "2027-01-02T12:35:00+03:00",
+          "title": "Žinios. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T12:35:00+03:00",
+          "stop": "2027-01-02T13:00:00+03:00",
+          "title": "Labas rytas, Lietuva (šeštadienio)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T13:00:00+03:00",
+          "stop": "2027-01-02T13:55:00+03:00",
+          "title": "Gamtos kalendorius. Kovas",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T13:55:00+03:00",
+          "stop": "2027-01-02T14:50:00+03:00",
+          "title": "Gamtos titanai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T14:50:00+03:00",
+          "stop": "2027-01-02T16:30:00+03:00",
+          "title": "Agata Kristi. Mįslingos žmogžudystės",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T16:30:00+03:00",
+          "stop": "2027-01-02T16:45:00+03:00",
+          "title": "Žinios. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T16:45:00+03:00",
+          "stop": "2027-01-02T18:00:00+03:00",
+          "title": "Duokim garo!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T18:00:00+03:00",
+          "stop": "2027-01-02T18:30:00+03:00",
+          "title": "Pasienis (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T18:30:00+03:00",
+          "stop": "2027-01-02T19:30:00+03:00",
+          "title": "Virtuvėje su Beata (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T19:30:00+03:00",
+          "stop": "2027-01-02T20:00:00+03:00",
+          "title": "Žinios. Sportas. Orai (su vertimu į gestų k.)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T20:00:00+03:00",
+          "stop": "2027-01-02T20:30:00+03:00",
+          "title": "Euromaxx",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T20:30:00+03:00",
+          "stop": "2027-01-02T21:30:00+03:00",
+          "title": "Stilius (subtitruota)",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T21:30:00+03:00",
+          "stop": "2027-01-02T21:52:00+03:00",
+          "title": "Panorama",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T21:52:00+03:00",
+          "stop": "2027-01-02T22:00:00+03:00",
+          "title": "Sportas. Orai",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T22:00:00+03:00",
+          "stop": "2027-01-02T23:40:00+03:00",
+          "title": "Myliu Lietuvą",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T23:40:00+03:00",
+          "stop": "2027-01-03T01:25:00+03:00",
+          "title": "Nemiegantys Siatle",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }

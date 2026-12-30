@@ -8,8 +8,276 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-29T20:00:57.192170+00:00",
-  "available": false,
-  "programmeCount": 0,
-  "days": []
+  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "available": true,
+  "programmeCount": 36,
+  "days": [
+    {
+      "date": "2026-12-31",
+      "programs": [
+        {
+          "start": "2026-12-31T01:00:00+03:00",
+          "stop": "2026-12-31T01:20:00+03:00",
+          "title": "д/с Лучшие друзья",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T01:20:00+03:00",
+          "stop": "2026-12-31T01:25:00+03:00",
+          "title": "Собака.NET",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T01:25:00+03:00",
+          "stop": "2026-12-31T01:55:00+03:00",
+          "title": "Такая порода",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T01:55:00+03:00",
+          "stop": "2026-12-31T02:20:00+03:00",
+          "title": "д/с Профессия: заводчик собак",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T02:20:00+03:00",
+          "stop": "2026-12-31T02:25:00+03:00",
+          "title": "Собака.NET",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T02:25:00+03:00",
+          "stop": "2026-12-31T02:50:00+03:00",
+          "title": "д/ф Жизнь на рифе",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T02:50:00+03:00",
+          "stop": "2026-12-31T03:00:00+03:00",
+          "title": "Собака.NET",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T03:00:00+03:00",
+          "stop": "2026-12-31T03:30:00+03:00",
+          "title": "Такая порода",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T03:30:00+03:00",
+          "stop": "2026-12-31T04:00:00+03:00",
+          "title": "Собачья работа",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T04:00:00+03:00",
+          "stop": "2026-12-31T04:45:00+03:00",
+          "title": "Создавая собак",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T04:45:00+03:00",
+          "stop": "2026-12-31T05:00:00+03:00",
+          "title": "День Zoo Днем",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T05:00:00+03:00",
+          "stop": "2026-12-31T06:00:00+03:00",
+          "title": "⋗ Леомакс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T06:00:00+03:00",
+          "stop": "2026-12-31T09:00:00+03:00",
+          "title": "⋗ Леомакс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T09:00:00+03:00",
+          "stop": "2026-12-31T23:00:00+03:00",
+          "title": "⋗ Телемагазин Магнат",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2026-12-31T23:00:00+03:00",
+          "stop": "2027-01-01T01:00:00+03:00",
+          "title": "⋗ Леомакс",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "programs": [
+        {
+          "start": "2027-01-01T01:00:00+03:00",
+          "stop": "2027-01-01T02:00:00+03:00",
+          "title": "Собака.NET",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T02:00:00+03:00",
+          "stop": "2027-01-01T02:20:00+03:00",
+          "title": "д/с Кто выпустил собак?",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T02:20:00+03:00",
+          "stop": "2027-01-01T02:50:00+03:00",
+          "title": "Собачья работа",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T02:50:00+03:00",
+          "stop": "2027-01-01T03:40:00+03:00",
+          "title": "Дог-STAR",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T03:40:00+03:00",
+          "stop": "2027-01-01T04:10:00+03:00",
+          "title": "Такая порода",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T04:10:00+03:00",
+          "stop": "2027-01-01T04:35:00+03:00",
+          "title": "д/с Прогулки с моей собакой",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T04:35:00+03:00",
+          "stop": "2027-01-01T05:00:00+03:00",
+          "title": "Такие разные собаки",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T05:00:00+03:00",
+          "stop": "2027-01-01T06:00:00+03:00",
+          "title": "⋗ Леомакс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T06:00:00+03:00",
+          "stop": "2027-01-01T10:00:00+03:00",
+          "title": "⋗ Леомакс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T10:00:00+03:00",
+          "stop": "2027-01-01T22:00:00+03:00",
+          "title": "⋗ Телемагазин Магнат",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T22:00:00+03:00",
+          "stop": "2027-01-02T01:00:00+03:00",
+          "title": "⋗ Леомакс",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "programs": [
+        {
+          "start": "2027-01-02T01:00:00+03:00",
+          "stop": "2027-01-02T01:35:00+03:00",
+          "title": "Собака.NET",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T01:35:00+03:00",
+          "stop": "2027-01-02T01:50:00+03:00",
+          "title": "Такие разные собаки",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T01:50:00+03:00",
+          "stop": "2027-01-02T02:20:00+03:00",
+          "title": "Такая порода",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T02:20:00+03:00",
+          "stop": "2027-01-02T03:40:00+03:00",
+          "title": "м/ф Сарила: Затерянная земля",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T03:40:00+03:00",
+          "stop": "2027-01-02T04:30:00+03:00",
+          "title": "д/с Прогулки с моей собакой",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T04:30:00+03:00",
+          "stop": "2027-01-02T05:00:00+03:00",
+          "title": "Такая порода",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T05:00:00+03:00",
+          "stop": "2027-01-02T06:00:00+03:00",
+          "title": "⋗ Леомакс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T06:00:00+03:00",
+          "stop": "2027-01-02T10:00:00+03:00",
+          "title": "⋗ Леомакс",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T10:00:00+03:00",
+          "stop": "2027-01-02T22:00:00+03:00",
+          "title": "⋗ Телемагазин Магнат",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T22:00:00+03:00",
+          "stop": "2027-01-03T01:00:00+03:00",
+          "title": "⋗ Леомакс",
+          "description": "L",
+          "category": null
+        }
+      ]
+    }
+  ]
 }
