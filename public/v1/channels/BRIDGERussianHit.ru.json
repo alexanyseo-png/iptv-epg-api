@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 12,
+  "programmeCount": 17,
   "days": [
     {
       "date": "2026-12-31",
@@ -104,8 +104,43 @@
       "programs": [
         {
           "start": "2027-01-02T00:00:00+03:00",
-          "stop": "2027-01-02T01:00:00+03:00",
+          "stop": "2027-01-02T16:00:00+03:00",
           "title": "Лучшие Песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T16:00:00+03:00",
+          "stop": "2027-01-02T16:35:00+03:00",
+          "title": "Самый русский хит.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T16:35:00+03:00",
+          "stop": "2027-01-02T18:30:00+03:00",
+          "title": "Лучшие Песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T18:30:00+03:00",
+          "stop": "2027-01-02T20:00:00+03:00",
+          "title": "Bridge in time.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T20:00:00+03:00",
+          "stop": "2027-01-02T23:00:00+03:00",
+          "title": "Лучшие Песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T23:00:00+03:00",
+          "stop": "2027-01-03T00:00:00+03:00",
+          "title": "Retro dance.",
           "description": "L",
           "category": null
         }

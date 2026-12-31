@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 31,
+  "programmeCount": 45,
   "days": [
     {
       "date": "2026-12-31",
@@ -237,8 +237,106 @@
       "programs": [
         {
           "start": "2027-01-02T01:10:00+03:00",
-          "stop": "2027-01-02T02:10:00+03:00",
+          "stop": "2027-01-02T02:40:00+03:00",
           "title": "Мафия: Смертельная игра.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T02:40:00+03:00",
+          "stop": "2027-01-02T04:05:00+03:00",
+          "title": "Взаперти.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T04:05:00+03:00",
+          "stop": "2027-01-02T05:30:00+03:00",
+          "title": "Фальшивка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T05:30:00+03:00",
+          "stop": "2027-01-02T06:50:00+03:00",
+          "title": "Супер крейзи.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T06:50:00+03:00",
+          "stop": "2027-01-02T08:05:00+03:00",
+          "title": "В поисках Рождества.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T08:05:00+03:00",
+          "stop": "2027-01-02T09:40:00+03:00",
+          "title": "Весёлая вдова.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T09:40:00+03:00",
+          "stop": "2027-01-02T11:30:00+03:00",
+          "title": "Блеф.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T11:30:00+03:00",
+          "stop": "2027-01-02T13:05:00+03:00",
+          "title": "Легионер.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T13:05:00+03:00",
+          "stop": "2027-01-02T14:45:00+03:00",
+          "title": "Тихий американец.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T14:45:00+03:00",
+          "stop": "2027-01-02T16:35:00+03:00",
+          "title": "Эйр Америка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T16:35:00+03:00",
+          "stop": "2027-01-02T18:30:00+03:00",
+          "title": "Побег.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T18:30:00+03:00",
+          "stop": "2027-01-02T20:10:00+03:00",
+          "title": "16 кварталов.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T20:10:00+03:00",
+          "stop": "2027-01-02T22:00:00+03:00",
+          "title": "Крупная ставка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T22:00:00+03:00",
+          "stop": "2027-01-02T23:30:00+03:00",
+          "title": "Ограбление казино.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T23:30:00+03:00",
+          "stop": "2027-01-03T01:05:00+03:00",
+          "title": "Охота на зверя.",
           "description": "L",
           "category": null
         }

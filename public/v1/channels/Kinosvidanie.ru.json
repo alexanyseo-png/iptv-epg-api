@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 25,
+  "programmeCount": 37,
   "days": [
     {
       "date": "2026-12-31",
@@ -190,8 +190,97 @@
         },
         {
           "start": "2027-01-01T23:25:00+03:00",
-          "stop": "2027-01-02T00:25:00+03:00",
+          "stop": "2027-01-02T02:20:00+03:00",
           "title": "Чего хотят женщины.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "programs": [
+        {
+          "start": "2027-01-02T02:20:00+03:00",
+          "stop": "2027-01-02T04:05:00+03:00",
+          "title": "Кутюр.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T04:05:00+03:00",
+          "stop": "2027-01-02T05:45:00+03:00",
+          "title": "Моя пиратская свадьба.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T05:45:00+03:00",
+          "stop": "2027-01-02T07:50:00+03:00",
+          "title": "Материалистка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T07:50:00+03:00",
+          "stop": "2027-01-02T10:05:00+03:00",
+          "title": "Горничная.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T10:05:00+03:00",
+          "stop": "2027-01-02T11:55:00+03:00",
+          "title": "Идеальная западня.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T11:55:00+03:00",
+          "stop": "2027-01-02T14:05:00+03:00",
+          "title": "Семьянин.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T14:05:00+03:00",
+          "stop": "2027-01-02T16:00:00+03:00",
+          "title": "Холоп из Парижа.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T16:00:00+03:00",
+          "stop": "2027-01-02T17:30:00+03:00",
+          "title": "Один хороший день.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T17:30:00+03:00",
+          "stop": "2027-01-02T19:30:00+03:00",
+          "title": "Век Адалин.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T19:30:00+03:00",
+          "stop": "2027-01-02T21:00:00+03:00",
+          "title": "Три орешка для Золушки.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T21:00:00+03:00",
+          "stop": "2027-01-02T23:25:00+03:00",
+          "title": "Субстанция.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T23:25:00+03:00",
+          "stop": "2027-01-03T01:35:00+03:00",
+          "title": "Сердцеедки.",
           "description": "L",
           "category": null
         }

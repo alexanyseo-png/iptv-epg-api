@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 25,
+  "programmeCount": 37,
   "days": [
     {
       "date": "2026-12-31",
@@ -190,8 +190,97 @@
         },
         {
           "start": "2027-01-01T23:50:00+03:00",
-          "stop": "2027-01-02T00:50:00+03:00",
+          "stop": "2027-01-02T02:10:00+03:00",
           "title": "Уцелевший.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "programs": [
+        {
+          "start": "2027-01-02T02:10:00+03:00",
+          "stop": "2027-01-02T04:45:00+03:00",
+          "title": "Скалолаз.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T04:45:00+03:00",
+          "stop": "2027-01-02T06:50:00+03:00",
+          "title": "Гнев человеческий.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T06:50:00+03:00",
+          "stop": "2027-01-02T08:55:00+03:00",
+          "title": "Водопад ангела.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T08:55:00+03:00",
+          "stop": "2027-01-02T10:40:00+03:00",
+          "title": "В ловушке.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T10:40:00+03:00",
+          "stop": "2027-01-02T12:20:00+03:00",
+          "title": "Затерянные в джунглях.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T12:20:00+03:00",
+          "stop": "2027-01-02T14:20:00+03:00",
+          "title": "Пеле: Рождение легенды.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T14:20:00+03:00",
+          "stop": "2027-01-02T16:05:00+03:00",
+          "title": "Костолом.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T16:05:00+03:00",
+          "stop": "2027-01-02T17:50:00+03:00",
+          "title": "Крокодил Данди.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T17:50:00+03:00",
+          "stop": "2027-01-02T20:00:00+03:00",
+          "title": "Крокодил Данди 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T20:00:00+03:00",
+          "stop": "2027-01-02T21:45:00+03:00",
+          "title": "Грязные деньги.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T21:45:00+03:00",
+          "stop": "2027-01-02T23:25:00+03:00",
+          "title": "Джентльмен.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T23:25:00+03:00",
+          "stop": "2027-01-03T01:00:00+03:00",
+          "title": "Вне досягаемости.",
           "description": "L",
           "category": null
         }

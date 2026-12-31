@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 31,
+  "programmeCount": 43,
   "days": [
     {
       "date": "2026-12-31",
@@ -237,8 +237,92 @@
       "programs": [
         {
           "start": "2027-01-02T01:15:00+03:00",
-          "stop": "2027-01-02T02:15:00+03:00",
+          "stop": "2027-01-02T03:00:00+03:00",
           "title": "Красотка в ударе.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T03:00:00+03:00",
+          "stop": "2027-01-02T05:05:00+03:00",
+          "title": "Смотри на меня!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T05:05:00+03:00",
+          "stop": "2027-01-02T06:25:00+03:00",
+          "title": "Тайна тёмной комнаты.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T06:25:00+03:00",
+          "stop": "2027-01-02T08:10:00+03:00",
+          "title": "Затишье.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T08:10:00+03:00",
+          "stop": "2027-01-02T09:55:00+03:00",
+          "title": "Птица.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T09:55:00+03:00",
+          "stop": "2027-01-02T12:20:00+03:00",
+          "title": "Голова-жестянка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T12:20:00+03:00",
+          "stop": "2027-01-02T14:10:00+03:00",
+          "title": "30 свиданий.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T14:10:00+03:00",
+          "stop": "2027-01-02T16:15:00+03:00",
+          "title": "Срочно выйду замуж.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T16:15:00+03:00",
+          "stop": "2027-01-02T18:05:00+03:00",
+          "title": "В стиле jazz.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T18:05:00+03:00",
+          "stop": "2027-01-02T20:00:00+03:00",
+          "title": "Мужская женская игра.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T20:00:00+03:00",
+          "stop": "2027-01-02T21:00:00+03:00",
+          "title": "За первого встречного (1-я серия).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T21:00:00+03:00",
+          "stop": "2027-01-02T22:05:00+03:00",
+          "title": "За первого встречного (2-я серия).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T22:05:00+03:00",
+          "stop": "2027-01-03T00:25:00+03:00",
+          "title": "Соврёшь — умрёшь.",
           "description": "L",
           "category": null
         }

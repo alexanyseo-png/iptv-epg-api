@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 27,
+  "programmeCount": 38,
   "days": [
     {
       "date": "2026-12-31",
@@ -209,8 +209,85 @@
       "programs": [
         {
           "start": "2027-01-02T00:25:00+03:00",
-          "stop": "2027-01-02T01:25:00+03:00",
+          "stop": "2027-01-02T02:15:00+03:00",
           "title": "Новогоднее письмо.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T02:15:00+03:00",
+          "stop": "2027-01-02T04:10:00+03:00",
+          "title": "Комната.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T04:10:00+03:00",
+          "stop": "2027-01-02T06:00:00+03:00",
+          "title": "Гагарин. Первый в космосе.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T06:00:00+03:00",
+          "stop": "2027-01-02T08:00:00+03:00",
+          "title": "Безумно влюблённый.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T08:00:00+03:00",
+          "stop": "2027-01-02T10:00:00+03:00",
+          "title": "Комната.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T10:00:00+03:00",
+          "stop": "2027-01-02T12:05:00+03:00",
+          "title": "Миллионер из трущоб.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T12:05:00+03:00",
+          "stop": "2027-01-02T13:35:00+03:00",
+          "title": "Проект «А».",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T13:35:00+03:00",
+          "stop": "2027-01-02T15:20:00+03:00",
+          "title": "Проект \"А\"-2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T15:20:00+03:00",
+          "stop": "2027-01-02T17:10:00+03:00",
+          "title": "Новогоднее письмо.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T17:10:00+03:00",
+          "stop": "2027-01-02T19:05:00+03:00",
+          "title": "Гагарин. Первый в космосе.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T19:05:00+03:00",
+          "stop": "2027-01-02T21:45:00+03:00",
+          "title": "Последний император.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T21:45:00+03:00",
+          "stop": "2027-01-03T00:25:00+03:00",
+          "title": "Терминатор 2: Судный день.",
           "description": "L",
           "category": null
         }

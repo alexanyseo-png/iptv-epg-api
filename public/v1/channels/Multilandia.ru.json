@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 30,
+  "programmeCount": 38,
   "days": [
     {
       "date": "2026-12-31",
@@ -230,8 +230,64 @@
         },
         {
           "start": "2027-01-02T01:30:00+03:00",
-          "stop": "2027-01-02T02:30:00+03:00",
+          "stop": "2027-01-02T03:15:00+03:00",
           "title": "Монсики.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T03:15:00+03:00",
+          "stop": "2027-01-02T06:00:00+03:00",
+          "title": "Простоквашино.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T06:00:00+03:00",
+          "stop": "2027-01-02T07:00:00+03:00",
+          "title": "Простоквашино.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T07:00:00+03:00",
+          "stop": "2027-01-02T07:20:00+03:00",
+          "title": "Зима в Простоквашино.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T07:20:00+03:00",
+          "stop": "2027-01-02T07:30:00+03:00",
+          "title": "Ну, погоди! (Новогодний выпуск).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T07:30:00+03:00",
+          "stop": "2027-01-02T09:00:00+03:00",
+          "title": "Чебурашка.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T09:00:00+03:00",
+          "stop": "2027-01-02T15:00:00+03:00",
+          "title": "Котики, вперёд!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T15:00:00+03:00",
+          "stop": "2027-01-02T22:00:00+03:00",
+          "title": "Ну, погоди! Каникулы.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T22:00:00+03:00",
+          "stop": "2027-01-03T00:00:00+03:00",
+          "title": "Чемпионы.",
           "description": "L",
           "category": null
         }

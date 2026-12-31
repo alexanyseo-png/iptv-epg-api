@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 15,
+  "programmeCount": 19,
   "days": [
     {
       "date": "2026-12-31",
@@ -125,7 +125,35 @@
       "programs": [
         {
           "start": "2027-01-02T00:00:00+03:00",
-          "stop": "2027-01-02T01:00:00+03:00",
+          "stop": "2027-01-02T07:00:00+03:00",
+          "title": "Хорошие песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T07:00:00+03:00",
+          "stop": "2027-01-02T14:00:00+03:00",
+          "title": "Хорошие песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T14:00:00+03:00",
+          "stop": "2027-01-02T21:00:00+03:00",
+          "title": "Хорошие песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T21:00:00+03:00",
+          "stop": "2027-01-02T23:00:00+03:00",
+          "title": "Ээхх, разгуляй!!!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T23:00:00+03:00",
+          "stop": "2027-01-03T00:00:00+03:00",
           "title": "Хорошие песни.",
           "description": "L",
           "category": null

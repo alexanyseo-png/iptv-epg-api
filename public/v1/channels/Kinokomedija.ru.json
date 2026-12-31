@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 27,
+  "programmeCount": 39,
   "days": [
     {
       "date": "2026-12-31",
@@ -209,8 +209,92 @@
       "programs": [
         {
           "start": "2027-01-02T01:05:00+03:00",
-          "stop": "2027-01-02T02:05:00+03:00",
+          "stop": "2027-01-02T03:40:00+03:00",
           "title": "Сердцеед.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T03:40:00+03:00",
+          "stop": "2027-01-02T05:40:00+03:00",
+          "title": "Укрощение строптивого.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T05:40:00+03:00",
+          "stop": "2027-01-02T07:15:00+03:00",
+          "title": "ДМБ.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T07:15:00+03:00",
+          "stop": "2027-01-02T08:55:00+03:00",
+          "title": "Баба Яга спасает мир.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T08:55:00+03:00",
+          "stop": "2027-01-02T10:50:00+03:00",
+          "title": "Баба Яга спасает Новый год.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T10:50:00+03:00",
+          "stop": "2027-01-02T12:25:00+03:00",
+          "title": "Такси.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T12:25:00+03:00",
+          "stop": "2027-01-02T14:00:00+03:00",
+          "title": "Такси 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T14:00:00+03:00",
+          "stop": "2027-01-02T15:35:00+03:00",
+          "title": "Такси 3.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T15:35:00+03:00",
+          "stop": "2027-01-02T17:15:00+03:00",
+          "title": "Притворись моим мужем.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T17:15:00+03:00",
+          "stop": "2027-01-02T19:30:00+03:00",
+          "title": "Последний богатырь: Корень зла.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T19:30:00+03:00",
+          "stop": "2027-01-02T21:15:00+03:00",
+          "title": "За Палыча! 2.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T21:15:00+03:00",
+          "stop": "2027-01-02T23:25:00+03:00",
+          "title": "Каникулы строгого режима.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T23:25:00+03:00",
+          "stop": "2027-01-03T01:10:00+03:00",
+          "title": "Красотки.",
           "description": "L",
           "category": null
         }

@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 162,
+  "programmeCount": 172,
   "days": [
     {
       "date": "2026-12-31",
@@ -284,7 +284,7 @@
         {
           "start": "2026-12-31T14:20:00+03:00",
           "stop": "2026-12-31T14:26:00+03:00",
-          "title": "Dans le rétro.",
+          "title": "Dans le rétro (INA).",
           "description": "L",
           "category": null
         },
@@ -340,14 +340,14 @@
         {
           "start": "2026-12-31T21:00:00+03:00",
           "stop": "2026-12-31T21:10:00+03:00",
-          "title": "Dans le rétro.",
+          "title": "Dans le rétro (INA).",
           "description": "L",
           "category": null
         },
         {
           "start": "2026-12-31T21:10:00+03:00",
           "stop": "2026-12-31T21:15:00+03:00",
-          "title": "Le journal des talents.",
+          "title": "Journal des talents.",
           "description": "L",
           "category": null
         },
@@ -660,14 +660,21 @@
         {
           "start": "2027-01-01T14:05:00+03:00",
           "stop": "2027-01-01T14:20:00+03:00",
-          "title": "Outremer.l'info.",
+          "title": "▶️ Outremer.l'info.",
           "description": "L",
           "category": null
         },
         {
           "start": "2027-01-01T14:20:00+03:00",
+          "stop": "2027-01-01T14:26:00+03:00",
+          "title": "Dans le rétro.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T14:26:00+03:00",
           "stop": "2027-01-01T14:55:00+03:00",
-          "title": "ICI 12/13 édition toutes régions.",
+          "title": "▶️ ICI 12/13 édition toutes régions.",
           "description": "L",
           "category": null
         },
@@ -715,15 +722,43 @@
         },
         {
           "start": "2027-01-01T21:00:00+03:00",
+          "stop": "2027-01-01T21:10:00+03:00",
+          "title": "Dans le rétro.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T21:10:00+03:00",
+          "stop": "2027-01-01T21:15:00+03:00",
+          "title": "Le journal des talents.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T21:15:00+03:00",
+          "stop": "2027-01-01T21:50:00+03:00",
+          "title": "▶️ ICI 19/20.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T21:50:00+03:00",
           "stop": "2027-01-01T22:00:00+03:00",
-          "title": "ICI 19/20.",
+          "title": "On vous emmène ici.",
           "description": "L",
           "category": null
         },
         {
           "start": "2027-01-01T22:00:00+03:00",
-          "stop": "2027-01-01T22:20:00+03:00",
+          "stop": "2027-01-01T22:15:00+03:00",
           "title": "▶️ Stade 2 la quotidienne.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-01T22:15:00+03:00",
+          "stop": "2027-01-01T22:20:00+03:00",
+          "title": "Journal des talents.",
           "description": "L",
           "category": null
         },
@@ -902,8 +937,15 @@
         },
         {
           "start": "2027-01-02T09:53:00+03:00",
-          "stop": "2027-01-02T10:00:00+03:00",
+          "stop": "2027-01-02T09:54:00+03:00",
           "title": "Moi à ton âge. S: 1 / Ep: 6.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T09:54:00+03:00",
+          "stop": "2027-01-02T10:00:00+03:00",
+          "title": "À table les enfants. S: 1 / Ep: 59.",
           "description": "L",
           "category": null
         },
@@ -1014,8 +1056,15 @@
         },
         {
           "start": "2027-01-02T12:30:00+03:00",
-          "stop": "2027-01-02T12:40:00+03:00",
+          "stop": "2027-01-02T12:33:00+03:00",
           "title": "Scooby-Doo en Europe. S: 1 / Ep: 9.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T12:33:00+03:00",
+          "stop": "2027-01-02T12:40:00+03:00",
+          "title": "À table les enfants. S: 1 / Ep: 57.",
           "description": "L",
           "category": null
         },
@@ -1043,7 +1092,7 @@
         {
           "start": "2027-01-02T13:50:00+03:00",
           "stop": "2027-01-02T14:00:00+03:00",
-          "title": "Outremer.l'info.",
+          "title": "▶️ Outremer.l'info.",
           "description": "L",
           "category": null
         },
@@ -1112,6 +1161,20 @@
         },
         {
           "start": "2027-01-02T21:00:00+03:00",
+          "stop": "2027-01-02T21:10:00+03:00",
+          "title": "Le journal des talents.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T21:10:00+03:00",
+          "stop": "2027-01-02T21:15:00+03:00",
+          "title": "Le pitch cinéma.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T21:15:00+03:00",
           "stop": "2027-01-02T21:45:00+03:00",
           "title": "ICI 19/20.",
           "description": "L",
@@ -1126,8 +1189,15 @@
         },
         {
           "start": "2027-01-02T21:55:00+03:00",
-          "stop": "2027-01-02T22:25:00+03:00",
+          "stop": "2027-01-02T22:15:00+03:00",
           "title": "▶️ Stade 2 la quotidienne.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T22:15:00+03:00",
+          "stop": "2027-01-02T22:25:00+03:00",
+          "title": "Dans le rétro.",
           "description": "L",
           "category": null
         },

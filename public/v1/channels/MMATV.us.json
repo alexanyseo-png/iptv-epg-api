@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 15,
+  "programmeCount": 24,
   "days": [
     {
       "date": "2026-12-31",
@@ -125,8 +125,71 @@
         },
         {
           "start": "2027-01-02T01:35:00+03:00",
-          "stop": "2027-01-02T02:35:00+03:00",
+          "stop": "2027-01-02T04:05:00+03:00",
           "title": "MMA Series Main Card.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T04:05:00+03:00",
+          "stop": "2027-01-02T05:35:00+03:00",
+          "title": "MMA Series Names (Н.Бархатов).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T05:35:00+03:00",
+          "stop": "2027-01-02T08:00:00+03:00",
+          "title": "MMA Series Names (Д.Михайлиди).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T08:00:00+03:00",
+          "stop": "2027-01-02T12:00:00+03:00",
+          "title": "Made by MMA Series. Выпускники MMA Серии. О.Попов, В.Уокер, Б.Гуськов.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T12:00:00+03:00",
+          "stop": "2027-01-02T14:50:00+03:00",
+          "title": "ММА Серия - 89: Elite Fights. Д.Гонсалвес vs С.Бобрышев.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T14:50:00+03:00",
+          "stop": "2027-01-02T15:20:00+03:00",
+          "title": "Клетка Виктории Ицеховской (MMA Серия - 89: Elite Fights).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T15:20:00+03:00",
+          "stop": "2027-01-02T16:00:00+03:00",
+          "title": "MMA Series Names (С.Бобрышев).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T16:00:00+03:00",
+          "stop": "2027-01-02T20:00:00+03:00",
+          "title": "ММА Series Names. C.Дьяконов.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T20:00:00+03:00",
+          "stop": "2027-01-02T23:35:00+03:00",
+          "title": "ММА Серия - 90: Все Звёзды. Н.Бархатов vs И.Фигейра.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T23:35:00+03:00",
+          "stop": "2027-01-03T00:05:00+03:00",
+          "title": "Клетка Виктории Ицеховской (MMA Серия - 90: Все Звёзды).",
           "description": "L",
           "category": null
         }

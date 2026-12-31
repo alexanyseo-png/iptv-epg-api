@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 27,
+  "programmeCount": 40,
   "days": [
     {
       "date": "2026-12-31",
@@ -209,8 +209,99 @@
       "programs": [
         {
           "start": "2027-01-02T01:15:00+03:00",
-          "stop": "2027-01-02T02:15:00+03:00",
+          "stop": "2027-01-02T03:15:00+03:00",
           "title": "В плену стихии.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T03:15:00+03:00",
+          "stop": "2027-01-02T04:45:00+03:00",
+          "title": "Запретная зона.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T04:45:00+03:00",
+          "stop": "2027-01-02T06:20:00+03:00",
+          "title": "Остров хищника.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T06:20:00+03:00",
+          "stop": "2027-01-02T07:55:00+03:00",
+          "title": "Пункт назначения: Новый аттракцион.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T07:55:00+03:00",
+          "stop": "2027-01-02T09:50:00+03:00",
+          "title": "Жизнь за гранью.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T09:50:00+03:00",
+          "stop": "2027-01-02T11:35:00+03:00",
+          "title": "Инстинкт выживания.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T11:35:00+03:00",
+          "stop": "2027-01-02T13:10:00+03:00",
+          "title": "Исчезнувшие.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T13:10:00+03:00",
+          "stop": "2027-01-02T15:05:00+03:00",
+          "title": "Призраки квартиры 203.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T15:05:00+03:00",
+          "stop": "2027-01-02T16:45:00+03:00",
+          "title": "Вниз.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T16:45:00+03:00",
+          "stop": "2027-01-02T18:25:00+03:00",
+          "title": "Последнее замыкание. Конец света.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T18:25:00+03:00",
+          "stop": "2027-01-02T20:15:00+03:00",
+          "title": "Логово.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T20:15:00+03:00",
+          "stop": "2027-01-02T22:15:00+03:00",
+          "title": "Выжившая.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T22:15:00+03:00",
+          "stop": "2027-01-02T23:50:00+03:00",
+          "title": "Стрела возмездия.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T23:50:00+03:00",
+          "stop": "2027-01-03T01:40:00+03:00",
+          "title": "Правда или ложь.",
           "description": "L",
           "category": null
         }

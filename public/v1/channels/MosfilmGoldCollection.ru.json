@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-30T23:23:42.689169+00:00",
+  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
   "available": true,
-  "programmeCount": 44,
+  "programmeCount": 47,
   "days": [
     {
       "date": "2026-12-31",
@@ -286,8 +286,29 @@
         },
         {
           "start": "2027-01-02T07:35:00+03:00",
-          "stop": "2027-01-02T13:10:00+03:00",
+          "stop": "2027-01-02T08:58:00+03:00",
           "title": "х/ф 12 стульев ┊ 1",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T08:58:00+03:00",
+          "stop": "2027-01-02T10:21:00+03:00",
+          "title": "х/ф 12 стульев ┊ 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T10:21:00+03:00",
+          "stop": "2027-01-02T11:44:00+03:00",
+          "title": "х/ф 12 стульев ┊ 3",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-02T11:44:00+03:00",
+          "stop": "2027-01-02T13:10:00+03:00",
+          "title": "х/ф 12 стульев ┊ 4",
           "description": "L",
           "category": null
         },
