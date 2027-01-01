@@ -8,9 +8,9 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
+  "generatedAt": "2027-01-01T19:55:28.945619+00:00",
   "available": true,
-  "programmeCount": 1,
+  "programmeCount": 2,
   "days": [
     {
       "date": "2027-01-02",
@@ -19,6 +19,18 @@
           "start": "2027-01-02T22:55:00+03:00",
           "stop": "2027-01-03T01:40:00+03:00",
           "title": "ACB League. Real Madrid – La Laguna Tenerife",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "programs": [
+        {
+          "start": "2027-01-03T02:00:00+03:00",
+          "stop": "2027-01-03T19:00:00+03:00",
+          "title": "WTA United Cup. Day & Night 3 Group phase",
           "description": "L",
           "category": null
         }

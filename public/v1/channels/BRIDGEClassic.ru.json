@@ -8,50 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
+  "generatedAt": "2027-01-01T19:55:28.945619+00:00",
   "available": true,
   "programmeCount": 15,
   "days": [
-    {
-      "date": "2026-12-31",
-      "programs": [
-        {
-          "start": "2026-12-31T00:00:00+03:00",
-          "stop": "2026-12-31T08:00:00+03:00",
-          "title": "Золотая коллекция клипов.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T08:00:00+03:00",
-          "stop": "2026-12-31T09:30:00+03:00",
-          "title": "Wake Up Call.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T09:30:00+03:00",
-          "stop": "2026-12-31T21:00:00+03:00",
-          "title": "Золотая коллекция клипов.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T21:00:00+03:00",
-          "stop": "2026-12-31T23:00:00+03:00",
-          "title": "Лаунж Тайм.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T23:00:00+03:00",
-          "stop": "2027-01-01T00:00:00+03:00",
-          "title": "Золотая коллекция клипов.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2027-01-01",
       "programs": [
@@ -126,6 +86,46 @@
         {
           "start": "2027-01-02T23:00:00+03:00",
           "stop": "2027-01-03T00:00:00+03:00",
+          "title": "Золотая коллекция клипов.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "programs": [
+        {
+          "start": "2027-01-03T00:00:00+03:00",
+          "stop": "2027-01-03T08:00:00+03:00",
+          "title": "Золотая коллекция клипов.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T08:00:00+03:00",
+          "stop": "2027-01-03T09:30:00+03:00",
+          "title": "Wake Up Call.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T09:30:00+03:00",
+          "stop": "2027-01-03T21:00:00+03:00",
+          "title": "Золотая коллекция клипов.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T21:00:00+03:00",
+          "stop": "2027-01-03T23:00:00+03:00",
+          "title": "Лаунж Тайм.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T23:00:00+03:00",
+          "stop": "2027-01-04T00:00:00+03:00",
           "title": "Золотая коллекция клипов.",
           "description": "L",
           "category": null

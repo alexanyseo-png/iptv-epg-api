@@ -8,92 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
+  "generatedAt": "2027-01-01T19:55:28.945619+00:00",
   "available": true,
-  "programmeCount": 33,
+  "programmeCount": 32,
   "days": [
-    {
-      "date": "2026-12-31",
-      "programs": [
-        {
-          "start": "2026-12-31T00:00:00+03:00",
-          "stop": "2026-12-31T06:00:00+03:00",
-          "title": "Sounds Of Trace.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T06:00:00+03:00",
-          "stop": "2026-12-31T12:00:00+03:00",
-          "title": "Urban Vibes.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T12:00:00+03:00",
-          "stop": "2026-12-31T18:00:00+03:00",
-          "title": "Hits Non Stop.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T18:00:00+03:00",
-          "stop": "2026-12-31T18:45:00+03:00",
-          "title": "Хит (9-я серия).",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T18:45:00+03:00",
-          "stop": "2026-12-31T19:00:00+03:00",
-          "title": "Hits Non Stop.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T19:00:00+03:00",
-          "stop": "2026-12-31T20:00:00+03:00",
-          "title": "Focus.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T20:00:00+03:00",
-          "stop": "2026-12-31T20:45:00+03:00",
-          "title": "Top 10 Pop.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T20:45:00+03:00",
-          "stop": "2026-12-31T21:00:00+03:00",
-          "title": "Hits Non Stop.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T21:00:00+03:00",
-          "stop": "2026-12-31T22:00:00+03:00",
-          "title": "Hits Non Stop.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T22:00:00+03:00",
-          "stop": "2026-12-31T23:00:00+03:00",
-          "title": "Stream It.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T23:00:00+03:00",
-          "stop": "2027-01-01T00:00:00+03:00",
-          "title": "Новые.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2027-01-01",
       "programs": [
@@ -252,6 +170,81 @@
         {
           "start": "2027-01-02T22:00:00+03:00",
           "stop": "2027-01-03T00:00:00+03:00",
+          "title": "Weekend Vibes.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "programs": [
+        {
+          "start": "2027-01-03T00:00:00+03:00",
+          "stop": "2027-01-03T06:00:00+03:00",
+          "title": "Sounds Of Trace.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T06:00:00+03:00",
+          "stop": "2027-01-03T11:00:00+03:00",
+          "title": "Weekend Vibes.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T11:00:00+03:00",
+          "stop": "2027-01-03T12:00:00+03:00",
+          "title": "Rewind.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T12:00:00+03:00",
+          "stop": "2027-01-03T13:45:00+03:00",
+          "title": "Хит (29-я серия).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T13:45:00+03:00",
+          "stop": "2027-01-03T14:00:00+03:00",
+          "title": "Hits Non Stop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T14:00:00+03:00",
+          "stop": "2027-01-03T18:00:00+03:00",
+          "title": "Weekend Vibes.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T18:00:00+03:00",
+          "stop": "2027-01-03T18:45:00+03:00",
+          "title": "Хит (9-я серия).",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T18:45:00+03:00",
+          "stop": "2027-01-03T19:00:00+03:00",
+          "title": "Hits Non Stop.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T19:00:00+03:00",
+          "stop": "2027-01-03T20:00:00+03:00",
+          "title": "Focus.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T20:00:00+03:00",
+          "stop": "2027-01-03T21:00:00+03:00",
           "title": "Weekend Vibes.",
           "description": "L",
           "category": null

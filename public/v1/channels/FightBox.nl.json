@@ -8,120 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
+  "generatedAt": "2027-01-01T19:55:28.945619+00:00",
   "available": true,
-  "programmeCount": 40,
+  "programmeCount": 41,
   "days": [
-    {
-      "date": "2026-12-31",
-      "programs": [
-        {
-          "start": "2026-12-31T00:55:00+03:00",
-          "stop": "2026-12-31T05:00:00+03:00",
-          "title": "Бокс голыми кулаками. BKB 35 в Лондоне, Великобритания",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T05:00:00+03:00",
-          "stop": "2026-12-31T05:45:00+03:00",
-          "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 9",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T05:45:00+03:00",
-          "stop": "2026-12-31T06:20:00+03:00",
-          "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 10",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T06:20:00+03:00",
-          "stop": "2026-12-31T07:00:00+03:00",
-          "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 9",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T07:00:00+03:00",
-          "stop": "2026-12-31T07:35:00+03:00",
-          "title": "UK Wrestling Showdown ┊ 4",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T07:35:00+03:00",
-          "stop": "2026-12-31T07:50:00+03:00",
-          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 104",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T07:50:00+03:00",
-          "stop": "2026-12-31T08:00:00+03:00",
-          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 107",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T08:00:00+03:00",
-          "stop": "2026-12-31T10:55:00+03:00",
-          "title": "Кикбоксинг. King of Kings Hero's в Хендеке, Турция. Мировой Гран-при ┊ 1",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T10:55:00+03:00",
-          "stop": "2026-12-31T11:35:00+03:00",
-          "title": "Бокс. Underground Boxing Night 2023 ┊ 2",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T11:35:00+03:00",
-          "stop": "2026-12-31T14:30:00+03:00",
-          "title": "Боевые искусства. Colosseum Tournament 37 в Бузэу, Румыния",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T14:30:00+03:00",
-          "stop": "2026-12-31T16:10:00+03:00",
-          "title": "Кикбоксинг. Enfusion Talents 112 Дордрехте, Нидерланды",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T16:10:00+03:00",
-          "stop": "2026-12-31T20:50:00+03:00",
-          "title": "Кикбоксинг. WGP Kickboxing Brazil 3 ┊ 4",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T20:50:00+03:00",
-          "stop": "2026-12-31T21:00:00+03:00",
-          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 103",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T21:00:00+03:00",
-          "stop": "2026-12-31T23:40:00+03:00",
-          "title": "Бокс. ESPN Africa Boxing 24",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T23:40:00+03:00",
-          "stop": "2027-01-01T01:05:00+03:00",
-          "title": "Смешанные единоборства. FCR 19 в Стокгольме, Швеция",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2027-01-01",
       "programs": [
@@ -302,6 +192,123 @@
           "start": "2027-01-02T23:00:00+03:00",
           "stop": "2027-01-03T01:10:00+03:00",
           "title": "Смешанные единоборства. FCR 21 в Стокгольме, Швеция",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "programs": [
+        {
+          "start": "2027-01-03T01:10:00+03:00",
+          "stop": "2027-01-03T03:30:00+03:00",
+          "title": "Смешанные единоборства. FCR 20 в Вестеросе, Швеция",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T03:30:00+03:00",
+          "stop": "2027-01-03T06:30:00+03:00",
+          "title": "Смешанные единоборства. Lux Fight League 022 в Монтеррее, Мексика",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T06:30:00+03:00",
+          "stop": "2027-01-03T07:15:00+03:00",
+          "title": "Кикбоксинг. Fighting Rookies 2014 ┊ 12",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T07:15:00+03:00",
+          "stop": "2027-01-03T07:50:00+03:00",
+          "title": "UK Wrestling Showdown ┊ 6",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T07:50:00+03:00",
+          "stop": "2027-01-03T08:00:00+03:00",
+          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 109",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T08:00:00+03:00",
+          "stop": "2027-01-03T08:35:00+03:00",
+          "title": "UK Wrestling Showdown ┊ 21",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T08:35:00+03:00",
+          "stop": "2027-01-03T09:10:00+03:00",
+          "title": "UK Wrestling Showdown ┊ 22",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T09:10:00+03:00",
+          "stop": "2027-01-03T09:45:00+03:00",
+          "title": "UK Wrestling Showdown ┊ 23",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T09:45:00+03:00",
+          "stop": "2027-01-03T11:25:00+03:00",
+          "title": "Кикбоксинг. Enfusion Talents 113 в Гронингене, Нидерланды",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T11:25:00+03:00",
+          "stop": "2027-01-03T15:05:00+03:00",
+          "title": "Боевые искусства. Mix Fight Gala во Франкфурте, Германия",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T15:05:00+03:00",
+          "stop": "2027-01-03T16:55:00+03:00",
+          "title": "Кикбоксинг. ECE 12 в Алкмаре, Нидерланды",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T16:55:00+03:00",
+          "stop": "2027-01-03T17:05:00+03:00",
+          "title": "Джиу-джитсу. Большой Шлем Абу-Даби 2019. Этап в Рио-де-Жанейро, Бразилия ┊ 110",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T17:05:00+03:00",
+          "stop": "2027-01-03T19:00:00+03:00",
+          "title": "Кикбоксинг. King of Kings World Series в Хельсинки, Финляндия",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T19:00:00+03:00",
+          "stop": "2027-01-03T21:00:00+03:00",
+          "title": "Кикбоксинг. King of Kings World Series в Вильнюсе, Литва",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T21:00:00+03:00",
+          "stop": "2027-01-03T23:25:00+03:00",
+          "title": "Кикбоксинг. Colosseum Tournament 42 в Плоешти, Румыния",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T23:25:00+03:00",
+          "stop": "2027-01-04T06:05:00+03:00",
+          "title": "Смешанные единоборства. We Love MMA 72 в Дюссельдорфе, Германия",
           "description": "L",
           "category": null
         }

@@ -8,50 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
+  "generatedAt": "2027-01-01T19:55:28.945619+00:00",
   "available": true,
   "programmeCount": 15,
   "days": [
-    {
-      "date": "2026-12-31",
-      "programs": [
-        {
-          "start": "2026-12-31T02:00:00+03:00",
-          "stop": "2026-12-31T05:00:00+03:00",
-          "title": "Best Hits",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T05:00:00+03:00",
-          "stop": "2026-12-31T09:00:00+03:00",
-          "title": "Best Polish",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T09:00:00+03:00",
-          "stop": "2026-12-31T10:00:00+03:00",
-          "title": "Best Hits",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T10:00:00+03:00",
-          "stop": "2026-12-31T18:00:00+03:00",
-          "title": "Top 111 Euro Disco vs Eurodance",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T18:00:00+03:00",
-          "stop": "2027-01-01T01:56:00+03:00",
-          "title": "Top 111 Sylwester Party",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2027-01-01",
       "programs": [
@@ -127,6 +87,46 @@
           "start": "2027-01-02T18:00:00+03:00",
           "stop": "2027-01-03T02:00:00+03:00",
           "title": "Top 100 Sylwester Party",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "programs": [
+        {
+          "start": "2027-01-03T02:00:00+03:00",
+          "stop": "2027-01-03T05:00:00+03:00",
+          "title": "Best Hits",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T05:00:00+03:00",
+          "stop": "2027-01-03T09:00:00+03:00",
+          "title": "Best Polish",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T09:00:00+03:00",
+          "stop": "2027-01-03T10:00:00+03:00",
+          "title": "Best Ballads",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T10:00:00+03:00",
+          "stop": "2027-01-03T11:00:00+03:00",
+          "title": "Best Hits",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T11:00:00+03:00",
+          "stop": "2027-01-04T02:00:00+03:00",
+          "title": "Polski Top Wszech Czasów (według widzów, powt.)",
           "description": "L",
           "category": null
         }

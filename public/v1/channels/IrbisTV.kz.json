@@ -8,148 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
+  "generatedAt": "2027-01-01T19:55:28.945619+00:00",
   "available": true,
-  "programmeCount": 48,
+  "programmeCount": 45,
   "days": [
-    {
-      "date": "2026-12-31",
-      "programs": [
-        {
-          "start": "2026-12-31T05:30:00+03:00",
-          "stop": "2026-12-31T06:10:00+03:00",
-          "title": "Новости.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T06:10:00+03:00",
-          "stop": "2026-12-31T07:00:00+03:00",
-          "title": "Телепорт.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T07:00:00+03:00",
-          "stop": "2026-12-31T07:40:00+03:00",
-          "title": "Новости.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T07:40:00+03:00",
-          "stop": "2026-12-31T08:10:00+03:00",
-          "title": "Здоровая тема.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T08:10:00+03:00",
-          "stop": "2026-12-31T09:00:00+03:00",
-          "title": "Арпалыс.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T09:00:00+03:00",
-          "stop": "2026-12-31T10:00:00+03:00",
-          "title": "Ирбис - лучшее.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T10:00:00+03:00",
-          "stop": "2026-12-31T10:40:00+03:00",
-          "title": "Новости.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T10:40:00+03:00",
-          "stop": "2026-12-31T11:00:00+03:00",
-          "title": "Давайте обсудим.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T11:00:00+03:00",
-          "stop": "2026-12-31T12:00:00+03:00",
-          "title": "Жұмбақ Қыз.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T12:00:00+03:00",
-          "stop": "2026-12-31T13:00:00+03:00",
-          "title": "Ирбис - лучшее.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T13:00:00+03:00",
-          "stop": "2026-12-31T13:40:00+03:00",
-          "title": "Новости.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T13:40:00+03:00",
-          "stop": "2026-12-31T14:20:00+03:00",
-          "title": "Новости.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T14:20:00+03:00",
-          "stop": "2026-12-31T14:40:00+03:00",
-          "title": "Давайте обсудим.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T14:40:00+03:00",
-          "stop": "2026-12-31T16:00:00+03:00",
-          "title": "Венский бал.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T16:00:00+03:00",
-          "stop": "2026-12-31T18:00:00+03:00",
-          "title": "Ертегілер еліне саяхат.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T18:00:00+03:00",
-          "stop": "2026-12-31T18:30:00+03:00",
-          "title": "Интересно знать.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T18:30:00+03:00",
-          "stop": "2026-12-31T20:00:00+03:00",
-          "title": "Жұмбақ Қыз.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T20:00:00+03:00",
-          "stop": "2026-12-31T21:00:00+03:00",
-          "title": "Телепорт.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T21:00:00+03:00",
-          "stop": "2027-01-01T05:00:00+03:00",
-          "title": "Жабайы адам.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2027-01-01",
       "programs": [
@@ -357,6 +219,123 @@
         {
           "start": "2027-01-02T21:00:00+03:00",
           "stop": "2027-01-03T05:00:00+03:00",
+          "title": "Жабайы адам.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "programs": [
+        {
+          "start": "2027-01-03T05:00:00+03:00",
+          "stop": "2027-01-03T07:00:00+03:00",
+          "title": "Санамак.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T07:00:00+03:00",
+          "stop": "2027-01-03T07:30:00+03:00",
+          "title": "Интересно знать.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T07:30:00+03:00",
+          "stop": "2027-01-03T09:00:00+03:00",
+          "title": "Телепорт.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T09:00:00+03:00",
+          "stop": "2027-01-03T09:25:00+03:00",
+          "title": "Головой об лёд.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T09:25:00+03:00",
+          "stop": "2027-01-03T09:45:00+03:00",
+          "title": "Педиатр.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T09:45:00+03:00",
+          "stop": "2027-01-03T10:00:00+03:00",
+          "title": "Добро пожаловать!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T10:00:00+03:00",
+          "stop": "2027-01-03T10:20:00+03:00",
+          "title": "Педиатр.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T10:20:00+03:00",
+          "stop": "2027-01-03T11:30:00+03:00",
+          "title": "Пламя на льду.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T11:30:00+03:00",
+          "stop": "2027-01-03T12:00:00+03:00",
+          "title": "В тишине.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T12:00:00+03:00",
+          "stop": "2027-01-03T13:00:00+03:00",
+          "title": "От всего сердца.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T13:00:00+03:00",
+          "stop": "2027-01-03T14:00:00+03:00",
+          "title": "Жабайы адам.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T14:00:00+03:00",
+          "stop": "2027-01-03T16:30:00+03:00",
+          "title": "Жақсы адам - 2026.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T16:30:00+03:00",
+          "stop": "2027-01-03T18:30:00+03:00",
+          "title": "Ғажайыпстанға саяхат.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T18:30:00+03:00",
+          "stop": "2027-01-03T20:00:00+03:00",
+          "title": "Пламя на льду.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T20:00:00+03:00",
+          "stop": "2027-01-03T21:00:00+03:00",
+          "title": "Телепорт.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T21:00:00+03:00",
+          "stop": "2027-01-03T22:00:00+03:00",
           "title": "Жабайы адам.",
           "description": "L",
           "category": null

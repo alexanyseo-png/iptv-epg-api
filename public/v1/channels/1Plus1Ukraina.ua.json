@@ -8,78 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
+  "generatedAt": "2027-01-01T19:55:28.945619+00:00",
   "available": true,
-  "programmeCount": 26,
+  "programmeCount": 27,
   "days": [
-    {
-      "date": "2026-12-31",
-      "programs": [
-        {
-          "start": "2026-12-31T00:00:00+03:00",
-          "stop": "2026-12-31T02:05:00+03:00",
-          "title": "Монатік. Вічно танцююча людина",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T02:05:00+03:00",
-          "stop": "2026-12-31T06:30:00+03:00",
-          "title": "Світ навиворіт",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T06:30:00+03:00",
-          "stop": "2026-12-31T07:30:00+03:00",
-          "title": "Життя відомих людей",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T07:30:00+03:00",
-          "stop": "2026-12-31T11:30:00+03:00",
-          "title": "Сніданок з 1+1",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T11:30:00+03:00",
-          "stop": "2026-12-31T13:10:00+03:00",
-          "title": "Сам удома 4",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T13:10:00+03:00",
-          "stop": "2026-12-31T15:15:00+03:00",
-          "title": "Сам удома 3",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T15:15:00+03:00",
-          "stop": "2026-12-31T17:25:00+03:00",
-          "title": "Сам удома",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T17:25:00+03:00",
-          "stop": "2026-12-31T20:00:00+03:00",
-          "title": "Сам удома 2",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T20:00:00+03:00",
-          "stop": "2027-01-01T00:45:00+03:00",
-          "title": "Новорічний Вечірній квартал",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2027-01-01",
       "programs": [
@@ -204,6 +136,81 @@
           "start": "2027-01-02T20:00:00+03:00",
           "stop": "2027-01-03T00:00:00+03:00",
           "title": "Вечірній квартал 2026",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "programs": [
+        {
+          "start": "2027-01-03T00:00:00+03:00",
+          "stop": "2027-01-03T02:00:00+03:00",
+          "title": "Концерт JERRY HEIL. ДЖЕРЕЛО",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T02:00:00+03:00",
+          "stop": "2027-01-03T07:30:00+03:00",
+          "title": "Світ навиворіт",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T07:30:00+03:00",
+          "stop": "2027-01-03T08:50:00+03:00",
+          "title": "Мишаче полювання",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T08:50:00+03:00",
+          "stop": "2027-01-03T11:00:00+03:00",
+          "title": "Поки ти спав",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T11:00:00+03:00",
+          "stop": "2027-01-03T13:25:00+03:00",
+          "title": "Місіс Даутфайр",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T13:25:00+03:00",
+          "stop": "2027-01-03T15:15:00+03:00",
+          "title": "Сам удома 5: Святкове пограбування",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T15:15:00+03:00",
+          "stop": "2027-01-03T17:20:00+03:00",
+          "title": "Сам удома 2",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T17:20:00+03:00",
+          "stop": "2027-01-03T19:50:00+03:00",
+          "title": "Сам удома",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T19:50:00+03:00",
+          "stop": "2027-01-03T22:00:00+03:00",
+          "title": "Ніч у музеї",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T22:00:00+03:00",
+          "stop": "2027-01-04T00:00:00+03:00",
+          "title": "Голос країни 14. Дайджест",
           "description": "L",
           "category": null
         }

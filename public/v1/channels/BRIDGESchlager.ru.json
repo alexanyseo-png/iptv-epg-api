@@ -8,64 +8,10 @@
   },
   "timezone": "Europe/Moscow",
   "source": "RapidNAS XMLTV",
-  "generatedAt": "2026-12-31T19:54:25.254436+00:00",
+  "generatedAt": "2027-01-01T19:55:28.945619+00:00",
   "available": true,
-  "programmeCount": 19,
+  "programmeCount": 17,
   "days": [
-    {
-      "date": "2026-12-31",
-      "programs": [
-        {
-          "start": "2026-12-31T00:00:00+03:00",
-          "stop": "2026-12-31T07:00:00+03:00",
-          "title": "Хорошие песни.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T07:00:00+03:00",
-          "stop": "2026-12-31T14:00:00+03:00",
-          "title": "Хорошие песни.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T14:00:00+03:00",
-          "stop": "2026-12-31T19:00:00+03:00",
-          "title": "Хорошие песни.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T19:00:00+03:00",
-          "stop": "2026-12-31T19:30:00+03:00",
-          "title": "Movie time.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T19:30:00+03:00",
-          "stop": "2026-12-31T21:00:00+03:00",
-          "title": "Хорошие песни.",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T21:00:00+03:00",
-          "stop": "2026-12-31T23:00:00+03:00",
-          "title": "Ээхх, разгуляй!!!",
-          "description": "L",
-          "category": null
-        },
-        {
-          "start": "2026-12-31T23:00:00+03:00",
-          "stop": "2027-01-01T00:00:00+03:00",
-          "title": "Хорошие песни.",
-          "description": "L",
-          "category": null
-        }
-      ]
-    },
     {
       "date": "2027-01-01",
       "programs": [
@@ -154,6 +100,46 @@
         {
           "start": "2027-01-02T23:00:00+03:00",
           "stop": "2027-01-03T00:00:00+03:00",
+          "title": "Хорошие песни.",
+          "description": "L",
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "programs": [
+        {
+          "start": "2027-01-03T00:00:00+03:00",
+          "stop": "2027-01-03T07:00:00+03:00",
+          "title": "Хорошие песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T07:00:00+03:00",
+          "stop": "2027-01-03T14:00:00+03:00",
+          "title": "Хорошие песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T14:00:00+03:00",
+          "stop": "2027-01-03T21:00:00+03:00",
+          "title": "Хорошие песни.",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T21:00:00+03:00",
+          "stop": "2027-01-03T23:00:00+03:00",
+          "title": "Ээхх, разгуляй!!!",
+          "description": "L",
+          "category": null
+        },
+        {
+          "start": "2027-01-03T23:00:00+03:00",
+          "stop": "2027-01-04T00:00:00+03:00",
           "title": "Хорошие песни.",
           "description": "L",
           "category": null
